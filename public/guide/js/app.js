@@ -93,7 +93,7 @@
     trinkets: [], defense: [], vehicles: [], npcs: [], monsters: []
   };
   const oldSpades={melee_apocalypsenow_wooden_shovel:'61BC924DF168AD61',melee_apocalypsenow_stone_shovel:'2356D199A8A054D9'};
-  GUIDE.melee=GUIDE.melee.filter(i=>!Object.hasOwn(oldSpades,i.id));
+  GUIDE.melee=GUIDE.melee.filter(i=>!Object.prototype.hasOwnProperty.call(oldSpades,i.id));
   const TEX = window.WZ_TEXTURES || null;
   const MDIFF = window.WZ_MONSTER_DIFF || { entities: {} };
   const MSPAWN = window.WZ_MONSTER_SPAWN || { entities: {} };
@@ -940,8 +940,9 @@
   const gunIndex = new Map(GUIDE_TYPES.guns.data.map(g => [g.id, g]));
   const ammoIndex = new Map(GUIDE_TYPES.ammo.data.map(a => [a.id, a]));
   function libraryState(type) {
-    ui.library ||= {};
-    return ui.library[type] ||= { group: "全部", query: "", page: 1, compact: false };
+    if (!ui.library) ui.library = {};
+    if (!ui.library[type]) ui.library[type] = { group: "全部", query: "", page: 1, compact: false };
+    return ui.library[type];
   }
   function ammoFor(g) { return ammoIndex.get(g.ammoId || g.ammo); }
   function libraryResults(type) {
@@ -1649,7 +1650,8 @@
     if(!section)return;
     section.querySelectorAll("[data-design]").forEach(button=>button.onclick=()=>{
       const v=button.dataset.design;
-      (ui.armorVariant??={})[a.id]=v;
+      if(!ui.armorVariant)ui.armorVariant={};
+      ui.armorVariant[a.id]=v;
       q("view").querySelector("wz-arms")?.selectDesign(v);
       section.querySelectorAll("[data-design]").forEach(b=>b.setAttribute("aria-pressed",b===button));
       section.querySelector(".piece-recipes").innerHTML=armorCards(a,v);
@@ -1680,7 +1682,8 @@
        '<div class="craft-tabs"><button data-go="#/me/recipes">配方库</button>'+(vehicle&&models.has(vehicle[0])?'<button data-go="'+garageLink(vehicle[0],vehicle[1])+'">3D 车库与制作方法</button>':'')+(machine?'<button data-go="#/machine/'+machine+'">机器教程</button>':'')+(recipeBook.has(id)?'<button data-go="#/me/materials/'+encodeURIComponent(id)+'">查看用途</button>':'')+(itemIndex.has(id)?'<button data-go="#/item/'+encodeURIComponent(id)+'">掉落来源</button>':'')+'</div>'+craftSection(id);
       return;
     }
-    const state=ui.crafts??={query:"",station:"",page:0};
+    if(!ui.crafts)ui.crafts={query:"",station:"",page:0};
+    const state=ui.crafts;
     const stations=[...new Set(Object.values(BOOK.recipes).flatMap(rs=>rs.map(r=>r.station)))].sort((a,b)=>a.localeCompare(b,"zh"));
     view.innerHTML='<div class="work-hero book-hero"><div>'+fieldLabel("CRAFTING")+'<h1>合成配方库</h1><p>查成品、材料和加工顺序</p></div></div>'+
       '<div class="craft-filter"><label class="searchbar">'+icon("search",18)+'<input type="search" id="craft-query" placeholder="输入成品名或物品 ID" aria-label="查找成品" value="'+esc(state.query)+'"></label>'+
@@ -2231,7 +2234,7 @@
   }
 
   function renderGuideDetail(type, id) {
-    if(type==='melee'&&Object.hasOwn(oldSpades,id))id=oldSpades[id];
+    if(type==='melee'&&Object.prototype.hasOwnProperty.call(oldSpades,id))id=oldSpades[id];
     const cfg = GUIDE_TYPES[type];
     const item = (cfg.data || []).filter(function (x) { return x.id === id; })[0];
     if (!item) { go(cfg.list); return; }
@@ -2272,7 +2275,7 @@
     }
     const more = q("view").querySelector(".more-sources");
     if (more) more.ontoggle = () => {
-      ui.openSources ||= new Set();
+      if(!ui.openSources)ui.openSources=new Set();
       if (more.open) ui.openSources.add(id);
       else ui.openSources.delete(id);
     };
@@ -2602,7 +2605,8 @@
     rememberScroll();
     if(activeRoute && activeRoute!==nextHash){
       if(nextHash.startsWith("#/me/recipes")||nextHash.startsWith("#/me/materials/")){
-        const parents=ui.craftParents??={};
+        if(!ui.craftParents)ui.craftParents={};
+        const parents=ui.craftParents;
         if(parents[activeRoute]!==nextHash){
           let prev=activeRoute, seen=new Set();
           while(prev&&!seen.has(prev)&&prev!==nextHash){seen.add(prev);prev=parents[prev]}
@@ -5328,7 +5332,7 @@
     const overlay=q("overlay");
     if(!overlay.hidden && e.key==="Tab"){
       const nodes=[...overlay.querySelectorAll("button,input,select,textarea,a[href],[tabindex]")].filter(n=>n.tabIndex>=0&&!n.disabled&&n.getClientRects().length);
-      const first=nodes[0],last=nodes.at(-1);
+      const first=nodes[0],last=nodes[nodes.length-1];
       if(first && (e.shiftKey?document.activeElement===first:document.activeElement===last)){
         e.preventDefault();(e.shiftKey?last:first).focus();
       }return;

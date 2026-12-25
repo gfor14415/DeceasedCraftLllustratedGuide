@@ -31,7 +31,8 @@
     if (!state[name]) {
       state[name] = { done: false, promise: (async function () {
         var files = GROUPS[name] || [];
-        for (var i = 0; i < files.length; i++) await load(files[i]);
+        if (window.WZ_LOAD_SCRIPT_GROUP) await window.WZ_LOAD_SCRIPT_GROUP(files);
+        else for (var i = 0; i < files.length; i++) await load(files[i]);
         state[name].done = true;
         window.dispatchEvent(new Event("wz-" + name + "-ready"));
       })() };
