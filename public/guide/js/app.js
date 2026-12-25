@@ -2573,7 +2573,7 @@
   }
   function loadDataThenRoute(p) {
     if(ui.dataLoading) return true;
-    const needCraft=needsCraftData(p) && !window.WZ_CRAFT;
+    const needCraft=needsCraftData(p) && (!window.WZ_CRAFT || !window.VehicleBuild);
     const needLab=needsLabGroup(p) && !window.WorkshopBook;
     if(!needCraft && !needLab) return false;
     ui.dataLoading=true;
@@ -5639,10 +5639,12 @@
   window.WZ_VARIANT_HELPERS = { label: nbtLabel, open: openVariantLocations, currentRec: function () { return ui.currentItemRec; } };
   route();
   if(window.WZ_CRAFT) catalogRecipes();
-  else setTimeout(function(){
-    if(window.WZ_CRAFT || !window.WZ_ENSURE_CRAFT) return;
-    window.WZ_ENSURE_CRAFT().then(function(){ catalogRecipes(); }).catch(function(){});
-  }, 1000);
+  else window.addEventListener("load", function(){
+    setTimeout(function(){
+      if(window.WZ_CRAFT || !window.WZ_ENSURE_CRAFT) return;
+      window.WZ_ENSURE_CRAFT().then(function(){ catalogRecipes(); }).catch(function(){});
+    }, 1500);
+  }, {once:true});
 })();
 
   document.addEventListener('click', function (e) {
