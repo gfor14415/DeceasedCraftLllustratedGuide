@@ -1,6 +1,6 @@
 /* 亡者世界 · 仅处理本图鉴的静态资源，不缓存 API、用户信息和其他站点。 */
 const PREFIX = "wz-field:" + self.registration.scope + ":";
-const CACHE = PREFIX + "guide-camp-5-11-22-r50";
+const CACHE = PREFIX + "guide-camp-5-11-22-r51";
 const CORE = [
   "./index.html",
   "./manifest.webmanifest",
@@ -41,7 +41,8 @@ const CORE = [
 self.addEventListener("install",event=>event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
   const req=p=>new Request(new URL(p,self.registration.scope));
-  for(let i=0;i<CORE.length;i+=16)await cache.addAll(CORE.slice(i,i+16).map(req));
+  // 单个资源失败不再让整次安装失败；缺失的条目会在首次访问时按需缓存。
+  for(let i=0;i<CORE.length;i+=8)await Promise.all(CORE.slice(i,i+8).map(p=>cache.add(req(p)).catch(()=>{})));
   await self.skipWaiting();
 })()));
 self.addEventListener("activate",event=>event.waitUntil((async()=>{
@@ -58,6 +59,18 @@ self.addEventListener("fetch",event=>{
   event.respondWith((async()=>{
     const cache=await caches.open(CACHE);
     const key=path?scope+path:scope+"index.html";
+    // 页面入口走网络优先，部署后刷新即可拿到新版本；断网时回退到缓存。
+    if(req.mode==="navigate" || path==="" || path==="index.html"){
+      try{
+        const live=await fetch(req);
+        if(live.ok && !req.headers.get("range")){ try{await cache.put(key,live.clone())}catch(_){} }
+        return live;
+      }catch(_){
+        const cached=await cache.match(key);
+        if(cached)return cached;
+        throw _;
+      }
+    }
     let cached=await cache.match(key);
     if(!cached){
       const live=await fetch(req);
