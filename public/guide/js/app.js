@@ -5,8 +5,9 @@
 
   const DATA = window.WZ_DATA;
   const SEED = window.WZ_SEED || { monsters: [], machines: [] };
-  const handbook = window.WorkshopBook;
-  if(handbook) {
+  let handbook = window.WorkshopBook;
+  function mergeHandbookRows() {
+    if(!handbook || !Array.isArray(handbook.rows)) return;
     for(const row of handbook.rows){
       const old=SEED.machines.find(m=>m.id===row.id);
       if(!old)SEED.machines.push(row);
@@ -16,6 +17,7 @@
       }
     }
   }
+  mergeHandbookRows();
   // Detail pages share their parent colour even on a direct file:// link.
   const sceneCaps={"green": "#0e1812", "teal": "#0b191e", "orange": "#211916", "sky": "#0f1b29", "blue": "#111a2d", "amber": "#201c14", "red": "#211518", "violet": "#1c1728"};
   function setScene(name){
@@ -2533,8 +2535,34 @@
     autoTranslate();
   }
 
+  function needsLabGroup(p) {
+    const root=p[0]||"loot", sub=p[1]||"", id=p[2];
+    if(root==="monster" || root==="monsters" || root==="creatures") return true;
+    if(root==="world" && ["build","security","defense","machines"].includes(sub)) return true;
+    if(root==="machines" || (root==="machine" && sub)) return true;
+    if(root==="gear" && ["guns","gun","armor","armors","melee"].includes(sub) && id) return true;
+    if(["gun","armor","melee"].includes(root) && sub) return true;
+    return false;
+  }
+  function loadLabGroupThenRoute() {
+    if(ui.labLoading || !window.WZ_ENSURE_LAB) return false;
+    ui.labLoading = true;
+    const view=q("view");
+    if(view){
+      view.className="view";
+      view.innerHTML='<div class="boot-inline"><div><div class="boot-title">亡者世界 · 生存图鉴</div><div class="boot-sub">正在载入 3D 模型与图鉴…</div><div class="boot-bar"></div></div></div>';
+    }
+    window.WZ_ENSURE_LAB().then(function(){
+      ui.labLoading=false; handbook=window.WorkshopBook; mergeHandbookRows(); route();
+    }).catch(function(){
+      ui.labLoading=false; toast("3D 数据载入失败，请刷新重试");
+    });
+    return true;
+  }
   function route() {
     const nextHash = currentHash();
+    const bootParsed = parseHash();
+    if(needsLabGroup(bootParsed.parts) && !window.WorkshopBook && loadLabGroupThenRoute()) return;
     if (nextHash!==activeRoute && q("view").getAnimations) {
       const panel=q("view");
       panel.getAnimations().forEach(a=>a.cancel());
