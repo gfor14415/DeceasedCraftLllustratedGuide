@@ -1,6 +1,6 @@
 /* 亡者世界 · 仅处理本图鉴的静态资源，不缓存 API、用户信息和其他站点。 */
 const PREFIX = "wz-field:" + self.registration.scope + ":";
-const CACHE = PREFIX + "guide-camp-5-11-22-r48";
+const CACHE = PREFIX + "guide-camp-5-11-22-r49";
 const CORE = [
   "./index.html",
   "./manifest.webmanifest",
@@ -14,7 +14,6 @@ const CORE = [
   "./data/loot.js",
   "./data/textures.js",
   "./data/guides.js",
-  "./data/craft.js",
   "./data/gunsmith.js",
   "./js/seed.js",
   "./js/music.js",
@@ -27,7 +26,6 @@ const CORE = [
   "./data/beta-art.js",
   "./js/art.js",
   "./data/garage.js",
-  "./data/vehicle-build.js",
   "./js/lazy-lab.js",
   "./js/app.js",
   "./js/community-media.js",
