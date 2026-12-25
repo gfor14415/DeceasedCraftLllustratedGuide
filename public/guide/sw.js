@@ -1,6 +1,6 @@
 /* 亡者世界 · 仅处理本图鉴的静态资源，不缓存 API、用户信息和其他站点。 */
 const PREFIX = "wz-field:" + self.registration.scope + ":";
-const CACHE = PREFIX + "guide-camp-5-11-22-r51";
+const CACHE = PREFIX + "guide-camp-5-11-22-r52";
 const CORE = [
   "./index.html",
   "./manifest.webmanifest",

@@ -66,10 +66,11 @@
       "data/monsters-difficulty.js", "data/monster-spawn-tiers.js", "data/horde-buildings.js",
       "data/beta-art.js", "js/art.js", "data/garage.js", "js/lazy-lab.js", "js/app.js", "js/community-media.js"
     ];
+    // 镜像固定到同一个提交，避免不同 CDN 节点混用新旧脚本；以后更新内容时同步改为新的提交号。
     var MIRRORS = [
-      "https://fastly.jsdelivr.net/gh/gfor14415/DeceasedCraftLllustratedGuide@main/public/guide/",
-      "https://gcore.jsdelivr.net/gh/gfor14415/DeceasedCraftLllustratedGuide@main/public/guide/",
-      "https://testingcf.jsdelivr.net/gh/gfor14415/DeceasedCraftLllustratedGuide@main/public/guide/"
+      "https://fastly.jsdelivr.net/gh/gfor14415/DeceasedCraftLllustratedGuide@7f68c7b5f440c7eea9dadc09b3c85cb74137d016/public/guide/",
+      "https://gcore.jsdelivr.net/gh/gfor14415/DeceasedCraftLllustratedGuide@7f68c7b5f440c7eea9dadc09b3c85cb74137d016/public/guide/",
+      "https://testingcf.jsdelivr.net/gh/gfor14415/DeceasedCraftLllustratedGuide@7f68c7b5f440c7eea9dadc09b3c85cb74137d016/public/guide/"
     ];
     var boot = window.__WZ_BOOT__ = { startedAt: Date.now(), total: SOURCES.length, loaded: 0, mirror: 0, failed: [], errors: [], finished: false, lastError: "" };
     function absolute(rel) { return new URL(rel, location.href).href; }
