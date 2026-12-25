@@ -10,13 +10,16 @@ import { adminName } from './admin-auth.js';
 
 /* 对象存储（RustFS）：上传图与社区状态都放这里，容器重新部署不会丢。
    没配凭证时自动退回容器本地盘，方便本地开发。 */
-const endpoint = process.env.RUSTFS_ENDPOINT;
-const bucket = process.env.RUSTFS_BUCKET ?? 'wzsj-media';
-const accessKeyId = process.env.RUSTFS_ACCESS_KEY;
-const secretAccessKey = process.env.RUSTFS_SECRET_KEY;
+/* 对象存储配置：优先 S3_*，兼容旧的 RUSTFS_*（迁移期两套都可以）。
+   Cloudflare R2 同样走 S3 协议，换成 R2 只需要改这几项环境变量。 */
+const endpoint = process.env.S3_ENDPOINT ?? process.env.RUSTFS_ENDPOINT;
+const bucket = process.env.S3_BUCKET ?? process.env.RUSTFS_BUCKET ?? 'wzsj-media';
+const accessKeyId = process.env.S3_ACCESS_KEY ?? process.env.RUSTFS_ACCESS_KEY;
+const secretAccessKey = process.env.S3_SECRET_KEY ?? process.env.RUSTFS_SECRET_KEY;
+const region = process.env.S3_REGION ?? 'us-east-1';
 const s3 =
   endpoint && accessKeyId && secretAccessKey
-    ? new S3Client({ endpoint, region: 'us-east-1', forcePathStyle: true, credentials: { accessKeyId, secretAccessKey } })
+    ? new S3Client({ endpoint, region, forcePathStyle: true, credentials: { accessKeyId, secretAccessKey } })
     : null;
 const STORE_KEY = 'public/community/community.json';
 
@@ -144,34 +147,13 @@ community.use('*', async (_c, next) => {
 });
 
 community.get('/health', (c) => c.json({ ok: true, service: 'wzsj-community' }));
-community.get('/config', (c) => c.json({ ready: true, provider: 'email' }));
+community.get('/config', (c) => c.json({ ready: true, provider: 'email', userLogin: false }));
 // 管理员会话是独立 cookie（wz_admin），与社区账号会话互不影响
-community.get('/me', (c) => c.json({ user: publicUser(currentUser(c)), admin: adminName(c) }));
+community.get('/me', (c) => c.json({ user: null, admin: adminName(c), userLogin: false }));
 
-community.post('/auth/register', async (c) => {
-  const body = await c.req.json().catch(() => null) as any;
-  const email = String(body?.email || '').trim().toLowerCase();
-  const password = String(body?.password || '');
-  const name = String(body?.name || '').trim().slice(0, 24) || email.split('@')[0];
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return c.json({ error: '邮箱格式不正确' }, 400);
-  if (password.length < 8) return c.json({ error: '密码至少 8 位' }, 400);
-  if (store.users.some((u) => u.email === email)) return c.json({ error: '邮箱已注册' }, 409);
-  const { salt, hash } = hashPassword(password);
-  const user: User = { id: randomBytes(12).toString('hex'), email, name, salt, hash, createdAt: Date.now() };
-  store.users.push(user); await save();
-  setSession(c, user.id);
-  return c.json({ user: publicUser(user) });
-});
+community.post('/auth/register', (c) => c.json({ error: '普通用户注册暂未开放' }, 403));
 
-community.post('/auth/login', async (c) => {
-  const body = await c.req.json().catch(() => null) as any;
-  const email = String(body?.email || '').trim().toLowerCase();
-  const password = String(body?.password || '');
-  const user = store.users.find((u) => u.email === email);
-  if (!user || !verify(user, password)) return c.json({ error: '邮箱或密码不正确' }, 401);
-  setSession(c, user.id);
-  return c.json({ user: publicUser(user) });
-});
+community.post('/auth/login', (c) => c.json({ error: '普通用户登录暂未开放' }, 403));
 
 community.post('/auth/logout', (c) => { clearSession(c); return c.json({ ok: true }); });
 

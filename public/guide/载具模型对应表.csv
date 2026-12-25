@@ -1,0 +1,157 @@
+﻿模型 ID,名称,分类,外观数,配件槽,图鉴 ID,模型来源
+qmp_n:leopard2a6,豹2A6,军用车辆,3,8,qmp_n:leopard2a6,assets/qmp_n/jsondefs/vehicles/2 - tanks/leopard2a6.json
+qmp_s:2s17_2,2S17-2 1982 年型,军用车辆,7,6,qmp_n:2s17_2,assets/qmp_s/jsondefs/vehicles/2 - tanks/2s17_2.json
+qmp_s:nonas,2S9 Nona-S 1980年型,军用车辆,8,18,qmp_s:nonas,assets/qmp_s/jsondefs/vehicles/2 - tanks/nonas.json
+qmp_s:bmd1,BMD-1 1969年型,军用车辆,8,10,qmp_s:bmd1,assets/qmp_s/jsondefs/vehicles/2 - tanks/bmd1.json
+qmp_s:bmd1cobra,BMD-1“眼镜蛇” 2002年型,军用车辆,8,10,qmp_s:bmd1cobra,assets/qmp_s/jsondefs/vehicles/2 - tanks/bmd1cobra.json
+qmp_s:bmd2,BMD-2 1985年型,军用车辆,8,11,qmp_s:bmd2,assets/qmp_s/jsondefs/vehicles/2 - tanks/bmd2.json
+qmp_s:bmd2m,BMD-2M 2012年型,军用车辆,8,11,qmp_s:bmd2m,assets/qmp_s/jsondefs/vehicles/2 - tanks/bmd2m.json
+qmp_s:bmd3,BMD-3 1985年型,军用车辆,6,6,qmp_s:bmd3,assets/qmp_s/jsondefs/vehicles/2 - tanks/bmd3.json
+qmp_s:bmd4,BMD-4 2004年型,军用车辆,6,7,qmp_s:bmd4,assets/qmp_s/jsondefs/vehicles/2 - tanks/bmd4.json
+qmp_s:bmd4m,BMD-4M 2015年型,军用车辆,6,7,qmp_s:bmd4m,assets/qmp_s/jsondefs/vehicles/2 - tanks/bmd4m.json
+qmp_s:bmp2_140,BMP-2 140 2001年型,军用车辆,7,6,qmp_s:bmp2_140,assets/qmp_s/jsondefs/vehicles/2 - tanks/bmp2_140.json
+qmp_s:bmp2,BMP-2 1980年型,军用车辆,12,6,qmp_s:bmp2,assets/qmp_s/jsondefs/vehicles/2 - tanks/bmp2.json
+qmp_s:bmp2d,BMP-2D 1981年型,军用车辆,12,6,qmp_s:bmp2d,assets/qmp_s/jsondefs/vehicles/2 - tanks/bmp2d.json
+qmp_s:bmp2m2,BMP-2M 1999年型,军用车辆,7,6,qmp_s:bmp2m2,assets/qmp_s/jsondefs/vehicles/2 - tanks/bmp2m2.json
+qmp_s:bmp2m,BMP-2M 2004年型,军用车辆,12,6,qmp_s:bmp2m,assets/qmp_s/jsondefs/vehicles/2 - tanks/bmp2m.json
+qmp_s:brdm2,BRDM-2 1963年型,军用车辆,3,9,qmp_s:brdm2,assets/qmp_s/jsondefs/vehicles/1 - trucks/brdm2.json
+qmp_s:brdm2_3,BRDM-2 BM Bereg 2017年型,军用车辆,3,9,qmp_s:brdm2_3,assets/qmp_s/jsondefs/vehicles/1 - trucks/brdm2_3.json
+qmp_s:brdm2rhb,BRDM-2RXB 1963年型,军用车辆,3,9,qmp_s:brdm2rhb,assets/qmp_s/jsondefs/vehicles/1 - trucks/brdm2rhb.json
+qmp_s:brdm2_4,BRDM-2“雷霆”2A28炮 2010年型,军用车辆,3,9,qmp_s:brdm2_4,assets/qmp_s/jsondefs/vehicles/1 - trucks/brdm2_4.json
+qmp_s:btrd_2,BREM-D 1984年型,军用车辆,8,18,qmp_s:btrd_2,assets/qmp_s/jsondefs/vehicles/2 - tanks/btrd_2.json
+qmp_s:btr80,BTR-80 1985年型,军用车辆,8,16,qmp_s:btr80,assets/qmp_s/jsondefs/vehicles/1 - trucks/btr80.json
+qmp_s:btr80_1,BTR-80 2000年型,军用车辆,8,16,qmp_s:btr80_1,assets/qmp_s/jsondefs/vehicles/1 - trucks/btr80_1.json
+qmp_s:btr80_3,BTR-80A 1994年型,军用车辆,8,16,qmp_s:btr80_3,assets/qmp_s/jsondefs/vehicles/1 - trucks/btr80_3.json
+qmp_s:btr80_2,BTR-80AM 1994年型,军用车辆,8,16,qmp_s:btr80_2,assets/qmp_s/jsondefs/vehicles/1 - trucks/btr80_2.json
+qmp_s:btr80_7,BTR-80BM“海岸” 2017年型,军用车辆,8,16,qmp_s:btr80_7,assets/qmp_s/jsondefs/vehicles/1 - trucks/btr80_7.json
+qmp_s:btr80_4,BTR-80M 2000年型,军用车辆,8,16,qmp_s:btr80_4,assets/qmp_s/jsondefs/vehicles/1 - trucks/btr80_4.json
+qmp_s:btr80_5,BTR-80M 2020年型,军用车辆,8,16,qmp_s:btr80_5,assets/qmp_s/jsondefs/vehicles/1 - trucks/btr80_5.json
+qmp_s:btr80_6,BTR-80S BPPY-1 KPVT 1994年型,军用车辆,8,16,qmp_s:btr80_6,assets/qmp_s/jsondefs/vehicles/1 - trucks/btr80_6.json
+qmp_s:btr80_9,BTR-80UP 2006年型,军用车辆,8,16,qmp_s:btr80_9,assets/qmp_s/jsondefs/vehicles/1 - trucks/btr80_9.json
+qmp_s:btr80_8,BTR-80“四重奏”M 2015年型,军用车辆,8,16,qmp_s:btr80_8_green2,assets/qmp_s/jsondefs/vehicles/1 - trucks/btr80_8.json
+qmp_s:btrd,BTR-D 1974年型,军用车辆,8,11,qmp_s:btrd,assets/qmp_s/jsondefs/vehicles/2 - tanks/btrd.json
+qmp_s:bmd1p,BMD-1P 1979 年型,军用车辆,8,10,qmp_s:bmd1_sanz / qmp_n:bmd1p,assets/qmp_s/jsondefs/vehicles/2 - tanks/bmd1p.json
+qmp_s:brdm2_1,9P148 Konkurs 1974 年型,军用车辆,3,9,,assets/qmp_s/jsondefs/vehicles/1 - trucks/brdm2_1.json
+qmp_s:brdm2_2,9K31 Strela-1 1968 年型,军用车辆,3,8,,assets/qmp_s/jsondefs/vehicles/1 - trucks/brdm2_2.json
+qmp_n:cv9035,CV-9035 1993年型,军用车辆,8,8,qmp_n:cv9035,assets/qmp_n/jsondefs/vehicles/2 - tanks/cv9035.json
+qmp_s:gaz_tiger_m,GAZ 虎式-M · Arbalet-DM,军用车辆,6,9,,assets/qmp_s/jsondefs/vehicles/1 - trucks/gaz_tiger_m.json
+qmp_s:gaz_tiger_m1,GAZ 虎式-M 2010 年型,军用车辆,6,7,qmp_n:gaz_tiger_m,assets/qmp_s/jsondefs/vehicles/1 - trucks/gaz_tiger_m1.json
+qmp_n:humvee4,HMMWV M1114 1994年型,军用车辆,6,10,qmp_n:humvee4,assets/qmp_n/jsondefs/vehicles/1 - trucks/humvee4.json
+qmp_n:humvee4_2,HMMWV M1114 1994年型，配备DSHK重机枪,军用车辆,6,10,,assets/qmp_n/jsondefs/vehicles/1 - trucks/humvee4_2.json
+qmp_n:humvee4_1,HMMWV M1114 1994年型，配备M2勃朗宁重机枪,军用车辆,6,10,,assets/qmp_n/jsondefs/vehicles/1 - trucks/humvee4_1.json
+qmp_n:humvee4_4,HMMWV M1114 1994年型，配备M2通用遥控武器站,军用车辆,6,10,qmp_n:humvee4_4,assets/qmp_n/jsondefs/vehicles/1 - trucks/humvee4_4.json
+qmp_n:humvee4_3,HMMWV M1114 1994年型，配备MK-19榴弹发射器,军用车辆,6,10,,assets/qmp_n/jsondefs/vehicles/1 - trucks/humvee4_3.json
+qmp_n:humvee,HMMWV M1167A1 1985年型,军用车辆,6,8,qmp_n:humvee,assets/qmp_n/jsondefs/vehicles/1 - trucks/humvee.json
+qmp_n:humvee_2,HMMWV M1167A1 1985年型，配备DSHK重机枪,军用车辆,6,8,,assets/qmp_n/jsondefs/vehicles/1 - trucks/humvee_2.json
+qmp_n:humvee_1,HMMWV M1167A1 1985年型，配备M2勃朗宁重机枪,军用车辆,6,8,,assets/qmp_n/jsondefs/vehicles/1 - trucks/humvee_1.json
+qmp_n:humvee_4,HMMWV M1167A1 1985年型，配备M2通用遥控武器站,军用车辆,6,8,qmp_n:humvee_4,assets/qmp_n/jsondefs/vehicles/1 - trucks/humvee_4.json
+qmp_n:humvee_3,HMMWV M1167A1 1985年型，配备MK-19榴弹发射器,军用车辆,6,8,,assets/qmp_n/jsondefs/vehicles/1 - trucks/humvee_3.json
+qmp_n:bredly1,M2A3 布雷德利 · BRAT 反应装甲,军用车辆,6,9,qmp_n:bredly / qmp_n:bredly1,assets/qmp_n/jsondefs/vehicles/2 - tanks/bredly1.json
+qmp_n:bredly,M2A3 布雷德利 2000 年型,军用车辆,6,9,qmp_n:bredly_geen,assets/qmp_n/jsondefs/vehicles/2 - tanks/bredly.json
+qmp_n:m60a1,M60A1 1972年型,军用车辆,3,7,qmp_n:m60a1,assets/qmp_n/jsondefs/vehicles/2 - tanks/m60a1.json
+qmp_n:m60tts,M60A3 TTS,军用车辆,3,7,qmp_n:m60tts,assets/qmp_n/jsondefs/vehicles/2 - tanks/m60tts.json
+qmp_n:bredly3,M6后卫 1996年型,军用车辆,6,9,qmp_n:bredly3,assets/qmp_n/jsondefs/vehicles/2 - tanks/bredly3.json
+qmp_s:btrd_1,R-440“水晶-BD”空降终端卫星通信站 1974年型,军用车辆,8,17,qmp_s:btrd_1,assets/qmp_s/jsondefs/vehicles/2 - tanks/btrd_1.json
+qmp_s:sprutb_base,2A45M Sprut-B,军用车辆,1,8,,assets/qmp_s/jsondefs/vehicles/1 - trucks/sprutb_base.json
+qmp_s:t72_1974,T-72A 1974年型,军用车辆,4,7,qmp_s:t72_1974,assets/qmp_s/jsondefs/vehicles/2 - tanks/t72_1974.json
+qmp_s:t72_1975,T-72A 1975年型,军用车辆,4,8,qmp_s:t72_1975,assets/qmp_s/jsondefs/vehicles/2 - tanks/t72_1975.json
+qmp_s:t72_1980,T-72A 1980年型,军用车辆,4,8,qmp_s:t72_1980,assets/qmp_s/jsondefs/vehicles/2 - tanks/t72_1980.json
+qmp_s:t72_1983,T-72A 1983年型,军用车辆,4,8,qmp_s:t72_1983,assets/qmp_s/jsondefs/vehicles/2 - tanks/t72_1983.json
+qmp_s:t72amt,T-72AMT 2017年型,军用车辆,3,8,qmp_s:t72amt,assets/qmp_s/jsondefs/vehicles/2 - tanks/t72amt.json
+qmp_s:t72av,T-72AV 1985年型,军用车辆,3,8,qmp_s:t72av,assets/qmp_s/jsondefs/vehicles/2 - tanks/t72av.json
+qmp_s:t72b,T-72B 1985年型,军用车辆,3,8,qmp_s:t72b,assets/qmp_s/jsondefs/vehicles/2 - tanks/t72b.json
+qmp_s:t72b_2,T-72B Mangal Monster 2023年型,军用车辆,3,8,qmp_s:t72b_2,assets/qmp_s/jsondefs/vehicles/2 - tanks/t72b_2.json
+qmp_s:t72b3_2011,T-72B3 2011年型,军用车辆,3,8,qmp_s:t72b3_2011,assets/qmp_s/jsondefs/vehicles/2 - tanks/t72b3_2011.json
+qmp_s:t72b3_2014,T-72B3 2014年型,军用车辆,3,8,qmp_s:t72b3_2014,assets/qmp_s/jsondefs/vehicles/2 - tanks/t72b3_2014.json
+qmp_s:t72b3_2016,T-72B3 2016年型,军用车辆,3,8,qmp_s:t72b3_2016,assets/qmp_s/jsondefs/vehicles/2 - tanks/t72b3_2016.json
+qmp_s:ural4320,乌拉尔-4320,军用车辆,5,9,qmp_n:ural4320,assets/qmp_s/jsondefs/vehicles/1 - trucks/ural4320.json
+qmp_s:varta2,瓦塔-2,军用车辆,6,8,qmp_n:varta2,assets/qmp_s/jsondefs/vehicles/1 - trucks/varta2.json
+qmp_s:varta2_dshk,瓦塔-2 · DShK,军用车辆,6,8,,assets/qmp_s/jsondefs/vehicles/1 - trucks/varta2_dshk.json
+qmp_s:varta2_m2,瓦塔-2 · M2,军用车辆,6,8,,assets/qmp_s/jsondefs/vehicles/1 - trucks/varta2_m2.json
+qmp_n:maxxpro,万国 MaxxPro,军用车辆,5,8,qmp_n:maxxpro,assets/qmp_n/jsondefs/vehicles/1 - trucks/maxxpro.json
+qmp_n:maxxpro_dshk,万国MaxxPro 2007年型，配备DSHK重机枪,军用车辆,5,8,,assets/qmp_n/jsondefs/vehicles/1 - trucks/maxxpro_dshk.json
+qmp_n:maxxpro_m2,万国MaxxPro 2007年型，配备M2勃朗宁重机枪,军用车辆,5,8,,assets/qmp_n/jsondefs/vehicles/1 - trucks/maxxpro_m2.json
+qmp_n:maxxpro_mk19,万国MaxxPro 2007年型，配备MK-19榴弹发射器,军用车辆,5,8,,assets/qmp_n/jsondefs/vehicles/1 - trucks/maxxpro_mk19.json
+qmp_n:leopard2a5,豹2A5,军用车辆,3,8,qmp_n:leopard2a5,assets/qmp_n/jsondefs/vehicles/2 - tanks/leopard2a5.json
+qmp_n:leopard2a7hu,豹2A7HU,军用车辆,3,8,qmp_n:leopard2a7hu,assets/qmp_n/jsondefs/vehicles/2 - tanks/leopard2a7hu.json
+qmp_n:leopard2a7,豹2A7V,军用车辆,3,8,qmp_n:leopard2a7,assets/qmp_n/jsondefs/vehicles/2 - tanks/leopard2a7.json
+mtsofficialpack:ft17,雷诺FT,军用车辆,4,7,mtsofficialpack:ft17_blue,assets/mtsofficialpack/jsondefs/vehicles/ft17.json
+mtsofficialpack:pzlp11,PZL P11.c,军用飞机,4,13,mtsofficialpack:pzlp11,assets/mtsofficialpack/jsondefs/vehicles/pzlp11.json
+mtsofficialpack:pzl37los,PZL.37B 麋鹿,军用飞机,5,22,mtsofficialpack:pzl37los_arctic,assets/mtsofficialpack/jsondefs/vehicles/pzl37los.json
+immersive_aircraft:warship,武装飞艇,军用飞机,1,0,immersive_aircraft:warship,assets/immersive_aircraft/objects/warship.bbmodel
+belroftmotors:trailer_cars,M271 汽车运输半挂车,拖车,1,6,belroftmotors:trailer_cars,assets/belroftmotors/jsondefs/vehicles/trailer_cars.json
+belroftmotors:trailer_trucks,M271-1 卡车运输半挂车,拖车,1,6,belroftmotors:trailer_trucks,assets/belroftmotors/jsondefs/vehicles/trailer_trucks.json
+belroftmotors:trailer_dry_van,厢式货运半挂车,拖车,17,48,belroftmotors:trailer_dry_van,assets/belroftmotors/jsondefs/vehicles/trailer_dry_van.json
+belroftmotors:trailer_tanker,罐式半挂车,拖车,17,9,belroftmotors:trailer_tanker,assets/belroftmotors/jsondefs/vehicles/trailer_tanker.json
+belroftmotors:boat_trailer,船只拖车,拖车,1,6,belroftmotors:boat_trailer,assets/belroftmotors/jsondefs/vehicles/boat_trailer.json
+oamp:ecoline,Ecoline 厢式车,民用车辆,1,16,oamp:ecoline_white,assets/oamp/jsondefs/vehicles/ecoline.json
+mtsofficialpack:gmcbrig,GMC 准将,民用车辆,11,20,mtsofficialpack:gmcbrig_black,assets/mtsofficialpack/jsondefs/vehicles/gmcbrig.json
+mtsofficialpack:scout,侦察兵,民用车辆,14,20,mtsofficialpack:scout_black,assets/mtsofficialpack/jsondefs/vehicles/scout.json
+oamp:highwayman,公路劫匪,民用车辆,9,13,oamp:highwayman_blue,assets/oamp/jsondefs/vehicles/highwayman.json
+oamp:luxorama,华览号,民用车辆,18,19,oamp:luxorama_black / oamp:luxorama_taxi,assets/oamp/jsondefs/vehicles/luxorama.json
+oamp:cagouille,卡古耶,民用车辆,19,20,oamp:cagouille_black,assets/oamp/jsondefs/vehicles/cagouille.json
+belroftmotors:keeper_fire_chief,卫士消防指挥车,民用车辆,1,18,,assets/belroftmotors/jsondefs/vehicles/keeper_fire_chief.json
+belroftmotors:keeper_police,卫士警用越野车,民用车辆,3,18,,assets/belroftmotors/jsondefs/vehicles/keeper_police.json
+belroftmotors:keeper,卫士越野车,民用车辆,17,18,belroftmotors:keeper_black,assets/belroftmotors/jsondefs/vehicles/keeper.json
+belroftmotors:harpy,哈比卡车,民用车辆,17,21,belroftmotors:harpy_black,assets/belroftmotors/jsondefs/vehicles/harpy.json
+mtsofficialpack:quad,四轮全地形车,民用车辆,8,7,mtsofficialpack:quad,assets/mtsofficialpack/jsondefs/vehicles/quad.json
+belroftmotors:brotchen,圆面包轿车,民用车辆,18,19,belroftmotors:brotchen_black,assets/belroftmotors/jsondefs/vehicles/brotchen.json
+belroftmotors:horizon,地平线轿车,民用车辆,18,19,belroftmotors:horizon_black,assets/belroftmotors/jsondefs/vehicles/horizon.json
+oamp:escargot,埃斯卡戈,民用车辆,16,19,oamp:escargot_black,assets/oamp/jsondefs/vehicles/escargot.json
+belroftmotors:citadel,堡垒牵引车,民用车辆,17,18,belroftmotors:citadel,assets/belroftmotors/jsondefs/vehicles/citadel.json
+oamp:vwbus,大众巴适,民用车辆,1,16,oamp:vwbus_red,assets/oamp/jsondefs/vehicles/vwbus.json
+belroftmotors:emperor_fire_chief,帝皇消防指挥车,民用车辆,1,18,,assets/belroftmotors/jsondefs/vehicles/emperor_fire_chief.json
+belroftmotors:emperor_police,帝皇警用轿车,民用车辆,9,18,,assets/belroftmotors/jsondefs/vehicles/emperor_police.json
+belroftmotors:emperor,帝皇轿车,民用车辆,18,19,belroftmotors:emperor_black,assets/belroftmotors/jsondefs/vehicles/emperor.json
+belroftmotors:conquest,征服者皮卡,民用车辆,17,21,belroftmotors:conquest_black,assets/belroftmotors/jsondefs/vehicles/conquest.json
+belroftmotors:conquest_police,征服者警用皮卡,民用车辆,7,21,,assets/belroftmotors/jsondefs/vehicles/conquest_police.json
+belroftmotors:adventure,探险者厢式车,民用车辆,17,26,belroftmotors:adventure,assets/belroftmotors/jsondefs/vehicles/adventure.json
+belroftmotors:adventure_ambulance,探险者救护车,民用车辆,3,27,,assets/belroftmotors/jsondefs/vehicles/adventure_ambulance.json
+belroftmotors:adventure_police,探险者警车,民用车辆,9,26,,assets/belroftmotors/jsondefs/vehicles/adventure_police.json
+oamp:stationmerc,旅行车,民用车辆,14,28,oamp:stationmerc_beige,assets/oamp/jsondefs/vehicles/stationmerc.json
+mtsofficialpack:merc230,梅赛德斯,民用车辆,17,18,mtsofficialpack:merc230,assets/mtsofficialpack/jsondefs/vehicles/merc230.json
+mtsofficialpack:firetruck,消防车,民用车辆,1,19,mtsofficialpack:firetruck,assets/mtsofficialpack/jsondefs/vehicles/firetruck.json
+belroftmotors:bullfrog,牛蛙肌肉车,民用车辆,12,17,belroftmotors:bullfrog,assets/belroftmotors/jsondefs/vehicles/bullfrog.json
+mtsofficialpack:fordmustang69,福特野马,民用车辆,13,13,mtsofficialpack:fordmustang69_black,assets/mtsofficialpack/jsondefs/vehicles/fordmustang69.json
+oamp:camaro,科迈罗,民用车辆,14,19,oamp:camaro_black,assets/oamp/jsondefs/vehicles/camaro.json
+belroftmotors:nugget,金粒三轮车,民用车辆,15,12,belroftmotors:nugget,assets/belroftmotors/jsondefs/vehicles/nugget.json
+belroftmotors:nugget_police,金粒警用三轮车,民用车辆,3,13,,assets/belroftmotors/jsondefs/vehicles/nugget_police.json
+belroftmotors:silver,雪银摩托车,民用车辆,12,4,belroftmotors:silver_black,assets/belroftmotors/jsondefs/vehicles/silver.json
+immersive_aircraft:biplane,双翼机,民用飞机,1,0,immersive_aircraft:biplane,assets/immersive_aircraft/objects/biplane.bbmodel
+immersive_aircraft:quadrocopter,四旋翼直升机,民用飞机,1,0,immersive_aircraft:quadrocopter,assets/immersive_aircraft/objects/quadrocopter.bbmodel
+mtsofficialpack:skyhawk,天鹰,民用飞机,12,20,mtsofficialpack:skyhawk_blackorange,assets/mtsofficialpack/jsondefs/vehicles/skyhawk.json
+immersive_aircraft:gyrodyne,旋翼机,民用飞机,1,0,immersive_aircraft:gyrodyne,assets/immersive_aircraft/objects/gyrodyne.bbmodel
+mtsofficialpack:e500,日食500,民用飞机,7,18,mtsofficialpack:e500,assets/mtsofficialpack/jsondefs/vehicles/e500.json
+mtsofficialpack:mc172,橡木塞斯纳172,民用飞机,11,12,mtsofficialpack:mc172,assets/mtsofficialpack/jsondefs/vehicles/mc172.json
+mtsofficialpack:vulcanair,火神,民用飞机,16,26,mtsofficialpack:vulcanair_blackred,assets/mtsofficialpack/jsondefs/vehicles/vulcanair.json
+mtsofficialpack:trimotor,福特三发,民用飞机,4,36,mtsofficialpack:trimotor_black,assets/mtsofficialpack/jsondefs/vehicles/trimotor.json
+mtsofficialpack:comanche,科曼奇,民用飞机,7,18,mtsofficialpack:comanche,assets/mtsofficialpack/jsondefs/vehicles/comanche.json
+immersive_aircraft:bamboo_hopper,竹制浮筒飞机,民用飞机,1,0,immersive_aircraft:bamboo_hopper,assets/immersive_aircraft/objects/bamboo_hopper.bbmodel
+mtsofficialpack:bell206,贝尔 206,民用飞机,14,20,mtsofficialpack:bell206_black,assets/mtsofficialpack/jsondefs/vehicles/bell206.json
+mtsofficialpack:bell47g,贝尔47G,民用飞机,4,15,mtsofficialpack:bell47g,assets/mtsofficialpack/jsondefs/vehicles/bell47g.json
+immersive_aircraft:cargo_airship,货运飞艇,民用飞机,1,0,immersive_aircraft:cargo_airship,assets/immersive_aircraft/objects/cargo_airship.bbmodel
+immersive_aircraft:airship,飞艇,民用飞机,1,0,immersive_aircraft:airship,assets/immersive_aircraft/objects/airship.bbmodel
+belroftmotors:starfish,海星号船艇,船只,21,44,belroftmotors:starfish_black,assets/belroftmotors/jsondefs/vehicles/starfish.json
+belroftmotors:corallum,珊瑚号船艇,船只,22,29,belroftmotors:corallum_black,assets/belroftmotors/jsondefs/vehicles/corallum.json
+belroftmotors:corallum_police,珊瑚号警用船艇,船只,4,29,,assets/belroftmotors/jsondefs/vehicles/corallum_police.json
+belroftmotors:fisker_type_a,菲斯克小艇,船只,16,18,belroftmotors:fisker_type_a_black,assets/belroftmotors/jsondefs/vehicles/fisker_type_a.json
+belroftmotors:fisker_type_b,菲斯克小艇（B型）,船只,16,18,belroftmotors:fisker_type_b,assets/belroftmotors/jsondefs/vehicles/fisker_type_b.json
+,侦察兵乙烯基软顶,民用车辆,,,mtsofficialpack:scouthardtop_vinyl,未匹配，保留原档案
+,2S25 章鱼-SD,旧版载具,,,qmp_n:sprutb_base,未匹配，保留原档案
+,MT-LB 装甲输送车,军用车辆,,,mtsofficialcombatpack:apc_mtlb,未匹配，保留原档案
+,BMP-2M 步兵战车,军用车辆,,,mtsofficialcombatpack:ifv_bmp2,未匹配，保留原档案
+,BMP-3 步兵战车,军用车辆,,,mtsofficialcombatpack:ifv_bmp3,未匹配，保留原档案
+,M2 布雷德利步兵战车,军用车辆,,,mtsofficialcombatpack:ifv_bradley,未匹配，保留原档案
+,虎式 TIGR-M,军用车辆,,,mtsofficialcombatpack:imv_tigr_m,未匹配，保留原档案
+,VARTA 装甲车,军用车辆,,,mtsofficialcombatpack:imv_varta,未匹配，保留原档案
+,2S38 自行高炮,军用车辆,,,mtsofficialcombatpack:spaag_2s38,未匹配，保留原档案
+,豹 2A7V 主战坦克,军用车辆,,,mtsofficialcombatpack:tank_leo2a7,未匹配，保留原档案
+,T-72B3 主战坦克,军用车辆,,,mtsofficialcombatpack:tank_t72,未匹配，保留原档案
+,乌拉尔卡车,军用车辆,,,mtsofficialcombatpack:truck_ural,未匹配，保留原档案
+,Crocodile,民用车辆,,,oamp:crocodile,未匹配，保留原档案
+,Ikarus,民用车辆,,,oamp:ikarus,未匹配，保留原档案
+,Cosmos,民用车辆,,,belroftmotors:cosmos,未匹配，保留原档案
+,Galore,民用车辆,,,belroftmotors:galore,未匹配，保留原档案
+,Paragon,民用车辆,,,belroftmotors:paragon,未匹配，保留原档案
+,Sunset,民用车辆,,,belroftmotors:sunset,未匹配，保留原档案
+,Voyager,民用车辆,,,belroftmotors:voyager,未匹配，保留原档案

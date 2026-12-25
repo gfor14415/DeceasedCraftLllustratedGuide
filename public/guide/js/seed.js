@@ -171,110 +171,6 @@ window.WZ_SEED = {
   ],
   machines: [
     {
-      id: "mc_create_power",
-      name: "Create 动力系统",
-      mod: "Create",
-      category: "动力与传动",
-      stage: "前期",
-      purpose: "用风车、水车或手摇曲柄产生应力（SU），通过传动杆、齿轮驱动全套 Create 机器。",
-      howToGet: "前期即可制作。手摇曲柄是最简单的起步动力；风车/水车适合稳定供能。",
-      materials: "安山合金、木板、传动杆、齿轮",
-      tips: "SU 是总应力，RPM 是转速。机器转速越高处理越快，但消耗的 SU 也越高。工程师护目镜可查看机器应力，应力计可查看总容量。部分机器需要指定转向（如鼓风机）。",
-      blockIds: ["create:shaft", "create:cogwheel", "create:large_cogwheel", "create:rotation_speed_controller"],
-      source: "DeceasedCraft Wiki · Getting Started With Technology"
-    },
-    {
-      id: "mc_mechanical_press",
-      name: "机械压床",
-      mod: "Create",
-      category: "加工与制造",
-      stage: "前期",
-      purpose: "压制金属板、制造齿轮与部分合成材料。",
-      howToGet: "Create 基础加工机器，前期用动力系统驱动。",
-      materials: "安山合金、铁板、传动部件",
-      tips: "256 RPM 的压床比 32 RPM 快得多。批量压板时优先提高转速并保证 SU 充足。",
-      blockIds: [],
-      source: "DeceasedCraft Wiki · Getting Started With Technology"
-    },
-    {
-      id: "mc_crushing_wheel",
-      name: "粉碎轮",
-      mod: "Create",
-      category: "加工与制造",
-      stage: "前期",
-      purpose: "粉碎矿石提高产量，也可处理部分材料。",
-      howToGet: "Create 加工机器，成对放置并反向旋转。",
-      materials: "安山合金、石砖、传动部件",
-      tips: "两个粉碎轮需要向内对转才能把产物送到下方。注意转速与 SU 消耗。",
-      blockIds: [],
-      source: "DeceasedCraft Wiki · Getting Started With Technology"
-    },
-    {
-      id: "mc_encased_fan",
-      name: "鼓风机",
-      mod: "Create",
-      category: "加工与制造",
-      stage: "前期",
-      purpose: "批量洗涤、烟熏、缠魂、批量冲洗等处理；也可用于推动实体。",
-      howToGet: "Create 基础机器，放在方块后方并接入动力。",
-      materials: "安山合金、铁板、传动部件",
-      tips: "顺时针/逆时针决定推或吸。处理物品时需要在气流路径上放置对应方块（水、火、灵魂火等）。",
-      blockIds: [],
-      source: "DeceasedCraft Wiki · Getting Started With Technology"
-    },
-    {
-      id: "mc_mechanical_drill",
-      name: "动力钻头",
-      mod: "Create",
-      category: "加工与制造",
-      stage: "中期",
-      purpose: "自动采矿、破坏方块，可装在机械臂或矿车上。",
-      howToGet: "荒地工厂、铁储物柜等战利品中可开出；也可自行制作。",
-      materials: "安山合金、铁、齿轮",
-      tips: "可配合机械臂做自动采矿阵列。注意转速与应力，挖掘硬度高的方块需要更高转速。",
-      blockIds: ["create:mechanical_drill"],
-      source: "战利品表 · 荒地"
-    },
-    {
-      id: "mc_mechanical_crafter",
-      name: "动力合成器",
-      mod: "Create",
-      category: "加工与制造",
-      stage: "中期",
-      purpose: "自动合成，配合传送带与机械臂可搭全自动生产线。",
-      howToGet: "郊区住宅-C 等建筑内可生成；也可自行制作。",
-      materials: "安山合金、黄铜、齿轮、合成部件",
-      tips: "用转速控制器精确控制合成速度。配方需要在合成器中配置，建议先用 JEI 确认。",
-      blockIds: ["create:mechanical_crafter"],
-      source: "建筑方块表 · 郊区住宅-C"
-    },
-    {
-      id: "mc_electric_motor",
-      name: "电动马达",
-      mod: "Create Crafts & Additions",
-      category: "动力与传动",
-      stage: "中期",
-      purpose: "把 FE 电力转换为 Create 的应力，是电力与机械动力的桥梁。",
-      howToGet: "荒地工厂等战利品可开出；也可制作。",
-      materials: "铜、铁、线圈、安山合金",
-      tips: "适合用发电机驱动 Create 机器，摆脱风车/水车的场地限制。注意输入电压与转速。",
-      blockIds: ["createaddition:electric_motor"],
-      source: "战利品表 · 荒地"
-    },
-    {
-      id: "mc_alternator",
-      name: "交流发电机",
-      mod: "Create Crafts & Additions",
-      category: "发电与能源",
-      stage: "中期",
-      purpose: "把 Create 的应力转换为 FE 电力，给沉浸工程、精致存储等设备供电。",
-      howToGet: "制作获得；需要稳定动力源。",
-      materials: "铜、铁、线圈、安山合金",
-      tips: "需要达到指定 RPM 才能正常发电。用转速控制器稳定转速，避免电压波动。",
-      blockIds: ["createaddition:alternator"],
-      source: "DeceasedCraft Wiki · First Refined Storage System"
-    },
-    {
       id: "mc_thermoelectric",
       name: "热传导发电机",
       mod: "Immersive Engineering",
@@ -288,19 +184,6 @@ window.WZ_SEED = {
       source: "DeceasedCraft Wiki · First Refined Storage System"
     },
     {
-      id: "mc_diesel",
-      name: "柴油发电机",
-      mod: "Create Diesel Generators",
-      category: "发电与能源",
-      stage: "中后期",
-      purpose: "燃烧汽油/柴油产生大量 FE，适合中后期基地供电。",
-      howToGet: "制作获得；需要燃油产业链。",
-      materials: "钢、铜、机械部件",
-      tips: "需要先建立原油/汽油生产与储存。注意燃料消耗与噪音，建议放在基地外围。",
-      blockIds: ["createdieselgenerators:gasoline"],
-      source: "战利品表 · 荒地"
-    },
-    {
       id: "mc_refined_storage",
       name: "精致存储系统",
       mod: "Refined Storage",
@@ -309,7 +192,7 @@ window.WZ_SEED = {
       purpose: "集中存储与检索所有物品，支持合成终端、自动合成与网络访问。",
       howToGet: "办公室建筑可搜到控制器、合成终端、存储组件与线缆；磁盘驱动器可在 Office Tower 2 地下室找到；铝可在机械工坊找到。",
       materials: "控制器、磁盘驱动器、存储方块/磁盘、线缆、电源",
-      tips: "先用热传导发电机或交流发电机供电。16k/64k 存储方块可直接在战利品中开出。网络铺好后用合成终端远程取物。",
+      tips: "先用热传导发电机供电。16k/64k 存储方块可直接在战利品中开出。网络铺好后用合成终端远程取物。",
       blockIds: ["refinedstorage:16k_storage_block", "refinedstorage:64k_storage_block", "refinedstorage:network_receiver", "refinedstorage:network_transmitter"],
       source: "DeceasedCraft Wiki · First Refined Storage System"
     },
@@ -352,19 +235,6 @@ window.WZ_SEED = {
       blockIds: ["immersiveengineering:capacitor_mv"],
       source: "战利品表 · 荒地"
     },
-    {
-      id: "mc_blaze_burner",
-      name: "烈焰人燃烧室",
-      mod: "Create",
-      category: "动力与传动",
-      stage: "中期",
-      purpose: "为烈焰人提供燃料并产生热量，用于批量烟熏、焚烧等生产线。",
-      howToGet: "荒地等建筑内可生成。",
-      materials: "安山合金、铁板",
-      tips: "需要烈焰人作为热源。配合鼓风机可做自动烟熏/焚烧线。",
-      blockIds: ["create:blaze_burner"],
-      source: "战利品表 · 荒地"
-    }
   ]
 };
 

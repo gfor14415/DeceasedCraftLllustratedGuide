@@ -9,10 +9,13 @@ try {
   // 生产环境由平台注入环境变量
 }
 
-const endpoint = process.env.RUSTFS_ENDPOINT;
-const bucket = process.env.RUSTFS_BUCKET ?? 'wzsj-media';
-const accessKeyId = process.env.RUSTFS_ACCESS_KEY;
-const secretAccessKey = process.env.RUSTFS_SECRET_KEY;
+/* 对象存储配置：优先 S3_*，兼容旧的 RUSTFS_*（迁移期两套都可以）。
+   Cloudflare R2 同样走 S3 协议，换成 R2 只需要改这几项环境变量。 */
+const endpoint = process.env.S3_ENDPOINT ?? process.env.RUSTFS_ENDPOINT;
+const bucket = process.env.S3_BUCKET ?? process.env.RUSTFS_BUCKET ?? 'wzsj-media';
+const accessKeyId = process.env.S3_ACCESS_KEY ?? process.env.RUSTFS_ACCESS_KEY;
+const secretAccessKey = process.env.S3_SECRET_KEY ?? process.env.RUSTFS_SECRET_KEY;
+const region = process.env.S3_REGION ?? 'us-east-1';
 
 export const OBJECT_BUCKET = bucket;
 export const hasObjectStore = Boolean(endpoint && accessKeyId && secretAccessKey);
@@ -20,7 +23,7 @@ export const hasObjectStore = Boolean(endpoint && accessKeyId && secretAccessKey
 const client = hasObjectStore
   ? new S3Client({
       endpoint,
-      region: 'us-east-1',
+      region,
       forcePathStyle: true,
       credentials: { accessKeyId: accessKeyId as string, secretAccessKey: secretAccessKey as string }
     })

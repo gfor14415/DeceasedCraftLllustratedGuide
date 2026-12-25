@@ -1,0 +1,184 @@
+﻿NPC,商品,物品或变体 ID,数量,价格,货币或交换物,库存,补货间隔(tick),每次补货,商品标识
+布莱克,线缆,refinedstorage:cable,2,2,末日币块,64,8000,64,npc_blake/cable
+布莱克,成型面板,refinedstorage:constructor,1,4,末日币块,32,8000,32,npc_blake/constructor
+布莱克,破坏面板,refinedstorage:destructor,1,4,末日币块,32,8000,32,npc_blake/destructor
+布莱克,输入总线,refinedstorage:importer,1,4,末日币块,32,8000,32,npc_blake/importer
+布莱克,1k 存储元件,refinedstorage:1k_storage_part,1,6,末日币块,32,8000,32,npc_blake/1k_storage_part
+布莱克,4k 存储元件,refinedstorage:4k_storage_part,1,8,末日币块,16,8000,16,npc_blake/4k_storage_part
+布莱克,磁盘外壳,refinedstorage:storage_housing,1,2,末日币块,32,8000,32,npc_blake/storage_housing
+布莱克,机器外壳,refinedstorage:machine_casing,1,1,末日币块,-1,0,0,npc_blake/machine_casing
+布莱克,控制器,refinedstorage:controller,1,4,末日币块,16,8000,16,npc_blake/controller
+布莱克,磁盘操纵器,refinedstorage:disk_manipulator,1,4,末日币块,-1,0,0,npc_blake/disk_manipulator
+布莱克,磁盘驱动器,refinedstorage:disk_drive,1,4,末日币块,-1,0,0,npc_blake/disk_drive
+布莱克,合成终端,refinedstorage:crafting_grid,1,4,末日币块,-1,0,0,npc_blake/crafting_grid
+布莱克,无线合成终端,refinedstorageaddons:wireless_crafting_grid,1,2,末日币块,-1,0,0,npc_blake/wireless_crafting_grid
+布莱克,继电器,refinedstorage:relay,1,6,末日币块,-1,0,0,npc_blake/relay
+布莱克,无线访问点,refinedstorage:wireless_transmitter,1,2,末日币块,-1,0,0,npc_blake/wireless_transmitter
+布莱克,输出总线,refinedstorage:exporter,1,4,末日币块,-1,0,0,npc_blake/exporter
+查理,9mm 手枪弹,tacz:9mm,15,15,末日币,-1,0,0,npc_charlie/ammo
+查理,.45 ACP 手枪弹,tacz:45acp,15,15,末日币,-1,0,0,npc_charlie/ammo_3
+查理,12 号口径霰弹,tacz:12g,6,15,末日币,40,8000,40,npc_charlie/ammo_2
+查理,.357 马格南 手枪弹,tacz:357mag,6,15,末日币,40,8000,40,npc_charlie/ammo_4
+查理,.50 AE 手枪弹,tacz:50ae,6,15,末日币,40,8000,40,npc_charlie/ammo_5
+查理,5.56x45mm 步枪弹,tacz:556x45,10,15,末日币,60,8000,60,npc_charlie/ammo_6
+查理,7.62x39mm 步枪弹,tacz:762x39,10,15,末日币,60,8000,60,npc_charlie/ammo_7
+查理,5.8x42mm 步枪弹,tacz:58x42,10,10,末日币,60,8000,60,npc_charlie/item_20
+查理,盖革计数器,hazardous:geiger_counter,1,10,末日币块,6,8000,6,npc_charlie/geiger_counter
+查理,dosimeter,hazardous:dosimeter,1,10,末日币块,6,8000,6,npc_charlie/item_19
+查理,中级盔甲组件,deceasedcraft:intermediate_armor_component,1,20,末日币块,16,8000,16,npc_charlie/intermediate_armor_component
+查理,Saiga-12,gz:sasg_12,1,20,末日币块,2,8000,2,npc_charlie/modern_kinetic_gun
+查理,莫辛-纳甘截短手枪,bf1:obrez,1,12,末日币块,2,8000,2,npc_charlie/modern_kinetic_gun_2
+查理,SPR-15 HB “射手座” 反狙击步枪,tacz:spr15hb,1,20,末日币块,2,8000,2,npc_charlie/modern_kinetic_gun_3
+查理,永恒 .50 Z型,tacz:timeless50,1,12,末日币块,2,8000,2,npc_charlie/modern_kinetic_gun_4
+查理,Hsp 生存手枪,rebel:hsp,1,32,高面额末日币块,2,8000,2,npc_charlie/modern_kinetic_gun_5
+查理,维拉·佩罗萨 冲锋枪,bf1:vp1915,1,12,末日币块,2,8000,2,npc_charlie/modern_kinetic_gun_6
+查理,SMG08/18 冲锋枪,bf1:smg0818,1,12,末日币块,2,8000,2,npc_charlie/modern_kinetic_gun_7
+查理,步枪组装元件,deceasedcraft:rifle_assembly_parts,1,10,末日币块,16,8000,16,npc_charlie/item_21
+查理,防毒面具蓝图,deceasedcraft:gas_mask_blueprint,1,24,末日币块,4,8000,4,npc_charlie/gas_mask_blueprint
+查理,步枪组装元件蓝图,deceasedcraft:rifle_assembly_parts_blueprint,1,48,末日币块,4,8000,4,npc_charlie/rifle_assembly_parts_blueprint
+奥尔托博士,64k 存储元件,refinedstorage:64k_storage_part,1,32,末日币块,8,8000,4,npc_dr.alto/item_1
+奥尔托博士,4096k 流体存储原件,refinedstorage:4096k_fluid_storage_part,1,32,末日币块,8,8000,4,npc_dr.alto/item_2
+奥尔托博士,网络接收器,refinedstorage:network_receiver,1,32,高面额末日币块,4,8000,4,npc_dr.alto/item_3
+奥尔托博士,网络变送器,refinedstorage:network_transmitter,1,32,高面额末日币块,4,8000,4,npc_dr.alto/item_4
+奥尔托博士,网卡,refinedstorage:network_card,1,6,末日币块,16,8000,16,npc_dr.alto/item_5
+奥尔托博士,权限卡,refinedstorage:security_card,1,6,末日币块,16,8000,16,npc_dr.alto/item_6
+奥尔托博士,速度升级,refinedstorage:speed_upgrade,1,24,末日币块,8,8000,8,npc_dr.alto/item_7
+奥尔托博士,范围升级,refinedstorage:range_upgrade,1,24,末日币块,8,8000,8,npc_dr.alto/item_8
+奥尔托博士,合成升级,refinedstorage:crafting_upgrade,1,24,末日币块,8,8000,8,npc_dr.alto/item_9
+奥尔托博士,堆叠升级,refinedstorage:stack_upgrade,1,24,末日币块,8,8000,1,npc_dr.alto/item_10
+奥尔托博士,X因子,deceasedcraft:x_factor,1,12,biomass,8,8000,1,npc_dr.alto/item_11
+泰伯格海因医生,布,apocalypsenow:cloth,6,10,末日币,64,8000,64,npc_dr.tyberghein/cloth
+泰伯格海因医生,冰线,legendarysurvivaloverhaul:cold_string,1,3,末日币,64,8000,64,npc_dr.tyberghein/cold_string
+泰伯格海因医生,炽线,legendarysurvivaloverhaul:warm_string,1,3,末日币,64,8000,64,npc_dr.tyberghein/warm_string
+泰伯格海因医生,烈焰棒,minecraft:blaze_rod,1,32,末日币,64,8000,64,npc_dr.tyberghein/blaze_rod
+泰伯格海因医生,治愈草药,legendarysurvivaloverhaul:healing_herbs,1,6,末日币,64,8000,64,npc_dr.tyberghein/healing_herbs
+泰伯格海因医生,绷带,legendarysurvivaloverhaul:bandage,1,10,末日币,64,8000,64,npc_dr.tyberghein/bandage
+泰伯格海因医生,滋补药剂,legendarysurvivaloverhaul:tonic,1,16,末日币,32,8000,32,npc_dr.tyberghein/tonic
+泰伯格海因医生,医疗包,legendarysurvivaloverhaul:medkit,1,32,末日币,16,8000,16,npc_dr.tyberghein/medkit
+泰伯格海因医生,止痛针,legendarysurvivaloverhaul:morphine,1,16,末日币,-1,0,0,npc_dr.tyberghein/morphine
+泰伯格海因医生,心之容器,legendarysurvivaloverhaul:heart_container,1,16,末日币块,5,8000,5,npc_dr.tyberghein/heart_container
+泰伯格海因医生,heat resistance ring,legendarysurvivaloverhaul:heat_resistance_ring,1,32,末日币块,4,8000,4,npc_dr.tyberghein/heat_resistance_ring
+泰伯格海因医生,cold resistance ring,legendarysurvivaloverhaul:cold_resistance_ring,1,32,末日币块,4,8000,4,npc_dr.tyberghein/cold_resistance_ring
+泰伯格海因医生,sun fern seeds,legendarysurvivaloverhaul:sun_fern_seeds,1,8,末日币块,4,8000,4,npc_dr.tyberghein/sun_fern_seeds
+泰伯格海因医生,ice fern seeds,legendarysurvivaloverhaul:ice_fern_seeds,1,8,末日币块,4,8000,4,npc_dr.tyberghein/ice_fern_seeds
+泰伯格海因医生,基础盔甲组件,deceasedcraft:basic_armor_component,1,32,末日币,4,8000,4,npc_dr.tyberghein/basic_armor_component
+泰伯格海因医生,基础盔甲组件蓝图,deceasedcraft:basic_armor_component_blueprint,1,16,末日币块,4,8000,4,npc_dr.tyberghein/basic_armor_component_blueprint
+艾米丽·卡特,.45 ACP 手枪弹,tacz:45acp,15,12,末日币,10,8000,10,npc_emilycarter/ammo
+艾米丽·卡特,9mm 手枪弹,tacz:9mm,15,12,末日币,10,8000,10,npc_emilycarter/ammo_2
+艾米丽·卡特,.357 马格南 手枪弹,tacz:357mag,6,12,末日币,10,8000,10,npc_emilycarter/ammo_3
+艾米丽·卡特,.50 AE 手枪弹,tacz:50ae,6,12,末日币,10,8000,10,npc_emilycarter/ammo_4
+艾米丽·卡特,12 号口径霰弹,tacz:12g,6,12,末日币,10,8000,10,npc_emilycarter/ammo_5
+艾米丽·卡特,末日币,apocalypsenow:money,2,32,骨粉,100,8000,100,npc_emilycarter/money
+艾米丽·卡特,末日币,apocalypsenow:money,4,16,白色羊毛,100,8000,100,npc_emilycarter/money_2
+艾米丽·卡特,末日币,apocalypsenow:money,4,16,皮革,100,8000,100,npc_emilycarter/money_3
+艾米丽·卡特,铅锭,immersiveengineering:ingot_lead,1,8,末日币,-1,0,0,npc_emilycarter/ingot_lead
+艾米丽·卡特,火药,minecraft:gunpowder,1,8,末日币,-1,0,0,npc_emilycarter/gunpowder
+艾米丽·卡特,P320 手枪,tacz:p320,1,4,末日币块,4,8000,4,npc_emilycarter/modern_kinetic_gun
+艾米丽·卡特,M1911 手枪,tacz:m1911,1,4,末日币块,4,8000,4,npc_emilycarter/modern_kinetic_gun_2
+艾米丽·卡特,手枪组装元件蓝图,deceasedcraft:pistol_assembly_parts_blueprint,1,16,末日币块,4,8000,2,npc_emilycarter/pistol_assembly_parts_blueprint
+艾米丽·卡特,smg assembly parts blueprint,deceasedcraft:smg_assembly_parts_blueprint,1,24,末日币块,4,8000,1,npc_emilycarter/smg_assembly_parts_blueprint
+艾米丽·卡特,配件组装元件蓝图,deceasedcraft:attachment_assembly_parts_blueprint,1,24,末日币块,4,8000,4,npc_emilycarter/item_15
+福特,铁锭,minecraft:iron_ingot,1,10,末日币,64,8000,64,npc_ford/iron_ingot
+福特,铅锭,immersiveengineering:ingot_lead,1,16,末日币,64,8000,64,npc_ford/ingot_lead
+福特,铜锭,minecraft:copper_ingot,1,10,末日币,64,8000,64,npc_ford/copper_ingot
+福特,镍锭,immersiveengineering:ingot_nickel,1,16,末日币,64,8000,64,npc_ford/ingot_nickel
+福特,锌锭,create:zinc_ingot,1,10,末日币,64,8000,64,npc_ford/zinc_ingot
+福特,安山合金,create:andesite_alloy,12,10,末日币,64,8000,64,npc_ford/andesite_alloy
+福特,黄铜锭,create:brass_ingot,1,15,末日币,64,8000,64,npc_ford/brass_ingot
+福特,铝锭,immersiveengineering:ingot_aluminum,1,2,末日币块,64,8000,64,npc_ford/ingot_aluminum
+福特,钢锭,immersiveengineering:ingot_steel,1,3,末日币块,64,8000,64,npc_ford/ingot_steel
+福特,下界石英,minecraft:quartz,1,10,末日币,64,8000,64,npc_ford/quartz
+福特,螺丝组,mts:mtsofficialpack.screws,16,1,末日币块,32,8000,32,npc_ford/mtsofficialpack_screws
+福特,复进弹簧,createbigcannons:recoil_spring,2,1,末日币块,12,8000,12,npc_ford/recoil_spring
+福特,中型轮胎,mts:mtsofficialpack.wheelmedium,1,6,末日币块,12,8000,12,npc_ford/mtsofficialpack_wheelmedium
+福特,大型轮胎,mts:mtsofficialpack.wheellarge,1,8,末日币块,12,8000,12,npc_ford/mtsofficialpack_wheellarge
+福特,汽油桶,createdieselgenerators:gasoline_bucket,1,2,末日币块,10,8000,10,npc_ford/gasoline_bucket
+福特,梅赛德斯 M102 发动机,mts:mtsofficialpack.enginemercedesm102,1,24,末日币块,4,8000,4,npc_ford/mtsofficialpack_enginemercedesm102
+福特,oamp.engineescargoti6,mts:oamp.engineescargoti6,1,32,末日币块,4,8000,4,npc_ford/oamp_engineescargoti6
+巴特利爷爷,9mm 手枪弹,tacz:9mm,15,1,啤酒,10,8000,10,npc_grampsbartley/ammo
+巴特利爷爷,.45 ACP 手枪弹,tacz:45acp,15,1,啤酒,10,8000,10,npc_grampsbartley/ammo_2
+巴特利爷爷,12 号口径霰弹,tacz:12g,2,1,啤酒,10,8000,10,npc_grampsbartley/ammo_3
+巴特利爷爷,.357 马格南 手枪弹,tacz:357mag,2,1,啤酒,10,8000,10,npc_grampsbartley/ammo_4
+巴特利爷爷,奶油饼干,apocalypsenow:cream_cracker,2,1,末日币,32,8000,32,npc_grampsbartley/cream_cracker
+巴特利爷爷,谷物,apocalypsenow:cereal,1,8,末日币,16,8000,16,npc_grampsbartley/item_14
+巴特利爷爷,创可贴,legendarysurvivaloverhaul:plaster,2,2,末日币,32,8000,32,npc_grampsbartley/plaster
+巴特利爷爷,绷带,legendarysurvivaloverhaul:bandage,1,6,末日币,32,8000,32,npc_grampsbartley/bandage
+巴特利爷爷,治疗药水,minecraft:healing,1,5,末日币,16,8000,16,npc_grampsbartley/potion
+巴特利爷爷,纯净水水瓶,legendarysurvivaloverhaul:purified_water_bottle,2,1,末日币,64,8000,64,npc_grampsbartley/purified_water_bottle
+巴特利爷爷,火药,minecraft:gunpowder,1,1,啤酒,128,8000,128,npc_grampsbartley/gunpowder
+巴特利爷爷,铅锭,immersiveengineering:ingot_lead,1,1,啤酒,128,8000,128,npc_grampsbartley/ingot_lead
+巴特利爷爷,手枪组装元件,deceasedcraft:pistol_assembly_parts,1,2,啤酒,12,8000,12,npc_grampsbartley/pistol_assembly_parts
+巴特利爷爷,手枪组装元件蓝图,deceasedcraft:pistol_assembly_parts_blueprint,1,4,啤酒,4,8000,4,npc_grampsbartley/pistol_assembly_parts_blueprint
+杰克逊,.308 温彻斯特 步枪弹,tacz:308,10,20,末日币,60,8000,60,npc_jackson/ammo_4
+杰克逊,7.62x54mm 步枪弹,tacz:762x54,10,20,末日币,60,8000,60,npc_jackson/item_19
+杰克逊,5.7x28mm 穿甲弹,tacz:57x28,10,20,末日币,60,8000,60,npc_jackson/ammo_2
+杰克逊,.30-06 春田 步枪弹,tacz:30_06,6,20,末日币,30,8000,30,npc_jackson/ammo
+杰克逊,.338 拉普马格南 狙击弹,tacz:338,6,20,末日币,30,8000,30,npc_jackson/ammo_3
+杰克逊,战术Saiga-12K,gz:tactical_sasg_12k,1,4,高面额末日币块,2,8000,2,npc_jackson/modern_kinetic_gun_4
+杰克逊,l恶名昭彰,gz:cargo_terminal,1,4,高面额末日币块,2,8000,2,npc_jackson/modern_kinetic_gun_2
+杰克逊,M1916 自动装填步枪,bf1:m1916,1,4,高面额末日币块,2,8000,2,npc_jackson/modern_kinetic_gun_8
+杰克逊,"95式 ""长弓"" 突击步枪",tacz:qbz_95,1,3,高面额末日币块,2,8000,2,npc_jackson/modern_kinetic_gun
+杰克逊,G3 战斗步枪,tacz:hk_g3,1,4,高面额末日币块,2,8000,2,npc_jackson/modern_kinetic_gun_9
+杰克逊,SCAR-H 战斗步枪,tacz:scar_h,1,4,高面额末日币块,2,8000,2,npc_jackson/modern_kinetic_gun_7
+杰克逊,SIG XM7 突击步枪,suffuse:xm7,1,4,高面额末日币块,2,8000,2,npc_jackson/modern_kinetic_gun_5
+杰克逊,MK14 EBR 精确射手步枪,tacz:mk14,1,4,高面额末日币块,2,8000,2,npc_jackson/modern_kinetic_gun_3
+杰克逊,CheyTac M200 “干预” 狙击步枪,suffuse:m200,1,7,高面额末日币块,2,8000,2,npc_jackson/modern_kinetic_gun_6
+杰克逊,狙击枪组装元件,deceasedcraft:sniper_assembly_parts,1,2,高面额末日币块,2,8000,2,npc_jackson/sniper_assembly_parts
+杰克逊,重机枪组装元件,deceasedcraft:hmg_assembly_parts,1,2,高面额末日币块,6,8000,6,npc_jackson/hmg_assembly_parts
+杰克逊,士兵无线电,deceasedcraft:soldier_radio,1,18,高面额末日币块,3,8000,3,npc_jackson/item_17
+约翰·马龙,末日币,apocalypsenow:money,4,10,9mm 手枪弹,-1,0,0,npc_johnmaroon/money
+约翰·马龙,末日币,apocalypsenow:money,4,10,.45 ACP 手枪弹,-1,0,0,npc_johnmaroon/money_2
+约翰·马龙,末日币,apocalypsenow:money,5,5,12 号口径霰弹,-1,0,0,npc_johnmaroon/money_3
+约翰·马龙,末日币,apocalypsenow:money,5,10,.50 AE 手枪弹,-1,0,0,npc_johnmaroon/money_4
+约翰·马龙,末日币,apocalypsenow:money,5,10,.357 马格南 手枪弹,-1,0,0,npc_johnmaroon/money_5
+约翰·马龙,末日币块,apocalypsenow:money_block,1,1,黄铜锭,64,8000,64,npc_johnmaroon/money_block
+约翰·马龙,末日币块,apocalypsenow:money_block,1,1,金锭,64,8000,64,npc_johnmaroon/money_block_3
+约翰·马龙,末日币块,apocalypsenow:money_block,2,1,铝锭,64,8000,64,npc_johnmaroon/money_block_7
+约翰·马龙,末日币块,apocalypsenow:money_block,1,1,银锭,64,8000,64,npc_johnmaroon/money_block_5
+约翰·马龙,末日币块,apocalypsenow:money_block,2,1,钻石,64,8000,64,npc_johnmaroon/money_block_9
+约翰·马龙,末日币块,apocalypsenow:money_block,3,1,下界合金碎片,64,8000,64,npc_johnmaroon/money_block_11
+约翰·马龙,末日币块,apocalypsenow:money_block,2,1,打包的罐装胡萝卜,32,8000,32,npc_johnmaroon/money_block_6
+约翰·马龙,末日币块,apocalypsenow:money_block,2,1,打包的罐装甜菜,32,8000,32,npc_johnmaroon/money_block_4
+约翰·马龙,末日币块,apocalypsenow:money_block,2,1,打包的罐装西瓜,32,8000,32,npc_johnmaroon/money_block_2
+约翰·马龙,末日币块,apocalypsenow:money_block,4,1,打包的罐装鱼,32,8000,32,npc_johnmaroon/money_block_8
+约翰·马龙,末日币块,apocalypsenow:money_block,4,1,打包的罐装兔子汤,32,8000,32,npc_johnmaroon/money_block_10
+约翰·马龙,末日币块,apocalypsenow:money_block,4,1,打包的罐装猪肉,32,32,32,npc_johnmaroon/money_block_12
+查克先生,卷心菜卷,farmersdelight:cabbage_rolls,1,3,末日币,12,8000,12,npc_mr.chuck/cabbage_rolls
+查克先生,dumplings,farmersdelight:dumplings,1,4,末日币,12,8000,12,npc_mr.chuck/dumplings
+查克先生,mutton wrap,farmersdelight:mutton_wrap,1,5,末日币,10,8000,10,npc_mr.chuck/mutton_wrap
+查克先生,stuffed potato,farmersdelight:stuffed_potato,1,5,末日币,10,8000,10,npc_mr.chuck/stuffed_potato
+查克先生,培根三明治,farmersdelight:bacon_sandwich,1,6,末日币,10,8000,10,npc_mr.chuck/bacon_sandwich
+查克先生,汉堡包,farmersdelight:hamburger,1,6,末日币,10,8000,10,npc_mr.chuck/hamburger
+查克先生,fish stew,farmersdelight:fish_stew,1,8,末日币,6,8000,6,npc_mr.chuck/fish_stew
+查克先生,beef stew,farmersdelight:beef_stew,1,8,末日币,6,8000,6,npc_mr.chuck/beef_stew
+查克先生,chicken soup,farmersdelight:chicken_soup,1,8,末日币,6,8000,6,npc_mr.chuck/chicken_soup
+查克先生,炒饭,farmersdelight:fried_rice,1,8,末日币,4,8000,4,npc_mr.chuck/fried_rice
+查克先生,蔬菜杂烩,farmersdelight:ratatouille,1,8,末日币,4,8000,4,npc_mr.chuck/ratatouille
+查克先生,牛排配马铃薯,farmersdelight:steak_and_potatoes,1,10,末日币,2,8000,2,npc_mr.chuck/steak_and_potatoes
+查克先生,melon seeds,minecraft:melon_seeds,1,12,末日币,-1,0,0,npc_mr.chuck/melon_seeds
+查克先生,beetroot seeds,minecraft:beetroot_seeds,1,12,末日币,-1,0,0,npc_mr.chuck/beetroot_seeds
+查克先生,卷心菜种子,farmersdelight:cabbage_seeds,1,12,末日币,-1,0,0,npc_mr.chuck/cabbage_seeds
+查克先生,番茄种子,farmersdelight:tomato_seeds,1,12,末日币,-1,0,0,npc_mr.chuck/tomato_seeds
+查克先生,pumpkin seeds,minecraft:pumpkin_seeds,1,12,末日币,-1,0,0,npc_mr.chuck/pumpkin_seeds
+查克先生,燕麦种子,bakery:oat_seeds,1,12,末日币,-1,0,0,npc_mr.chuck/oat_seeds
+林皮可,附魔书 · 锋利 I,minecraft:sharpness,1,1,高面额末日币块,8,8000,8,npc_piko/item_4
+林皮可,附魔书 · 亡灵杀手 I,minecraft:smite,1,2,高面额末日币块,8,8000,8,npc_piko/item_2
+林皮可,附魔书 · 抢夺 I,minecraft:looting,1,2,高面额末日币块,8,8000,8,npc_piko/item_3
+林皮可,附魔书 · 横扫之刃 I,minecraft:sweeping,1,2,高面额末日币块,8,8000,8,npc_piko/item_4_2
+林皮可,附魔书 · 投掷 I,weaponthrow:throw,1,1,高面额末日币块,8,8000,8,npc_piko/item_5
+林皮可,附魔书 · 回返 I,weaponthrow:return,1,1,高面额末日币块,8,8000,8,npc_piko/item_6
+林皮可,附魔书 · 耐久 I,minecraft:unbreaking,1,1,高面额末日币块,8,8000,8,npc_piko/item_7
+林皮可,附魔书 · 时运 I,minecraft:fortune,1,1,高面额末日币块,8,8000,8,npc_piko/item_8
+林皮可,附魔书 · 效率 I,minecraft:efficiency,1,1,高面额末日币块,8,8000,8,npc_piko/item_9
+林皮可,附魔书 · 精准采集 I,minecraft:silk_touch,1,1,高面额末日币块,8,8000,8,npc_piko/item_10
+林皮可,附魔书 · 保护 I,minecraft:protection,1,2,高面额末日币块,8,8000,8,npc_piko/item_11
+林皮可,附魔书 · 火焰保护 I,minecraft:fire_protection,1,1,高面额末日币块,8,8000,8,npc_piko/item_12
+林皮可,附魔书 · 爆炸保护 I,minecraft:blast_protection,1,1,高面额末日币块,8,8000,8,npc_piko/item_13
+林皮可,附魔书 · 弹射物保护 I,minecraft:projectile_protection,1,1,高面额末日币块,8,8000,8,npc_piko/item_14
+林皮可,附魔书 · 荆棘 I,minecraft:thorns,1,1,高面额末日币块,8,8000,8,npc_piko/item_15
+林皮可,附魔书 · 水下呼吸 I,minecraft:respiration,1,1,高面额末日币块,8,8000,8,npc_piko/item_16
+林皮可,附魔书 · 摔落缓冲 I,minecraft:feather_falling,1,2,高面额末日币块,8,8000,8,npc_piko/item_17
+林皮可,附魔书 · 深海探索者 I,minecraft:depth_strider,1,1,高面额末日币块,8,8000,8,npc_piko/item_18
+林皮可,附魔书 · 火焰附加 I,minecraft:fire_aspect,1,1,高面额末日币块,8,8000,8,npc_piko/item_19
+林皮可,附魔书 · 击退 I,minecraft:knockback,1,1,高面额末日币块,8,8000,8,npc_piko/item_20
+林皮可,附魔书 · 活力 I,shield_overhaul:vigor,1,1,高面额末日币块,8,8000,8,npc_piko/item_21

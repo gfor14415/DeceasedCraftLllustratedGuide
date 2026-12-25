@@ -1,0 +1,161 @@
+﻿实体,怪物,动作,动作来源
+zombie_extreme:crawler,爬行尸,贴地挥击,overrides/kubejs/assets/zombie_extreme/animations/crawler.animation.json#attack
+zombie_extreme:zero_patient,零号病人,双臂横扫,overrides/kubejs/assets/zombie_extreme/animations/zeropatient.animation.json#attack
+zombie_extreme:boomer,爆炸者,近身重击,overrides/kubejs/assets/zombie_extreme/animations/fatinfected.animation.json#attack
+zombie_extreme:infected_police,被感染的警察,近战挥击,overrides/kubejs/assets/zombie_extreme/animations/infectedpolice.animation.json#attack
+zombie_extreme:infected_military,感染军人,近战挥击,overrides/kubejs/assets/zombie_extreme/animations/infectedmilitary.animation.json#attack
+zombie_extreme:parasite,寄生虫,贴地扑咬,overrides/kubejs/assets/zombie_extreme/animations/parasite.animation.json#attack
+zombie_extreme:demolisher,粉碎者,重拳下砸,overrides/kubejs/assets/zombie_extreme/animations/demolisher.animation.json#attack
+zombie_extreme:clicker,循声者,近战挥击,overrides/kubejs/assets/zombie_extreme/animations/clicker.animation.json#attack
+zombie_extreme:inflated,膨肿怪,黏液喷射,overrides/kubejs/assets/zombie_extreme/animations/inflated.animation.json#attack
+zombie_extreme:night_hunter,夜猎者,飞扑,overrides/kubejs/assets/zombie_extreme/animations/nighthunter.animation.json#attack
+zombie_extreme:infected_hazmat,被感染的防化员,近战挥击,overrides/kubejs/assets/zombie_extreme/animations/infectedhazmat.animation.json#attack
+undead_revamp2:bomber,脓爆尸,蓄力自爆,LAP 0.7 / assets/undead_revamp2/animations/bomber.animation.json#attack
+undead_revamp2:slaveman,幽灵体,近战挥臂,THEUNDEADREVAMPED_2.1h_1.20.1.jar / SlavemanRenderer / HumanoidModel.setupAttackAnimation · MeleeAttackGoal · 按模型和行为代码复现
+undead_revamp2:sucker,吸蚀怪,飞扑吸血,LAP 0.7 / assets/undead_revamp2/animations/sucker.animation.json#bite
+undead_revamp2:thehunter,循猎魔,近身爪击,LAP 0.7 / assets/undead_revamp2/animations/thehunter.animation.json#claw
+undead_revamp2:thepregnant,孕胎者,喷吐,LAP 0.7 / assets/undead_revamp2/animations/pregnant.animation.json#puke
+undead_revamp2:thesmoker,喘鸣体,致盲吐息,LAP 0.7 / assets/undead_revamp2/animations/the_plague.animation.json#snort
+undead_revamp2:theswarmer,养蜂人,近战挥击,LAP 0.7 / assets/undead_revamp2/animations/swarmer.animation.json#attack
+undead_revamp2:thegliter,流光花,回旋横扫,LAP 0.7 / assets/undead_revamp2/animations/gliter.animation.json#attack
+undead_revamp2:theheavy,沉重斗尸,双臂重砸,LAP 0.7 / assets/undead_revamp2/animations/grappler.animation.json#smask
+undead_revamp2:deadclogger,腐豕尸体,生前跃起砸击,LAP 0.7 / assets/undead_revamp2/animations/clogger.animation.json#smash · 同模型生前片段，尸体不攻击
+undead_revamp2:clogger,腐豕,跃起砸击,LAP 0.7 / assets/undead_revamp2/animations/clogger.animation.json#smash
+undead_revamp2:therod,撞针体,弹射冲撞,LAP 0.7 / assets/undead_revamp2/animations/the_rod.animation.json#sling
+undead_revamp2:thelurker,伏从魔,撕咬,LAP 0.7 / assets/undead_revamp2/animations/lurker.animation.json#bite
+undead_revamp2:theskeeper,养蛊人,投掷虫团,LAP 0.7 / assets/undead_revamp2/animations/skeeper.animation.json#throwhoney
+undead_revamp2:bigsucker,巨吸蚀怪,俯冲吸咬,LAP 0.7 / assets/undead_revamp2/animations/suckerboss.animation.json#bite
+undead_revamp2:thesomnolence,瞌睡蝇,近身叮咬,LAP 0.7 / assets/undead_revamp2/animations/tsetse.animation.json#bite
+necroanimalict:zig,僵尸猪,近身冲撞,按图鉴行为编排 / 近战 / Modelpig
+necroanimalict:zow,僵尸牛,近身顶撞,necroanimalict-1.0.3b-forge-1.20.1.jar / zowAnimation.att · 原始关键帧
+necroanimalict:zheep,僵尸绵羊,近身冲撞,按图鉴行为编排 / 近战 / Modelzheep
+necroanimalict:zhick,僵尸鸡,跳扑,necroanimalict-1.0.3b-forge-1.20.1.jar / zhickAnimation.attack · 原始关键帧
+necroanimalict:zear,僵尸熊,挥爪横扫,necroanimalict-1.0.3b-forge-1.20.1.jar / zearAnimation.sweep · 原始关键帧
+necroanimalict:scarred_zear,血痕僵尸熊,挥爪横扫,necroanimalict-1.0.3b-forge-1.20.1.jar / zearAnimation.sweep · 原始关键帧
+necroanimalict:zlama,僵尸羊驼,远程喷吐,necroanimalict-1.0.3b-forge-1.20.1.jar / zlamaAnimation.shoot · 原始关键帧
+necroanimalict:zat,僵尸猫,贴身撕咬,按图鉴行为编排 / 贴身撕咬 / Modelzat
+necroanimalict:zorse,僵尸马,近身冲撞,按图鉴行为编排 / 近战 / Modelzorse
+necroanimalict:zoat,僵尸山羊,低头顶撞,necroanimalict-1.0.3b-forge-1.20.1.jar / zoatAnimation.hit · 原始关键帧
+necroanimalict:zolphin,僵尸海豚,水下突击,按图鉴行为编排 / 水下近战 / Modelzolphin
+necroanimalict:zolf,僵尸狼,贴身撕咬,necroanimalict-1.0.3b-forge-1.20.1.jar / zolfAnimation.latch · 原始关键帧
+spore:griefer,侵袭者,膨胀爆炸,按图鉴行为编排 / 膨胀爆炸、释放毒性组织 / GrieferModel
+spore:inf_human,菌染人类,近战挥击,按图鉴行为编排 / 近战 / InfectedModel
+spore:inf_husk,菌染尸壳,近战挥击,按图鉴行为编排 / 近战 / InfectedHuskModel
+spore:inf_wanderer,菌染流浪商人,近战挥击,按图鉴行为编排 / 近战、使用药水 / InfectedWandererModel
+spore:braiomil,舔舐者,近战挥击,按图鉴行为编排 / 近战、化学攻击 / BraionmilModel
+spore:inf_villager,菌染村民,近战挥击,按图鉴行为编排 / 近战 / InfectedVillagerModel
+spore:inf_pillager,菌染掠夺者,弩箭射击,按图鉴行为编排 / 弩箭射击 / InfectedPillagerModel
+spore:spitter,喷吐者,远程喷吐,按图鉴行为编排 / 远程喷吐、酸液、胆汁等变体 / SpitterModel
+spore:leaper,激跃者,跳扑,按图鉴行为编排 / 跳扑、近战 / LeaperModel
+spore:slasher,杀戮者,范围挥砍,按图鉴行为编排 / 范围挥砍、拉扯 / SlasherModel
+spore:inf_evoker,菌染唤魔者,召唤利爪,按图鉴行为编排 / 召唤利爪 / InfectedEvokerModel
+spore:inf_hazmat,菌染研究员,近战挥击,按图鉴行为编排 / 近战、背罐爆炸 / InfectedHazmatModel
+spore:howler,咆哮者,尖啸求援,按图鉴行为编排 / 尖啸、召唤同伴、近战 / HowlerModel
+spore:stalker,追迹者,近身爪击,按图鉴行为编排 / 攀墙追击、近战 / StalkerModel
+spore:brute,蛮兽,重拳砸击,按图鉴行为编排 / 近战、投掷方块 / BruteModel
+spore:busser,邪灵,毒刺齐射,按图鉴行为编排 / 投掷方块、射出毒刺、爆炸 / BusserModel
+spore:volatile,巫猎饕,膨胀爆炸,按图鉴行为编排 / 膨胀爆炸 / VolatileModel
+spore:inf_drowned,菌染溺尸,近战挥击,按图鉴行为编排 / 水陆近战 / InfectedDrownModel
+spore:inf_player,菌染冒险家,近战挥击,按图鉴行为编排 / 近战、持弓时射箭 / InfectedPlayerModel
+spore:scamper,窜扰者,贴身突击,按图鉴行为编排 / 近战、呼叫增援 / ScamperModel
+spore:mound,菌囊,生成触须,按图鉴行为编排 / 生成触须 / MoundModel
+spore:thorn,荆刺者,翻滚冲撞,按图鉴行为编排 / 翻滚冲撞、发射尖刺 / ThornModel
+spore:umarmed,拥孢体,重砸冲击波,spore_1.20.1_2.2.0j.jar / UmarmerExtraAnimations.UMARMER_SLAM · 原始关键帧
+spore:proto,雏型蜂巢思维,召唤感染体,按图鉴行为编排 / 范围近战、召唤援军 / ProtoRedesign
+spore:specter,幽灵,近身爪击,按图鉴行为编排 / 隐身接近、近战 / SpecterModel
+spore:licker,凝袭魔之舌,随主体弹射,按图鉴行为编排 / 凝袭魔的舌部，随主体攻击 / LickerModel
+spore:plagued,疫病者,跳扑,按图鉴行为编排 / 跳扑、近战 / PlaguedModel
+spore:lacerator,撕裂者,跳扑,按图鉴行为编排 / 跳扑、近战 / LaceratorModel
+spore:braurei,酿毒体,投掷药水,按图鉴行为编排 / 远程散射药水 / BraureiModel
+spore:verva,保育体,释放储存的生物,spore_1.20.1_2.2.0j.jar / VerwaAnimations.BURST · 原始关键帧
+spore:delusioner,妄念体,远程射箭,按图鉴行为编排 / 召唤幻象、射箭、小火球 / DelusionerModel
+spore:gastgaber,菌主,扎根扩散,按图鉴行为编排 / 近战、扎根扩散 / GastgeberModel
+spore:jagd,潜猎兽,破土突袭,按图鉴行为编排 / 潜地接近、破土近战 / JagdhundModel
+spore:bloater,深潜者,近战挥击,按图鉴行为编排 / 近战、瘤体爆炸 / BloaterModel
+spore:biobloob,菌染憎恶,胆汁喷射,按图鉴行为编排 / 喷射胆汁、发射酸液 / BiobloobModel
+spore:scavenger,食腐鹫,尖啸求援,按图鉴行为编排 / 空中接近、尖叫求援 / ScavengerModel
+spore:nuclea,纳克拉维,远程射箭,按图鉴行为编排 / 近战、远程射箭 / NuckelaveModel
+spore:hevoker,邪菌术士,召唤利爪,按图鉴行为编排 / 念力投掷、召唤利爪 / HevokerModel
+spore:hvindicator,铁斧投手,范围挥砍,按图鉴行为编排 / 范围挥砍、远程投斧 / hVindicatorModel
+spore:inebriater,酗酒者,近战挥击,按图鉴行为编排 / 近战、为同伴注射药物 / InebriaterModel
+spore:saugling,畸尾婴,跳扑,按图鉴行为编排 / 箱中伏击、跳扑 / SauglingModel
+spore:hohlfresser,噬袭魔,旋转冲袭,spore_1.20.1_2.2.0j.jar / hohlfresserHeadModel.setupAnim / Hohlfresser.getSpin / HohlChargeGoal · 按模型和行为代码复现
+spore:mephitic,恶涎者,投掷药水,按图鉴行为编排 / 投掷药水、滞留药水 / MephiticModel
+spore:chemist,药剂师,喷射酸液,按图鉴行为编排 / 喷射焦油、发射酸液 / ChemistModel
+spore:naiad,塞壬,蓄力冲刺,按图鉴行为编排 / 蓄力冲刺、破坏船只 / NaiadModel
+spore:vanguard,先兆者,弩箭射击,按图鉴行为编排 / 弩箭射击 / VanguardModel
+spore:bairn,菌染幼体,近战挥击,按图鉴行为编排 / 近战 / BairnModel
+spore:grober,金刚兽,踏地重击,按图鉴行为编排 / 近战、踏地重击 / GroberfubModel
+spore:gargoyle,石像鬼,俯冲撞击,按图鉴行为编排 / 俯冲撞击 / gargoyleModel
+spore:inf_diseased_villager,菌染僵尸村民,近战挥击,按图鉴行为编排 / 近战 / InfectedZombieVillager
+spore:arena_tendril,竞技场触须,触须抽击,按图鉴行为编排 / 触须近战 / ArenaTendrilModel
+deaceased:bugger,浮游虫,激怒追击,DeceasedBeast0.8E.jar / BuggerModel.setCustomAnimations / FlyToTargetGoal / BuggerOnEntityTickUpdateProcedure · 按模型和行为代码复现
+deaceased:theface,巨脸怪（巨面）,张口扑击,assets/deaceased/animations/delicate.animation.json#open
+deaceased:thedigger,掘地怪,钻出地面,assets/deaceased/animations/digger.animation.json#pop
+deaceased:guardian,守卫者,收拢撞击,assets/deaceased/animations/guardian.animation.json#retract
+deaceased:reeler,卷轮怪,弹舌射击,DeceasedBeast0.8E.jar / reelerAnimation.shoot · 原始关键帧
+deaceased:great_visage,狰狞巨脸（巨面）,锁定单发,DeceasedBeast0.8E.jar / VisageAnimation.lockon_oneshot · 原始关键帧
+deaceased:flayedman,剥皮怪,弹射撕咬,assets/deaceased/animations/centipedesections_head_main.animation.json#lunge
+hordes:ZombiePlayer,僵尸玩家,近战挥击,按图鉴行为编排 / 近战 / ZombiePlayerModel
+deaceased:boulder,巨石怪,翻滚冲撞,按图鉴行为编排 / 滚动冲撞 / assets/deaceased/geo/stone_throw.geo.json#idle
+spore:inf_contruct,菌染构造体,重拳砸击,按图鉴行为编排 / 近战、投掷方块 / InfestedContructModel
+minecraft:zombie,僵尸,近战挥击,按图鉴行为编排 / 近战挥击 / ZombieModel
+minecraft:spider,蜘蛛,跳扑撕咬,按图鉴行为编排 / 跳扑、撕咬 / SpiderModel
+zombie_extreme:faceless,无面者,挥臂抓击,overrides/kubejs/assets/zombie_extreme/animations/faceless.animation.json#attack
+zombie_extreme:ram,撞击者,低头冲撞,overrides/kubejs/assets/zombie_extreme/animations/ram.animation.json#attack
+minecraft:baby_zombie,小僵尸,近战挥击,按图鉴行为编排 / 近战挥击 / BabyZombieModel
+spore:gorgon,戈尔贡,释放孢子,按图鉴行为编排 / 近战、释放孢子 / gorgonModel
+spore:conductor,指挥者,蓄能放电,按图鉴行为编排 / 蓄能放电、电束攻击 / ConductorModel
+spore:reaper,收割者,范围横扫,按图鉴行为编排 / 范围挥击、远程喷吐 / ReaperModel
+spore:hivetumor,巢瘤,召唤感染体,按图鉴行为编排 / 范围近战、召唤感染体 / HivetumorModel
+spore:hollen,霍伦,破土突袭,按图鉴行为编排 / 破土突袭、范围爪击、喷射胆汁 / HollenhundModel
+spore:verfall,腐败者,振翼俯冲,spore_1.20.1_2.2.0j.jar / FungalDragonBodyModel.setupAnim / Verfalldrachen.getFlapAnimationTicks / DragonFlyByGoal / 三首独立骨骼 · 按模型和行为代码复现
+spore:leviathan,利维坦,四颚合咬,spore_1.20.1_2.2.0j.jar / LeviathanModel.setupAnim / Leviathan.getAttackAnimationTick · 按模型和行为代码复现
+spore:howitzer,菌械重炮,瞄准炮击,spore_1.20.1_2.2.0j.jar / HowitzerModel.setupAnim / HowitzerRangedAttackGoal · 按模型和行为代码复现
+spore:kraken,沉渊魔,鱼叉抓取,spore_1.20.1_2.2.0j.jar / GrakensenkerModel.setupAnim / Grakensenker.shootHook / HarpoonProjectile · 按模型和行为代码复现
+spore:hindenburg,菌械空堡,双炮投射,spore_1.20.1_2.2.0j.jar / HindieModel.setupAnim / Hinderburg / ThrownTumor · 按模型和行为代码复现
+spore:gazenbreacher,凝袭魔,胆汁喷射,spore_1.20.1_2.2.0j.jar / GazenbrecherModel.setupAnim / Gazenbrecher / ScatterShotRangedGoal / BileProjectile · 按模型和行为代码复现
+spore:stahl,钢戮魔,挥刃劈击,spore_1.20.1_2.2.0j.jar / StahlmorderModelAnimation.slash · 原始关键帧
+spore:sieger,强袭魔,跃起扑击,spore_1.20.1_2.2.0j.jar / SiegerModel.setupAnim / Sieger / LeapAtTargetGoal · 按模型和行为代码复现
+spore:ogre,食人魔,甩尾横击,按图鉴行为编排 / 甩尾、投掷方块 / OgreModel
+spore:howit_arm,howit_arm,随主体挥动,按图鉴行为编排 / 菌械重炮的分离肢体 / RightArmModel
+spore:inquisitor,审判者,范围横扫,按图鉴行为编排 / 范围近战 / InquisitorModel
+spore:brot,长舌魔,跳扑,按图鉴行为编排 / 跳扑、化学攻击、范围近战 / BrotkatzeModel
+spore:wendigo,林中鹿菌,范围横扫,按图鉴行为编排 / 范围近战 / WendigoModel
+spore:usurper,僭主体,远程喷吐,按图鉴行为编排 / 远程喷吐 / UsurperModel
+zombie_extreme:rat_king,鼠王,近战挥击,overrides/kubejs/assets/zombie_extreme/animations/ratking.animation.json#attack
+spore:vigil,哨戒体,召唤感染体,按图鉴行为编排 / 召唤感染体 / VigilModel
+spore:reconstructor,灾厄重构体,召唤感染体,按图鉴行为编排 / 培育并释放感染体 / ReconstructedMindModel
+deaceased:flayedmanhead,剥皮怪,弹射撕咬,assets/deaceased/animations/centipedesections_head_main.animation.json#lunge
+spore:protector,守护者,近战挥击,按图鉴行为编排 / 近战、投掷末影珍珠 / ProtectorModel
+naturalist:elephant,elephant,象鼻横扫,assets/naturalist/animations/elephant.rp_anim.json#swing
+deaceased:flayedmansections,flayedmansections,随主体摆动,按图鉴行为编排 / 剥皮怪分段，随主体行动 / assets/deaceased/geo/centipedesections_head.geo.json#idle
+deaceased:flayedmantail,flayedmantail,随主体摆动,按图鉴行为编排 / 剥皮怪分段，随主体行动 / assets/deaceased/geo/centipedesections_head.geo.json#idle
+spore:knight,菌骑士,近身爪击,按图鉴行为编排 / 近战 / KnightModel
+naturalist:bear,bear,挥爪,assets/naturalist/animations/bear.rp_anim.json#attack
+naturalist:rhino,rhino,低头冲撞,assets/naturalist/animations/rhino.rp_anim.json#attack
+undead_revamp2:lechery,嗜欲者,贴身突击,按图鉴行为编排 / 近战 / LAP 0.7 / assets/undead_revamp2/geo/lechery.geo.json#idle
+necroanimalict:boneman,Bone Man,近身撞击,necroanimalict-1.0.3b-forge-1.20.1.jar / bonemanAnimation.hit · 原始关键帧
+zombie_extreme:fetus,胎儿,近战挥击,overrides/kubejs/assets/zombie_extreme/animations/fetus.animation.json#attack
+zombie_extreme:infected_juggernaut,被感染的重装兵,重击,overrides/kubejs/assets/zombie_extreme/animations/juggernautinfected.animation.json#attack
+naturalist:lion,lion,挥爪,assets/naturalist/animations/lion.rp_anim.json#attack
+zombie_extreme:divided,开膛尸,近战挥击,overrides/kubejs/assets/zombie_extreme/animations/divided.animation.json#attack
+zombie_extreme:goon,暴徒,挥臂击打,overrides/kubejs/assets/zombie_extreme/animations/goon.animation.json#attack
+zombie_extreme:revived,复生者,近战挥击,overrides/kubejs/assets/zombie_extreme/animations/revived.animation.json#attack
+undead_revamp2:thespectre,幽灵体,近战挥击,LAP 0.7 / assets/undead_revamp2/animations/spectreg.animation.json#attack
+naturalist:alligator,alligator,合颚撕咬,assets/naturalist/animations/alligator.rp_anim.json#bite
+zombie_extreme:explosive_infected,爆炸感染者,近战挥击,overrides/kubejs/assets/zombie_extreme/animations/explosive_infected.animation.json#attack
+deaceased:visage_pod,visage_pod,孵化释放,DeceasedBeast0.8E.jar / podsAnimation.spawn · 原始关键帧
+undead_revamp2:therabidus,狂疫者,跳扑,按图鉴行为编排 / 跳扑、近战 / LAP 0.7 / assets/undead_revamp2/geo/therabidus.geo.json#animation.model.idle
+undead_revamp2:the_moonflower,月光花,跳扑,LAP 0.7 / assets/undead_revamp2/animations/moonflower.animation.json#attack
+undead_revamp2:thespitter,喷吐者,喷吐,LAP 0.7 / assets/undead_revamp2/animations/spitter.animation.json#attack
+deaceased:tougueentity,tougueentity,随主体弹射,按图鉴行为编排 / 卷轮怪的舌部，随主体攻击 / Modeltougue
+naturalist:boar,boar,拱头冲撞,assets/naturalist/animations/boar.rp_anim.json#attack
+undead_revamp2:theordure,烟秽,生成爆裂球,LAP 0.7 / assets/undead_revamp2/animations/ordure.animation.json#shaking
+minecraft:cave_spider,cave_spider,跳扑撕咬,按图鉴行为编排 / 跳扑、普通及困难下咬伤中毒 / SpiderModel
+hordes:drowned_player,drowned_player,近战挥击,按图鉴行为编排 / 近战 / ZombiePlayerModel
+hordes:husk_player,husk_player,近战挥击,按图鉴行为编排 / 近战 / ZombiePlayerModel
+hordes:zombie_player,zombie_player,近战挥击,按图鉴行为编排 / 近战挥击 / ZombiePlayerModel
+minecraft:drowned,溺尸,近战挥击,按图鉴行为编排 / 近战、持三叉戟时投掷 / ZombieModel
+minecraft:husk,尸壳,近战挥击,按图鉴行为编排 / 近战、空手命中附加饥饿 / ZombieModel
+undead_revamp2:thebidy,疱伏尸,贴身突击,按图鉴行为编排 / 近战 / LAP 0.7 / assets/undead_revamp2/geo/bidy.geo.json#idle

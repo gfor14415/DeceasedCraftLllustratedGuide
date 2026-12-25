@@ -1,0 +1,818 @@
+﻿名称,载具 ID,动力部件,桨,飞行器升级,模式,参考极速 km/h,各挡稳速 km/h,首秒平均加速度 m/s²（仅陆地）,一挡或船只起步、逐挡或多机满油门核对
+豹2A6,qmp_n:leopard2a6,qmp_d:ka501,,,原配,66.56,59.8 / 66.6 / 61.4 / 54.7,0.71,通过
+2S17-2 1982 年型,qmp_s:2s17_2,qmp_d:utd_20c1,,,原配,101.57,39.7 / 70.9 / 92.2 / 101.6,1.46,通过
+2S9 Nona-S 1980年型,qmp_s:nonas,qmp_d:5d20,,,原配,97.46,36.2 / 65.4 / 86.8 / 97.5,2.82,通过
+BMD-1 1969年型,qmp_s:bmd1,qmp_d:5d20,,,原配,97.46,36.2 / 65.4 / 86.8 / 97.5,2.82,通过
+BMD-1“眼镜蛇” 2002年型,qmp_s:bmd1cobra,qmp_d:5d20,,,原配,97.46,36.2 / 65.4 / 86.8 / 97.5,2.82,通过
+BMD-2 1985年型,qmp_s:bmd2,qmp_d:5d20,,,原配,97.46,36.2 / 65.4 / 86.8 / 97.5,2.82,通过
+BMD-2M 2012年型,qmp_s:bmd2m,qmp_d:5d20,,,原配,97.46,36.2 / 65.4 / 86.8 / 97.5,2.82,通过
+BMD-3 1985年型,qmp_s:bmd3,qmp_d:2v062,,,原配,101.57,39.7 / 70.9 / 92.2 / 101.6,2.83,通过
+BMD-4 2004年型,qmp_s:bmd4,qmp_d:2v062,,,原配,101.57,39.7 / 70.9 / 92.2 / 101.6,2.83,通过
+BMD-4M 2015年型,qmp_s:bmd4m,qmp_d:2v062,,,原配,101.57,39.7 / 70.9 / 92.2 / 101.6,2.83,通过
+BMP-2 140 2001年型,qmp_s:bmp2_140,qmp_d:utd_20c1,,,原配,101.57,39.7 / 70.9 / 92.2 / 101.6,1.46,通过
+BMP-2 1980年型,qmp_s:bmp2,qmp_d:utd_20c1,,,原配,101.57,39.7 / 70.9 / 92.2 / 101.6,1.46,通过
+BMP-2D 1981年型,qmp_s:bmp2d,qmp_d:utd_20c1,,,原配,101.57,39.7 / 70.9 / 92.2 / 101.6,1.46,通过
+BMP-2M 1999年型,qmp_s:bmp2m2,qmp_d:utd_20c1,,,原配,101.57,39.7 / 70.9 / 92.2 / 101.6,1.46,通过
+BMP-2M 2004年型,qmp_s:bmp2m,qmp_d:utd_20c1,,,原配,101.57,39.7 / 70.9 / 92.2 / 101.6,1.46,通过
+BRDM-2 1963年型,qmp_s:brdm2,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BRDM-2 BM Bereg 2017年型,qmp_s:brdm2_3,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BRDM-2RXB 1963年型,qmp_s:brdm2rhb,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BRDM-2“雷霆”2A28炮 2010年型,qmp_s:brdm2_4,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BREM-D 1984年型,qmp_s:btrd_2,qmp_d:5d20,,,原配,97.46,36.2 / 65.4 / 86.8 / 97.5,2.82,通过
+BTR-80 1985年型,qmp_s:btr80,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BTR-80 2000年型,qmp_s:btr80_1,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BTR-80A 1994年型,qmp_s:btr80_3,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BTR-80AM 1994年型,qmp_s:btr80_2,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BTR-80BM“海岸” 2017年型,qmp_s:btr80_7,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BTR-80M 2000年型,qmp_s:btr80_4,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BTR-80M 2020年型,qmp_s:btr80_5,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BTR-80S BPPY-1 KPVT 1994年型,qmp_s:btr80_6,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BTR-80UP 2006年型,qmp_s:btr80_9,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BTR-80“四重奏”M 2015年型,qmp_s:btr80_8,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+BTR-D 1974年型,qmp_s:btrd,qmp_d:5d20,,,原配,97.46,36.2 / 65.4 / 86.8 / 97.5,2.82,通过
+BMD-1P 1979 年型,qmp_s:bmd1p,qmp_d:5d20,,,原配,97.46,36.2 / 65.4 / 86.8 / 97.5,2.82,通过
+9P148 Konkurs 1974 年型,qmp_s:brdm2_1,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+9K31 Strela-1 1968 年型,qmp_s:brdm2_2,qmp_d:yamz238,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+CV-9035 1993年型,qmp_n:cv9035,qmp_d:cv90_eng,,,原配,97.46,36.2 / 65.4 / 86.8 / 97.5,2.82,通过
+GAZ 虎式-M · Arbalet-DM,qmp_s:gaz_tiger_m,qmp_d:tiger_engine,,,原配,147.73,111.3 / 147.7 / 147.6 / 136.8,2.9,通过
+GAZ 虎式-M 2010 年型,qmp_s:gaz_tiger_m1,qmp_d:tiger_engine,,,原配,147.73,111.3 / 147.7 / 147.6 / 136.8,2.9,通过
+HMMWV M1114 1994年型,qmp_n:humvee4,qmp_d:maxxforce,,,原配,140.67,95.9 / 135.6 / 140.7 / 132.9,2.9,通过
+HMMWV M1114 1994年型，配备DSHK重机枪,qmp_n:humvee4_2,qmp_d:maxxforce,,,原配,140.67,95.9 / 135.6 / 140.7 / 132.9,2.9,通过
+HMMWV M1114 1994年型，配备M2勃朗宁重机枪,qmp_n:humvee4_1,qmp_d:maxxforce,,,原配,140.67,95.9 / 135.6 / 140.7 / 132.9,2.9,通过
+HMMWV M1114 1994年型，配备M2通用遥控武器站,qmp_n:humvee4_4,qmp_d:maxxforce,,,原配,140.67,95.9 / 135.6 / 140.7 / 132.9,2.9,通过
+HMMWV M1114 1994年型，配备MK-19榴弹发射器,qmp_n:humvee4_3,qmp_d:maxxforce,,,原配,140.67,95.9 / 135.6 / 140.7 / 132.9,2.9,通过
+HMMWV M1167A1 1985年型,qmp_n:humvee,qmp_d:maxxforce,,,原配,140.67,95.9 / 135.6 / 140.7 / 132.9,2.9,通过
+HMMWV M1167A1 1985年型，配备DSHK重机枪,qmp_n:humvee_2,qmp_d:maxxforce,,,原配,140.67,95.9 / 135.6 / 140.7 / 132.9,2.9,通过
+HMMWV M1167A1 1985年型，配备M2勃朗宁重机枪,qmp_n:humvee_1,qmp_d:maxxforce,,,原配,140.67,95.9 / 135.6 / 140.7 / 132.9,2.9,通过
+HMMWV M1167A1 1985年型，配备M2通用遥控武器站,qmp_n:humvee_4,qmp_d:maxxforce,,,原配,140.67,95.9 / 135.6 / 140.7 / 132.9,2.9,通过
+HMMWV M1167A1 1985年型，配备MK-19榴弹发射器,qmp_n:humvee_3,qmp_d:maxxforce,,,原配,140.67,95.9 / 135.6 / 140.7 / 132.9,2.9,通过
+M2A3 布雷德利 · BRAT 反应装甲,qmp_n:bredly1,qmp_d:vta,,,原配,111.23,50.1 / 86.0 / 105.8 / 111.2,0.73,通过
+M2A3 布雷德利 2000 年型,qmp_n:bredly,qmp_d:vta,,,原配,111.23,50.1 / 86.0 / 105.8 / 111.2,0.73,通过
+M60A1 1972年型,qmp_n:m60a1,qmp_d:avds1790_2,,,原配,56.43,42.9 / 56.4 / 56.1 / 51.9,0.78,通过
+M60A3 TTS,qmp_n:m60tts,qmp_d:avds1790_2,,,原配,56.43,42.9 / 56.4 / 56.1 / 51.9,0.78,通过
+M6后卫 1996年型,qmp_n:bredly3,qmp_d:vta,,,原配,111.23,50.1 / 86.0 / 105.8 / 111.2,0.73,通过
+R-440“水晶-BD”空降终端卫星通信站 1974年型,qmp_s:btrd_1,qmp_d:5d20,,,原配,97.46,36.2 / 65.4 / 86.8 / 97.5,2.82,通过
+2A45M Sprut-B,qmp_s:sprutb_base,qmp_d:5d30,,,原配,30.44,7.4 / 14.3 / 21.9 / 30.4,1.09,通过
+T-72A 1974年型,qmp_s:t72_1974,qmp_d:v46,,,原配,56.93,10.6 / 15.3 / 22.1 / 30.7 / 42.7 / 52.3 / 56.9 / 56.1,2.74,通过
+T-72A 1974年型,qmp_s:t72_1974,qmp_d:v46 / qmp_d:broddvig,,,换装,72.03,10.6 / 15.4 / 22.2 / 31.3 / 45.2 / 58.9 / 69.0 / 72.0,2.94,通过
+T-72A 1975年型,qmp_s:t72_1975,qmp_d:v46,,,原配,56.93,10.6 / 15.3 / 22.1 / 30.7 / 42.7 / 52.3 / 56.9 / 56.1,2.74,通过
+T-72A 1975年型,qmp_s:t72_1975,qmp_d:v46 / qmp_d:broddvig,,,换装,72.03,10.6 / 15.4 / 22.2 / 31.3 / 45.2 / 58.9 / 69.0 / 72.0,2.94,通过
+T-72A 1980年型,qmp_s:t72_1980,qmp_d:v46,,,原配,56.93,10.6 / 15.3 / 22.1 / 30.7 / 42.7 / 52.3 / 56.9 / 56.1,2.74,通过
+T-72A 1980年型,qmp_s:t72_1980,qmp_d:v46 / qmp_d:broddvig,,,换装,72.03,10.6 / 15.4 / 22.2 / 31.3 / 45.2 / 58.9 / 69.0 / 72.0,2.94,通过
+T-72A 1983年型,qmp_s:t72_1983,qmp_d:v46,,,原配,56.93,10.6 / 15.3 / 22.1 / 30.7 / 42.7 / 52.3 / 56.9 / 56.1,2.74,通过
+T-72A 1983年型,qmp_s:t72_1983,qmp_d:v46 / qmp_d:broddvig,,,换装,72.03,10.6 / 15.4 / 22.2 / 31.3 / 45.2 / 58.9 / 69.0 / 72.0,2.94,通过
+T-72AMT 2017年型,qmp_s:t72amt,qmp_d:v46,,,原配,56.93,10.6 / 15.3 / 22.1 / 30.7 / 42.7 / 52.3 / 56.9 / 56.1,2.74,通过
+T-72AMT 2017年型,qmp_s:t72amt,qmp_d:v46 / qmp_d:broddvig,,,换装,72.03,10.6 / 15.4 / 22.2 / 31.3 / 45.2 / 58.9 / 69.0 / 72.0,2.94,通过
+T-72AV 1985年型,qmp_s:t72av,qmp_d:v46,,,原配,56.93,10.6 / 15.3 / 22.1 / 30.7 / 42.7 / 52.3 / 56.9 / 56.1,2.74,通过
+T-72AV 1985年型,qmp_s:t72av,qmp_d:v46 / qmp_d:broddvig,,,换装,72.03,10.6 / 15.4 / 22.2 / 31.3 / 45.2 / 58.9 / 69.0 / 72.0,2.94,通过
+T-72B 1985年型,qmp_s:t72b,qmp_d:v46,,,原配,56.93,10.6 / 15.3 / 22.1 / 30.7 / 42.7 / 52.3 / 56.9 / 56.1,2.74,通过
+T-72B 1985年型,qmp_s:t72b,qmp_d:v46 / qmp_d:broddvig,,,换装,72.03,10.6 / 15.4 / 22.2 / 31.3 / 45.2 / 58.9 / 69.0 / 72.0,2.94,通过
+T-72B Mangal Monster 2023年型,qmp_s:t72b_2,qmp_d:v46,,,原配,56.93,10.6 / 15.3 / 22.1 / 30.7 / 42.7 / 52.3 / 56.9 / 56.1,2.74,通过
+T-72B Mangal Monster 2023年型,qmp_s:t72b_2,qmp_d:v46 / qmp_d:broddvig,,,换装,72.03,10.6 / 15.4 / 22.2 / 31.3 / 45.2 / 58.9 / 69.0 / 72.0,2.94,通过
+T-72B3 2011年型,qmp_s:t72b3_2011,qmp_d:v46,,,原配,56.93,10.6 / 15.3 / 22.1 / 30.7 / 42.7 / 52.3 / 56.9 / 56.1,2.74,通过
+T-72B3 2011年型,qmp_s:t72b3_2011,qmp_d:v46 / qmp_d:broddvig,,,换装,72.03,10.6 / 15.4 / 22.2 / 31.3 / 45.2 / 58.9 / 69.0 / 72.0,2.94,通过
+T-72B3 2014年型,qmp_s:t72b3_2014,qmp_d:v46,,,原配,56.93,10.6 / 15.3 / 22.1 / 30.7 / 42.7 / 52.3 / 56.9 / 56.1,2.74,通过
+T-72B3 2014年型,qmp_s:t72b3_2014,qmp_d:v46 / qmp_d:broddvig,,,换装,72.03,10.6 / 15.4 / 22.2 / 31.3 / 45.2 / 58.9 / 69.0 / 72.0,2.94,通过
+T-72B3 2016年型,qmp_s:t72b3_2016,qmp_d:v46,,,原配,56.93,10.6 / 15.3 / 22.1 / 30.7 / 42.7 / 52.3 / 56.9 / 56.1,2.74,通过
+T-72B3 2016年型,qmp_s:t72b3_2016,qmp_d:v46 / qmp_d:broddvig,,,换装,72.03,10.6 / 15.4 / 22.2 / 31.3 / 45.2 / 58.9 / 69.0 / 72.0,2.94,通过
+乌拉尔-4320,qmp_s:ural4320,qmp_d:yamz5362,,,原配,160.11,129.7 / 160.1 / 154.3 / 140.4,2.9,通过
+瓦塔-2,qmp_s:varta2,qmp_d:maxxforce,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+瓦塔-2 · DShK,qmp_s:varta2_dshk,qmp_d:maxxforce,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+瓦塔-2 · M2,qmp_s:varta2_m2,qmp_d:maxxforce,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+万国 MaxxPro,qmp_n:maxxpro,qmp_d:maxxforce,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+万国MaxxPro 2007年型，配备DSHK重机枪,qmp_n:maxxpro_dshk,qmp_d:maxxforce,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+万国MaxxPro 2007年型，配备M2勃朗宁重机枪,qmp_n:maxxpro_m2,qmp_d:maxxforce,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+万国MaxxPro 2007年型，配备MK-19榴弹发射器,qmp_n:maxxpro_mk19,qmp_d:maxxforce,,,原配,154.36,120.8 / 154.4 / 151.3 / 138.8,2.9,通过
+豹2A5,qmp_n:leopard2a5,qmp_d:ka501,,,原配,66.56,59.8 / 66.6 / 61.4 / 54.7,0.71,通过
+豹2A7HU,qmp_n:leopard2a7hu,qmp_d:ka501,,,原配,66.56,59.8 / 66.6 / 61.4 / 54.7,0.71,通过
+豹2A7V,qmp_n:leopard2a7,qmp_d:ka501,,,原配,66.56,59.8 / 66.6 / 61.4 / 54.7,0.71,通过
+雷诺FT,mtsofficialpack:ft17,mtsofficialpack:enginedetroitdiesel,,,原配,41.75,6.7 / 12.0 / 20.9 / 31.3 / 41.7,1.85,通过
+雷诺FT,mtsofficialpack:ft17,mtsofficialpack:engineamci4,,,换装,59.32,16.6 / 31.9 / 59.3,2.65,通过
+雷诺FT,mtsofficialpack:ft17,mtsofficialpack:enginemercedesm102,,,换装,86.32,30.2 / 46.5 / 60.4 / 86.3,3.75,通过
+雷诺FT,mtsofficialpack:ft17,mtsofficialpack:enginequad,,,换装,41.53,20.8 / 41.5,0.75,通过
+雷诺FT,mtsofficialpack:ft17,belroftmotors:bee_i3_engine,,,换装,62.68,30.0 / 43.0 / 59.7 / 62.7,1.16,通过
+雷诺FT,mtsofficialpack:ft17,belroftmotors:engine_granite,,,换装,57.01,9.6 / 17.5 / 27.3 / 39.1 / 57.0,2.65,通过
+雷诺FT,mtsofficialpack:ft17,belroftmotors:engine_highlander_v8,,,换装,62.78,20.9 / 29.3 / 43.9 / 62.8,4.79,通过
+雷诺FT,mtsofficialpack:ft17,belroftmotors:engine_highlander_v8_snorkel,,,换装,62.78,20.9 / 29.3 / 43.9 / 62.8,4.79,通过
+雷诺FT,mtsofficialpack:ft17,belroftmotors:engine_mahogany,,,换装,80.38,69.5 / 75.8 / 77.8 / 79.1 / 80.2 / 80.4,0.72,通过
+PZL P11.c,mtsofficialpack:pzlp11,mtsofficialpack:enginebristolmercury,mtsofficialpack:propellerlarge2blade,,原配,197.56,,,飞行参数计算
+PZL P11.c,mtsofficialpack:pzlp11,mtsofficialpack:enginebristolmercury,mtsofficialpack:propellersmall2blade,,换装,159.19,,,飞行参数计算
+PZL P11.c,mtsofficialpack:pzlp11,mtsofficialpack:enginebristolmercury,mtsofficialpack:propellersmall3blade,,换装,170.09,,,飞行参数计算
+PZL.37B 麋鹿,mtsofficialpack:pzl37los,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellerlarge2blade / mtsofficialpack:propellerlarge2blade,,原配,171.47,,,飞行参数计算
+PZL.37B 麋鹿,mtsofficialpack:pzl37los,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellersmall2blade / mtsofficialpack:propellerlarge2blade,,换装,155.81,,,飞行参数计算
+PZL.37B 麋鹿,mtsofficialpack:pzl37los,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellersmall3blade / mtsofficialpack:propellerlarge2blade,,换装,158.95,,,飞行参数计算
+PZL.37B 麋鹿,mtsofficialpack:pzl37los,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellerlarge2blade / mtsofficialpack:propellersmall2blade,,换装,155.81,,,飞行参数计算
+PZL.37B 麋鹿,mtsofficialpack:pzl37los,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellerlarge2blade / mtsofficialpack:propellersmall3blade,,换装,158.95,,,飞行参数计算
+PZL.37B 麋鹿,mtsofficialpack:pzl37los,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellersmall2blade / mtsofficialpack:propellersmall2blade,,换装,134.55,,,飞行参数计算
+PZL.37B 麋鹿,mtsofficialpack:pzl37los,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellersmall3blade / mtsofficialpack:propellersmall3blade,,换装,140.54,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,,原配,54.05,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机,换装,43.24,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨,换装,72.4,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨,换装,57.92,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,改良起落架,换装,54.05,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 改良起落架,换装,43.24,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 改良起落架,换装,72.4,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架,换装,57.92,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,下界发动机,换装,75.66,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 下界发动机,换装,64.85,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 下界发动机,换装,101.35,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机,换装,86.88,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,改良起落架 / 下界发动机,换装,75.66,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 改良起落架 / 下界发动机,换装,64.85,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机,换装,101.35,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 下界发动机,换装,86.88,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,钢制锅炉,换装,67.56,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 钢制锅炉,换装,56.75,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 钢制锅炉,换装,90.5,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 钢制锅炉,换装,76.02,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,改良起落架 / 钢制锅炉,换装,67.56,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 改良起落架 / 钢制锅炉,换装,56.75,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 改良起落架 / 钢制锅炉,换装,90.5,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 钢制锅炉,换装,76.02,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,下界发动机 / 钢制锅炉,换装,89.18,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 下界发动机 / 钢制锅炉,换装,78.37,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 下界发动机 / 钢制锅炉,换装,119.45,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机 / 钢制锅炉,换装,104.97,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,改良起落架 / 下界发动机 / 钢制锅炉,换装,89.18,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 改良起落架 / 下界发动机 / 钢制锅炉,换装,78.37,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机 / 钢制锅炉,换装,119.45,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 下界发动机 / 钢制锅炉,换装,104.97,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,加固管道,换装,59.45,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 加固管道,换装,48.64,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 加固管道,换装,79.64,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 加固管道,换装,65.16,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,改良起落架 / 加固管道,换装,59.45,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 改良起落架 / 加固管道,换装,48.64,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 改良起落架 / 加固管道,换装,79.64,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 加固管道,换装,65.16,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,下界发动机 / 加固管道,换装,81.07,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 下界发动机 / 加固管道,换装,70.26,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 下界发动机 / 加固管道,换装,108.59,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机 / 加固管道,换装,94.12,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,改良起落架 / 下界发动机 / 加固管道,换装,81.07,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 改良起落架 / 下界发动机 / 加固管道,换装,70.26,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机 / 加固管道,换装,108.59,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 下界发动机 / 加固管道,换装,94.12,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,钢制锅炉 / 加固管道,换装,72.96,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 钢制锅炉 / 加固管道,换装,62.15,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 钢制锅炉 / 加固管道,换装,97.74,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 钢制锅炉 / 加固管道,换装,83.26,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,改良起落架 / 钢制锅炉 / 加固管道,换装,72.96,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 改良起落架 / 钢制锅炉 / 加固管道,换装,62.15,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 改良起落架 / 钢制锅炉 / 加固管道,换装,97.74,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 钢制锅炉 / 加固管道,换装,83.26,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,下界发动机 / 钢制锅炉 / 加固管道,换装,94.58,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 下界发动机 / 钢制锅炉 / 加固管道,换装,83.77,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 下界发动机 / 钢制锅炉 / 加固管道,换装,126.69,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机 / 钢制锅炉 / 加固管道,换装,112.21,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,改良起落架 / 下界发动机 / 钢制锅炉 / 加固管道,换装,94.58,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 改良起落架 / 下界发动机 / 钢制锅炉 / 加固管道,换装,83.77,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机 / 钢制锅炉 / 加固管道,换装,126.69,,,飞行参数计算
+武装飞艇,immersive_aircraft:warship,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 下界发动机 / 钢制锅炉 / 加固管道,换装,112.21,,,飞行参数计算
+Ecoline 厢式车,oamp:ecoline,oamp:engineecoline,,,原配,241.79,123.9 / 217.8 / 241.8 / 240.6,8.79,通过
+Ecoline 厢式车,oamp:ecoline,oamp:engineescargoti6,,,换装,230.63,109.3 / 185.8 / 230.6,9.95,通过
+Ecoline 厢式车,oamp:ecoline,belroftmotors:bee_i3_engine,,,换装,161.18,99.9 / 137.2 / 158.3 / 161.2,3.16,通过
+Ecoline 厢式车,oamp:ecoline,mtsofficialpack:enginemercedesm102,,,换装,246.51,100.6 / 154.7 / 201.2 / 246.5,10.35,通过
+Ecoline 厢式车,oamp:ecoline,belroftmotors:engine_granite,,,换装,171.22,31.8 / 58.2 / 89.7 / 125.6 / 171.2,8.83,通过
+Ecoline 厢式车,oamp:ecoline,mtsofficialpack:engineamci4,,,换装,197.5,55.3 / 106.3 / 197.5,7.28,通过
+Ecoline 厢式车,oamp:ecoline,mtsofficialpack:enginequad,,,换装,138.25,69.1 / 138.2,2.03,通过
+Ecoline 厢式车,oamp:ecoline,mtsofficialpack:enginedetroitdiesel,,,换装,138.98,22.2 / 40.1 / 69.5 / 104.2 / 139.0,6.17,通过
+Ecoline 厢式车,oamp:ecoline,belroftmotors:engine_mahogany,,,换装,186.8,182.6 / 186.8 / 186.7 / 185.6 / 182.5 / 179.6,1.94,通过
+GMC 准将,mtsofficialpack:gmcbrig,mtsofficialpack:enginedetroitdiesel,,,原配,131.15,21.0 / 37.8 / 65.6 / 98.4 / 131.2,5.83,通过
+GMC 准将,mtsofficialpack:gmcbrig,mtsofficialpack:engineamci4,,,换装,161.56,52.2 / 100.4 / 161.6,2.17,通过
+GMC 准将,mtsofficialpack:gmcbrig,mtsofficialpack:enginemercedesm102,,,换装,195.97,94.9 / 146.0 / 180.8 / 196.0,3.12,通过
+GMC 准将,mtsofficialpack:gmcbrig,belroftmotors:engine_granite,,,换装,146.12,30.0 / 54.7 / 83.3 / 113.7 / 146.1,6.05,通过
+侦察兵,mtsofficialpack:scout,mtsofficialpack:engineamci4,,,原配,157.07,50.9 / 97.8 / 157.1,8.87,通过
+侦察兵,mtsofficialpack:scout,mtsofficialpack:enginequad,,,换装,110.73,63.6 / 110.7,2.54,通过
+侦察兵,mtsofficialpack:scout,belroftmotors:bee_i3_engine,,,换装,121.9,92.0 / 112.6 / 121.7 / 121.9,3.92,通过
+侦察兵,mtsofficialpack:scout,belroftmotors:engine_mahogany,,,换装,139.62,139.6 / 138.4 / 136.8 / 134.7 / 130.7 / 127.7,2.42,通过
+公路劫匪,oamp:highwayman,oamp:enginecamarov8,,,原配,288.14,116.9 / 165.6 / 220.7 / 288.1,16.59,通过
+公路劫匪,oamp:highwayman,mtsofficialpack:engineamci4,,,换装,186.22,53.6 / 103.2 / 186.2,8.6,通过
+公路劫匪,oamp:highwayman,mtsofficialpack:enginedetroitdiesel,,,换装,134.81,21.6 / 38.9 / 67.4 / 101.1 / 134.8,5.99,通过
+公路劫匪,oamp:highwayman,mtsofficialpack:enginemercedesm102,,,换装,222.34,97.6 / 150.1 / 195.1 / 222.3,12.17,通过
+公路劫匪,oamp:highwayman,mtsofficialpack:enginequad,,,换装,131.21,67.1 / 131.2,2.44,通过
+公路劫匪,oamp:highwayman,mtsofficialpack:enginefordfe428,,,换装,274.66,72.3 / 139.8 / 216.8 / 274.7,20.07,通过
+公路劫匪,oamp:highwayman,oamp:enginehighwaymanv8,,,换装,278.13,116.9 / 165.6 / 220.7 / 278.1,14.95,通过
+公路劫匪,oamp:highwayman,oamp:engineescargoti6,,,换装,210.42,106.0 / 179.5 / 210.4,11.71,通过
+公路劫匪,oamp:highwayman,belroftmotors:bee_i3_engine,,,换装,143.9,96.9 / 127.1 / 142.4 / 143.9,3.78,通过
+公路劫匪,oamp:highwayman,belroftmotors:enginepounderv8,,,换装,299.14,127.9 / 183.3 / 274.9 / 299.1,17.92,通过
+公路劫匪,oamp:highwayman,belroftmotors:engine_granite,,,换装,159.44,30.8 / 56.4 / 86.4 / 119.9 / 159.4,8.56,通过
+公路劫匪,oamp:highwayman,belroftmotors:engine_highlander_v8,,,换装,202.72,67.6 / 94.6 / 141.9 / 202.7,15.55,通过
+公路劫匪,oamp:highwayman,belroftmotors:engine_highlander_v8_snorkel,,,换装,202.72,67.6 / 94.6 / 141.9 / 202.7,15.55,通过
+公路劫匪,oamp:highwayman,belroftmotors:engine_mahogany,,,换装,165.21,163.9 / 165.2 / 164.2 / 162.5 / 158.8 / 155.8,2.33,通过
+公路劫匪,oamp:highwayman,belroftmotors:engine_royal_v8,,,换装,237.44,113.7 / 132.8 / 191.0 / 237.4,16.16,通过
+公路劫匪,oamp:highwayman,belroftmotors:engine_sunbeam_v8,,,换装,274.16,75.1 / 145.3 / 247.9 / 274.2,20.86,通过
+华览号,oamp:luxorama,oamp:engineescargoti6,,,原配,210.44,103.8 / 176.5 / 210.4,9.21,通过
+华览号,oamp:luxorama,mtsofficialpack:engineamci4,,,换装,187.62,52.5 / 101.0 / 187.6,6.73,通过
+华览号,oamp:luxorama,mtsofficialpack:enginedetroitdiesel,,,换装,132.03,21.1 / 38.1 / 66.0 / 99.0 / 132.0,5.86,通过
+华览号,oamp:luxorama,mtsofficialpack:enginemercedesm102,,,换装,223.19,95.5 / 147.0 / 191.1 / 223.2,9.57,通过
+华览号,oamp:luxorama,mtsofficialpack:enginequad,,,换装,131.34,65.7 / 131.3,1.88,通过
+华览号,oamp:luxorama,mtsofficialpack:enginefordfe428,,,换装,276.6,70.8 / 137.0 / 212.3 / 276.6,18.62,通过
+华览号,oamp:luxorama,oamp:enginehighwaymanv8,,,换装,280.22,114.5 / 162.1 / 216.2 / 280.2,11.72,通过
+华览号,oamp:luxorama,oamp:enginecamarov8,,,换装,290.07,114.5 / 162.1 / 216.2 / 290.1,13.06,通过
+华览号,oamp:luxorama,belroftmotors:bee_i3_engine,,,换装,144.93,94.9 / 126.4 / 143.1 / 144.9,2.92,通过
+华览号,oamp:luxorama,belroftmotors:enginepounderv8,,,换装,301.75,125.2 / 179.5 / 269.3 / 301.8,14.12,通过
+华览号,oamp:luxorama,belroftmotors:engine_granite,,,换装,158.38,30.2 / 55.2 / 84.8 / 118.1 / 158.4,8.38,通过
+华览号,oamp:luxorama,belroftmotors:engine_highlander_v8,,,换装,198.54,66.2 / 92.7 / 139.0 / 198.5,12.43,通过
+华览号,oamp:luxorama,belroftmotors:engine_highlander_v8_snorkel,,,换装,198.54,66.2 / 92.7 / 139.0 / 198.5,12.43,通过
+华览号,oamp:luxorama,belroftmotors:engine_mahogany,,,换装,166.88,164.7 / 166.9 / 166.2 / 164.7 / 161.2 / 158.3,1.79,通过
+华览号,oamp:luxorama,belroftmotors:engine_royal_v8,,,换装,238.06,111.6 / 130.5 / 189.0 / 238.1,12.8,通过
+华览号,oamp:luxorama,belroftmotors:engine_sunbeam_v8,,,换装,275.8,73.5 / 142.3 / 245.1 / 275.8,19.89,通过
+卡古耶,oamp:cagouille,oamp:engineescargoti6,,,原配,230.63,109.3 / 185.8 / 230.6,9.95,通过
+卡古耶,oamp:cagouille,mtsofficialpack:engineamci4,,,换装,197.5,55.3 / 106.3 / 197.5,7.28,通过
+卡古耶,oamp:cagouille,mtsofficialpack:enginedetroitdiesel,,,换装,138.98,22.2 / 40.1 / 69.5 / 104.2 / 139.0,6.17,通过
+卡古耶,oamp:cagouille,mtsofficialpack:enginemercedesm102,,,换装,246.51,100.6 / 154.7 / 201.2 / 246.5,10.35,通过
+卡古耶,oamp:cagouille,mtsofficialpack:enginequad,,,换装,138.25,69.1 / 138.2,2.03,通过
+卡古耶,oamp:cagouille,belroftmotors:bee_i3_engine,,,换装,161.18,99.9 / 137.2 / 158.3 / 161.2,3.16,通过
+卡古耶,oamp:cagouille,belroftmotors:engine_granite,,,换装,171.22,31.8 / 58.2 / 89.7 / 125.6 / 171.2,8.83,通过
+卡古耶,oamp:cagouille,belroftmotors:engine_mahogany,,,换装,186.8,182.6 / 186.8 / 186.7 / 185.6 / 182.5 / 179.6,1.94,通过
+卫士消防指挥车,belroftmotors:keeper_fire_chief,belroftmotors:engine_highlander_v8,,,原配,202.94,67.6 / 94.7 / 142.1 / 202.9,15.58,通过
+卫士消防指挥车,belroftmotors:keeper_fire_chief,mtsofficialpack:engineamci4,,,换装,191.05,53.7 / 103.3 / 191.0,8.61,通过
+卫士消防指挥车,belroftmotors:keeper_fire_chief,mtsofficialpack:enginedetroitdiesel,,,换装,134.95,21.6 / 38.9 / 67.5 / 101.2 / 135.0,5.99,通过
+卫士消防指挥车,belroftmotors:keeper_fire_chief,mtsofficialpack:enginemercedesm102,,,换装,227.25,97.7 / 150.3 / 195.3 / 227.2,12.19,通过
+卫士消防指挥车,belroftmotors:keeper_fire_chief,mtsofficialpack:enginequad,,,换装,134.24,67.1 / 134.2,2.44,通过
+卫士消防指挥车,belroftmotors:keeper_fire_chief,mtsofficialpack:enginefordfe428,,,换装,281.49,72.3 / 140.0 / 217.0 / 281.5,20.09,通过
+卫士消防指挥车,belroftmotors:keeper_fire_chief,belroftmotors:bee_i3_engine,,,换装,147.49,97.0 / 128.9 / 145.7 / 147.5,3.78,通过
+卫士消防指挥车,belroftmotors:keeper_fire_chief,belroftmotors:enginepounderv8,,,换装,307.0,128.0 / 183.5 / 275.2 / 307.0,17.94,通过
+卫士消防指挥车,belroftmotors:keeper_fire_chief,belroftmotors:engine_granite,,,换装,161.53,30.8 / 56.5 / 86.7 / 120.6 / 161.5,8.57,通过
+卫士消防指挥车,belroftmotors:keeper_fire_chief,belroftmotors:engine_highlander_v8_snorkel,,,换装,202.94,67.6 / 94.7 / 142.1 / 202.9,15.58,通过
+卫士消防指挥车,belroftmotors:keeper_fire_chief,belroftmotors:engine_mahogany,,,换装,169.75,167.7 / 169.7 / 169.0 / 167.5 / 163.8 / 160.9,2.33,通过
+卫士消防指挥车,belroftmotors:keeper_fire_chief,belroftmotors:engine_royal_v8,,,换装,242.44,114.0 / 133.3 / 192.9 / 242.4,16.18,通过
+卫士消防指挥车,belroftmotors:keeper_fire_chief,belroftmotors:engine_sunbeam_v8,,,换装,280.72,75.2 / 145.5 / 250.6 / 280.7,20.88,通过
+卫士警用越野车,belroftmotors:keeper_police,belroftmotors:engine_highlander_v8,,,原配,202.94,67.6 / 94.7 / 142.1 / 202.9,15.58,通过
+卫士警用越野车,belroftmotors:keeper_police,mtsofficialpack:engineamci4,,,换装,191.05,53.7 / 103.3 / 191.0,8.61,通过
+卫士警用越野车,belroftmotors:keeper_police,mtsofficialpack:enginedetroitdiesel,,,换装,134.95,21.6 / 38.9 / 67.5 / 101.2 / 135.0,5.99,通过
+卫士警用越野车,belroftmotors:keeper_police,mtsofficialpack:enginemercedesm102,,,换装,227.25,97.7 / 150.3 / 195.3 / 227.2,12.19,通过
+卫士警用越野车,belroftmotors:keeper_police,mtsofficialpack:enginequad,,,换装,134.24,67.1 / 134.2,2.44,通过
+卫士警用越野车,belroftmotors:keeper_police,mtsofficialpack:enginefordfe428,,,换装,281.49,72.3 / 140.0 / 217.0 / 281.5,20.09,通过
+卫士警用越野车,belroftmotors:keeper_police,belroftmotors:bee_i3_engine,,,换装,147.49,97.0 / 128.9 / 145.7 / 147.5,3.78,通过
+卫士警用越野车,belroftmotors:keeper_police,belroftmotors:enginepounderv8,,,换装,307.0,128.0 / 183.5 / 275.2 / 307.0,17.94,通过
+卫士警用越野车,belroftmotors:keeper_police,belroftmotors:engine_granite,,,换装,161.53,30.8 / 56.5 / 86.7 / 120.6 / 161.5,8.57,通过
+卫士警用越野车,belroftmotors:keeper_police,belroftmotors:engine_highlander_v8_snorkel,,,换装,202.94,67.6 / 94.7 / 142.1 / 202.9,15.58,通过
+卫士警用越野车,belroftmotors:keeper_police,belroftmotors:engine_mahogany,,,换装,169.75,167.7 / 169.7 / 169.0 / 167.5 / 163.8 / 160.9,2.33,通过
+卫士警用越野车,belroftmotors:keeper_police,belroftmotors:engine_royal_v8,,,换装,242.44,114.0 / 133.3 / 192.9 / 242.4,16.18,通过
+卫士警用越野车,belroftmotors:keeper_police,belroftmotors:engine_sunbeam_v8,,,换装,280.72,75.2 / 145.5 / 250.6 / 280.7,20.88,通过
+卫士越野车,belroftmotors:keeper,belroftmotors:engine_highlander_v8,,,原配,202.94,67.6 / 94.7 / 142.1 / 202.9,15.58,通过
+卫士越野车,belroftmotors:keeper,mtsofficialpack:engineamci4,,,换装,191.05,53.7 / 103.3 / 191.0,8.61,通过
+卫士越野车,belroftmotors:keeper,mtsofficialpack:enginedetroitdiesel,,,换装,134.95,21.6 / 38.9 / 67.5 / 101.2 / 135.0,5.99,通过
+卫士越野车,belroftmotors:keeper,mtsofficialpack:enginemercedesm102,,,换装,227.25,97.7 / 150.3 / 195.3 / 227.2,12.19,通过
+卫士越野车,belroftmotors:keeper,mtsofficialpack:enginequad,,,换装,134.24,67.1 / 134.2,2.44,通过
+卫士越野车,belroftmotors:keeper,mtsofficialpack:enginefordfe428,,,换装,281.49,72.3 / 140.0 / 217.0 / 281.5,20.09,通过
+卫士越野车,belroftmotors:keeper,belroftmotors:bee_i3_engine,,,换装,147.49,97.0 / 128.9 / 145.7 / 147.5,3.78,通过
+卫士越野车,belroftmotors:keeper,belroftmotors:enginepounderv8,,,换装,307.0,128.0 / 183.5 / 275.2 / 307.0,17.94,通过
+卫士越野车,belroftmotors:keeper,belroftmotors:engine_granite,,,换装,161.53,30.8 / 56.5 / 86.7 / 120.6 / 161.5,8.57,通过
+卫士越野车,belroftmotors:keeper,belroftmotors:engine_highlander_v8_snorkel,,,换装,202.94,67.6 / 94.7 / 142.1 / 202.9,15.58,通过
+卫士越野车,belroftmotors:keeper,belroftmotors:engine_mahogany,,,换装,169.75,167.7 / 169.7 / 169.0 / 167.5 / 163.8 / 160.9,2.33,通过
+卫士越野车,belroftmotors:keeper,belroftmotors:engine_royal_v8,,,换装,242.44,114.0 / 133.3 / 192.9 / 242.4,16.18,通过
+卫士越野车,belroftmotors:keeper,belroftmotors:engine_sunbeam_v8,,,换装,280.72,75.2 / 145.5 / 250.6 / 280.7,20.88,通过
+哈比卡车,belroftmotors:harpy,belroftmotors:engine_granite,,,原配,140.57,30.0 / 54.6 / 82.7 / 111.7 / 140.6,7.63,通过
+哈比卡车,belroftmotors:harpy,mtsofficialpack:engineamci4,,,换装,150.85,52.2 / 100.4 / 150.9,2.96,通过
+哈比卡车,belroftmotors:harpy,mtsofficialpack:enginedetroitdiesel,,,换装,127.25,21.0 / 37.8 / 65.6 / 98.4 / 127.2,5.83,通过
+哈比卡车,belroftmotors:harpy,mtsofficialpack:enginemercedesm102,,,换装,184.5,94.9 / 146.0 / 173.4 / 184.5,4.25,通过
+哈比卡车,belroftmotors:harpy,mtsofficialpack:enginequad,,,换装,106.37,65.2 / 106.4,0.81,通过
+哈比卡车,belroftmotors:harpy,mtsofficialpack:enginefordfe428,,,换装,223.95,70.3 / 136.0 / 209.7 / 224.0,9.21,通过
+哈比卡车,belroftmotors:harpy,belroftmotors:bee_i3_engine,,,换装,117.59,93.9 / 110.9 / 117.6 / 117.3,1.26,通过
+哈比卡车,belroftmotors:harpy,belroftmotors:enginepounderv8,,,换装,242.08,124.4 / 178.3 / 242.1 / 241.8,6.35,通过
+哈比卡车,belroftmotors:harpy,belroftmotors:engine_highlander_v8,,,换装,185.34,65.7 / 92.0 / 138.1 / 185.3,5.76,通过
+哈比卡车,belroftmotors:harpy,belroftmotors:engine_highlander_v8_snorkel,,,换装,185.34,65.7 / 92.0 / 138.1 / 185.3,5.76,通过
+哈比卡车,belroftmotors:harpy,belroftmotors:engine_mahogany,,,换装,134.76,134.8 / 132.6 / 130.5 / 128.3 / 124.1 / 121.0,0.77,通过
+哈比卡车,belroftmotors:harpy,belroftmotors:engine_royal_v8,,,换装,198.34,108.7 / 125.7 / 172.0 / 198.3,5.8,通过
+哈比卡车,belroftmotors:harpy,belroftmotors:engine_sunbeam_v8,,,换装,224.87,73.1 / 141.4 / 214.9 / 224.9,9.67,通过
+四轮全地形车,mtsofficialpack:quad,mtsofficialpack:enginequad,,,原配,84.75,48.9 / 84.7,9.83,通过
+圆面包轿车,belroftmotors:brotchen,belroftmotors:bee_i3_engine,,,原配,168.79,79.7 / 114.3 / 160.4 / 168.8,5.94,通过
+圆面包轿车,belroftmotors:brotchen,mtsofficialpack:engineamci4,,,换装,157.53,44.1 / 84.8 / 157.5,12.25,通过
+圆面包轿车,belroftmotors:brotchen,mtsofficialpack:enginequad,,,换装,110.27,55.1 / 110.3,3.96,通过
+圆面包轿车,belroftmotors:brotchen,belroftmotors:engine_mahogany,,,换装,218.89,186.8 / 204.8 / 210.5 / 214.5 / 218.1 / 218.9,3.77,通过
+地平线轿车,belroftmotors:horizon,belroftmotors:engine_sunbeam_v8,,,原配,290.32,67.2 / 130.1 / 224.0 / 290.3,18.67,通过
+地平线轿车,belroftmotors:horizon,mtsofficialpack:engineamci4,,,换装,171.46,48.0 / 92.3 / 171.5,8.76,通过
+地平线轿车,belroftmotors:horizon,mtsofficialpack:enginedetroitdiesel,,,换装,120.66,19.3 / 34.8 / 60.3 / 90.5 / 120.7,5.36,通过
+地平线轿车,belroftmotors:horizon,mtsofficialpack:enginemercedesm102,,,换装,231.86,87.3 / 134.3 / 174.6 / 231.9,12.36,通过
+地平线轿车,belroftmotors:horizon,mtsofficialpack:enginequad,,,换装,120.02,60.0 / 120.0,2.52,通过
+地平线轿车,belroftmotors:horizon,mtsofficialpack:enginefordfe428,,,换装,293.16,64.7 / 125.2 / 194.0 / 293.2,17.96,通过
+地平线轿车,belroftmotors:horizon,belroftmotors:bee_i3_engine,,,换装,153.64,86.8 / 124.4 / 149.5 / 153.6,3.88,通过
+地平线轿车,belroftmotors:horizon,belroftmotors:enginepounderv8,,,换装,323.15,114.5 / 164.1 / 246.1 / 323.1,18.17,通过
+地平线轿车,belroftmotors:horizon,belroftmotors:engine_granite,,,换装,154.95,27.6 / 50.6 / 78.3 / 110.8 / 154.9,7.66,通过
+地平线轿车,belroftmotors:horizon,belroftmotors:engine_highlander_v8,,,换装,181.44,60.5 / 84.7 / 127.0 / 181.4,15.62,通过
+地平线轿车,belroftmotors:horizon,belroftmotors:engine_highlander_v8_snorkel,,,换装,181.44,60.5 / 84.7 / 127.0 / 181.4,15.62,通过
+地平线轿车,belroftmotors:horizon,belroftmotors:engine_mahogany,,,换装,181.7,172.9 / 180.3 / 181.6 / 181.7 / 180.2 / 178.2,2.4,通过
+地平线轿车,belroftmotors:horizon,belroftmotors:engine_royal_v8,,,换装,245.53,103.0 / 121.1 / 181.7 / 245.5,16.33,通过
+埃斯卡戈,oamp:escargot,oamp:engineescargoti6,,,原配,216.31,109.3 / 184.7 / 216.3,9.95,通过
+埃斯卡戈,oamp:escargot,mtsofficialpack:engineamci4,,,换装,191.22,55.3 / 106.3 / 191.2,7.28,通过
+埃斯卡戈,oamp:escargot,mtsofficialpack:enginedetroitdiesel,,,换装,138.98,22.2 / 40.1 / 69.5 / 104.2 / 139.0,6.17,通过
+埃斯卡戈,oamp:escargot,mtsofficialpack:enginemercedesm102,,,换装,228.45,100.6 / 154.7 / 201.2 / 228.4,10.34,通过
+埃斯卡戈,oamp:escargot,mtsofficialpack:enginequad,,,换装,134.74,69.1 / 134.7,2.03,通过
+埃斯卡戈,oamp:escargot,belroftmotors:bee_i3_engine,,,换装,147.79,99.9 / 130.7 / 146.3 / 147.8,3.16,通过
+埃斯卡戈,oamp:escargot,belroftmotors:engine_granite,,,换装,164.05,31.8 / 58.1 / 89.1 / 123.5 / 164.1,8.82,通过
+埃斯卡戈,oamp:escargot,belroftmotors:engine_mahogany,,,换装,169.6,168.3 / 169.6 / 168.5 / 166.8 / 162.9 / 159.8,1.94,通过
+堡垒牵引车,belroftmotors:citadel,belroftmotors:engine_turbo_hauler_v8,,,原配,177.1,45.4 / 66.6 / 82.6 / 114.4 / 130.1 / 149.3 / 160.1 / 177.1,8.48,通过
+堡垒牵引车,belroftmotors:citadel,mtsofficialpack:engineamci4,,,换装,154.1,59.1 / 113.6 / 154.1,1.86,通过
+堡垒牵引车,belroftmotors:citadel,mtsofficialpack:enginedetroitdiesel,,,换装,136.79,23.7 / 42.8 / 74.2 / 111.3 / 136.8,5.36,通过
+堡垒牵引车,belroftmotors:citadel,mtsofficialpack:enginemercedesm102,,,换装,190.55,107.4 / 165.3 / 183.7 / 190.6,2.68,通过
+堡垒牵引车,belroftmotors:citadel,mtsofficialpack:enginequad,,,换装,108.7,73.8 / 108.7,0.51,通过
+堡垒牵引车,belroftmotors:citadel,mtsofficialpack:enginefordfe428,,,换装,229.45,79.6 / 154.0 / 222.4 / 229.5,6.04,通过
+堡垒牵引车,belroftmotors:citadel,belroftmotors:bee_i3_engine,,,换装,121.17,102.2 / 117.4 / 121.2 / 120.2,0.79,通过
+堡垒牵引车,belroftmotors:citadel,belroftmotors:enginepounderv8,,,换装,251.45,140.8 / 201.8 / 251.5 / 246.8,4.04,通过
+堡垒牵引车,belroftmotors:citadel,belroftmotors:engine_granite,,,换装,149.56,33.9 / 61.6 / 92.4 / 122.6 / 149.6,5.46,通过
+堡垒牵引车,belroftmotors:citadel,belroftmotors:engine_highlander_v8,,,换装,193.94,74.4 / 104.2 / 156.3 / 193.9,3.69,通过
+堡垒牵引车,belroftmotors:citadel,belroftmotors:engine_highlander_v8_snorkel,,,换装,193.94,74.4 / 104.2 / 156.3 / 193.9,3.69,通过
+堡垒牵引车,belroftmotors:citadel,belroftmotors:engine_mahogany,,,换装,138.61,138.6 / 134.8 / 132.3 / 129.5 / 124.7 / 121.4,0.48,通过
+堡垒牵引车,belroftmotors:citadel,belroftmotors:engine_royal_v8,,,换装,205.47,121.5 / 139.5 / 185.2 / 205.5,3.69,通过
+堡垒牵引车,belroftmotors:citadel,belroftmotors:engine_sunbeam_v8,,,换装,231.0,82.7 / 160.0 / 226.6 / 231.0,6.32,通过
+大众巴适,oamp:vwbus,oamp:enginevwbus,,,原配,178.34,88.8 / 150.9 / 178.3,13.75,通过
+大众巴适,oamp:vwbus,oamp:engineescargoti6,,,换装,178.34,88.8 / 150.9 / 178.3,13.75,通过
+大众巴适,oamp:vwbus,belroftmotors:bee_i3_engine,,,换装,122.46,81.2 / 107.4 / 121.0 / 122.5,4.58,通过
+大众巴适,oamp:vwbus,mtsofficialpack:enginemercedesm102,,,换装,188.85,81.7 / 125.7 / 163.4 / 188.9,14.24,通过
+大众巴适,oamp:vwbus,belroftmotors:engine_granite,,,换装,134.6,25.8 / 47.2 / 72.5 / 100.7 / 134.6,7.17,通过
+大众巴适,oamp:vwbus,mtsofficialpack:engineamci4,,,换装,158.59,44.9 / 86.4 / 158.6,10.17,通过
+大众巴适,oamp:vwbus,mtsofficialpack:enginequad,,,换装,111.73,56.1 / 111.7,3.0,通过
+大众巴适,oamp:vwbus,mtsofficialpack:enginedetroitdiesel,,,换装,112.87,18.0 / 32.6 / 56.4 / 84.7 / 112.9,5.01,通过
+大众巴适,oamp:vwbus,belroftmotors:engine_mahogany,,,换装,140.84,139.3 / 140.8 / 140.1 / 138.8 / 135.8 / 133.3,2.87,通过
+帝皇消防指挥车,belroftmotors:emperor_fire_chief,belroftmotors:engine_royal_v8,,,原配,217.5,102.6 / 119.9 / 173.4 / 217.5,13.61,通过
+帝皇消防指挥车,belroftmotors:emperor_fire_chief,mtsofficialpack:engineamci4,,,换装,171.26,48.3 / 92.9 / 171.3,7.22,通过
+帝皇消防指挥车,belroftmotors:emperor_fire_chief,mtsofficialpack:enginedetroitdiesel,,,换装,121.46,19.4 / 35.0 / 60.7 / 91.1 / 121.5,5.4,通过
+帝皇消防指挥车,belroftmotors:emperor_fire_chief,mtsofficialpack:enginemercedesm102,,,换装,203.84,87.9 / 135.2 / 175.8 / 203.8,10.23,通过
+帝皇消防指挥车,belroftmotors:emperor_fire_chief,mtsofficialpack:enginequad,,,换装,120.66,60.4 / 120.7,2.04,通过
+帝皇消防指挥车,belroftmotors:emperor_fire_chief,mtsofficialpack:enginefordfe428,,,换装,252.38,65.1 / 126.0 / 195.3 / 252.4,18.08,通过
+帝皇消防指挥车,belroftmotors:emperor_fire_chief,belroftmotors:bee_i3_engine,,,换装,132.23,87.3 / 115.8 / 130.6 / 132.2,3.15,通过
+帝皇消防指挥车,belroftmotors:emperor_fire_chief,belroftmotors:enginepounderv8,,,换装,275.19,115.2 / 165.1 / 247.7 / 275.2,15.07,通过
+帝皇消防指挥车,belroftmotors:emperor_fire_chief,belroftmotors:engine_granite,,,换装,145.09,27.8 / 50.8 / 78.0 / 108.5 / 145.1,7.71,通过
+帝皇消防指挥车,belroftmotors:emperor_fire_chief,belroftmotors:engine_highlander_v8,,,换装,182.64,60.9 / 85.2 / 127.8 / 182.6,13.15,通过
+帝皇消防指挥车,belroftmotors:emperor_fire_chief,belroftmotors:engine_highlander_v8_snorkel,,,换装,182.64,60.9 / 85.2 / 127.8 / 182.6,13.15,通过
+帝皇消防指挥车,belroftmotors:emperor_fire_chief,belroftmotors:engine_mahogany,,,换装,152.13,150.4 / 152.1 / 151.4 / 150.0 / 146.7 / 144.0,1.94,通过
+帝皇消防指挥车,belroftmotors:emperor_fire_chief,belroftmotors:engine_sunbeam_v8,,,换装,251.73,67.7 / 130.9 / 225.5 / 251.7,18.79,通过
+帝皇警用轿车,belroftmotors:emperor_police,belroftmotors:engine_royal_v8,,,原配,217.5,102.6 / 119.9 / 173.4 / 217.5,13.61,通过
+帝皇警用轿车,belroftmotors:emperor_police,mtsofficialpack:engineamci4,,,换装,171.26,48.3 / 92.9 / 171.3,7.22,通过
+帝皇警用轿车,belroftmotors:emperor_police,mtsofficialpack:enginedetroitdiesel,,,换装,121.46,19.4 / 35.0 / 60.7 / 91.1 / 121.5,5.4,通过
+帝皇警用轿车,belroftmotors:emperor_police,mtsofficialpack:enginemercedesm102,,,换装,203.84,87.9 / 135.2 / 175.8 / 203.8,10.23,通过
+帝皇警用轿车,belroftmotors:emperor_police,mtsofficialpack:enginequad,,,换装,120.66,60.4 / 120.7,2.04,通过
+帝皇警用轿车,belroftmotors:emperor_police,mtsofficialpack:enginefordfe428,,,换装,252.38,65.1 / 126.0 / 195.3 / 252.4,18.08,通过
+帝皇警用轿车,belroftmotors:emperor_police,belroftmotors:bee_i3_engine,,,换装,132.23,87.3 / 115.8 / 130.6 / 132.2,3.15,通过
+帝皇警用轿车,belroftmotors:emperor_police,belroftmotors:enginepounderv8,,,换装,275.19,115.2 / 165.1 / 247.7 / 275.2,15.07,通过
+帝皇警用轿车,belroftmotors:emperor_police,belroftmotors:engine_granite,,,换装,145.09,27.8 / 50.8 / 78.0 / 108.5 / 145.1,7.71,通过
+帝皇警用轿车,belroftmotors:emperor_police,belroftmotors:engine_highlander_v8,,,换装,182.64,60.9 / 85.2 / 127.8 / 182.6,13.15,通过
+帝皇警用轿车,belroftmotors:emperor_police,belroftmotors:engine_highlander_v8_snorkel,,,换装,182.64,60.9 / 85.2 / 127.8 / 182.6,13.15,通过
+帝皇警用轿车,belroftmotors:emperor_police,belroftmotors:engine_mahogany,,,换装,152.13,150.4 / 152.1 / 151.4 / 150.0 / 146.7 / 144.0,1.94,通过
+帝皇警用轿车,belroftmotors:emperor_police,belroftmotors:engine_sunbeam_v8,,,换装,251.73,67.7 / 130.9 / 225.5 / 251.7,18.79,通过
+帝皇轿车,belroftmotors:emperor,belroftmotors:engine_royal_v8,,,原配,217.5,102.6 / 119.9 / 173.4 / 217.5,13.61,通过
+帝皇轿车,belroftmotors:emperor,mtsofficialpack:engineamci4,,,换装,171.26,48.3 / 92.9 / 171.3,7.22,通过
+帝皇轿车,belroftmotors:emperor,mtsofficialpack:enginedetroitdiesel,,,换装,121.46,19.4 / 35.0 / 60.7 / 91.1 / 121.5,5.4,通过
+帝皇轿车,belroftmotors:emperor,mtsofficialpack:enginemercedesm102,,,换装,203.84,87.9 / 135.2 / 175.8 / 203.8,10.23,通过
+帝皇轿车,belroftmotors:emperor,mtsofficialpack:enginequad,,,换装,120.66,60.4 / 120.7,2.04,通过
+帝皇轿车,belroftmotors:emperor,mtsofficialpack:enginefordfe428,,,换装,252.38,65.1 / 126.0 / 195.3 / 252.4,18.08,通过
+帝皇轿车,belroftmotors:emperor,belroftmotors:bee_i3_engine,,,换装,132.23,87.3 / 115.8 / 130.6 / 132.2,3.15,通过
+帝皇轿车,belroftmotors:emperor,belroftmotors:enginepounderv8,,,换装,275.19,115.2 / 165.1 / 247.7 / 275.2,15.07,通过
+帝皇轿车,belroftmotors:emperor,belroftmotors:engine_granite,,,换装,145.09,27.8 / 50.8 / 78.0 / 108.5 / 145.1,7.71,通过
+帝皇轿车,belroftmotors:emperor,belroftmotors:engine_highlander_v8,,,换装,182.64,60.9 / 85.2 / 127.8 / 182.6,13.15,通过
+帝皇轿车,belroftmotors:emperor,belroftmotors:engine_highlander_v8_snorkel,,,换装,182.64,60.9 / 85.2 / 127.8 / 182.6,13.15,通过
+帝皇轿车,belroftmotors:emperor,belroftmotors:engine_mahogany,,,换装,152.13,150.4 / 152.1 / 151.4 / 150.0 / 146.7 / 144.0,1.94,通过
+帝皇轿车,belroftmotors:emperor,belroftmotors:engine_sunbeam_v8,,,换装,251.73,67.7 / 130.9 / 225.5 / 251.7,18.79,通过
+征服者皮卡,belroftmotors:conquest,belroftmotors:enginepounderv8,,,原配,242.08,124.4 / 178.3 / 242.1 / 241.8,10.73,通过
+征服者皮卡,belroftmotors:conquest,mtsofficialpack:engineamci4,,,换装,150.85,52.2 / 100.4 / 150.9,5.08,通过
+征服者皮卡,belroftmotors:conquest,mtsofficialpack:enginedetroitdiesel,,,换装,127.25,21.0 / 37.8 / 65.6 / 98.4 / 127.2,5.83,通过
+征服者皮卡,belroftmotors:conquest,mtsofficialpack:enginemercedesm102,,,换装,184.5,94.9 / 146.0 / 173.4 / 184.5,7.25,通过
+征服者皮卡,belroftmotors:conquest,mtsofficialpack:enginequad,,,换装,106.37,65.2 / 106.4,1.4,通过
+征服者皮卡,belroftmotors:conquest,mtsofficialpack:enginefordfe428,,,换装,223.95,70.3 / 136.0 / 209.7 / 224.0,14.76,通过
+征服者皮卡,belroftmotors:conquest,belroftmotors:bee_i3_engine,,,换装,117.59,93.9 / 110.9 / 117.6 / 117.3,2.18,通过
+征服者皮卡,belroftmotors:conquest,belroftmotors:engine_granite,,,换装,140.57,30.0 / 54.6 / 82.7 / 111.7 / 140.6,8.32,通过
+征服者皮卡,belroftmotors:conquest,belroftmotors:engine_highlander_v8,,,换装,185.34,65.7 / 92.0 / 138.1 / 185.3,9.58,通过
+征服者皮卡,belroftmotors:conquest,belroftmotors:engine_highlander_v8_snorkel,,,换装,185.34,65.7 / 92.0 / 138.1 / 185.3,9.58,通过
+征服者皮卡,belroftmotors:conquest,belroftmotors:engine_mahogany,,,换装,134.76,134.8 / 132.6 / 130.5 / 128.3 / 124.1 / 121.0,1.33,通过
+征服者皮卡,belroftmotors:conquest,belroftmotors:engine_royal_v8,,,换装,198.34,108.7 / 125.7 / 172.0 / 198.3,9.77,通过
+征服者皮卡,belroftmotors:conquest,belroftmotors:engine_sunbeam_v8,,,换装,224.87,73.1 / 141.4 / 214.9 / 224.9,15.64,通过
+征服者皮卡,belroftmotors:conquest,belroftmotors:engine_turbo_hauler_v8,,,换装,163.56,40.1 / 59.0 / 73.2 / 102.2 / 116.8 / 135.2 / 145.9 / 163.6,11.15,通过
+征服者警用皮卡,belroftmotors:conquest_police,belroftmotors:enginepounderv8,,,原配,242.08,124.4 / 178.3 / 242.1 / 241.8,10.73,通过
+征服者警用皮卡,belroftmotors:conquest_police,mtsofficialpack:engineamci4,,,换装,150.85,52.2 / 100.4 / 150.9,5.08,通过
+征服者警用皮卡,belroftmotors:conquest_police,mtsofficialpack:enginedetroitdiesel,,,换装,127.25,21.0 / 37.8 / 65.6 / 98.4 / 127.2,5.83,通过
+征服者警用皮卡,belroftmotors:conquest_police,mtsofficialpack:enginemercedesm102,,,换装,184.5,94.9 / 146.0 / 173.4 / 184.5,7.25,通过
+征服者警用皮卡,belroftmotors:conquest_police,mtsofficialpack:enginequad,,,换装,106.37,65.2 / 106.4,1.4,通过
+征服者警用皮卡,belroftmotors:conquest_police,mtsofficialpack:enginefordfe428,,,换装,223.95,70.3 / 136.0 / 209.7 / 224.0,14.76,通过
+征服者警用皮卡,belroftmotors:conquest_police,belroftmotors:bee_i3_engine,,,换装,117.59,93.9 / 110.9 / 117.6 / 117.3,2.18,通过
+征服者警用皮卡,belroftmotors:conquest_police,belroftmotors:engine_granite,,,换装,140.57,30.0 / 54.6 / 82.7 / 111.7 / 140.6,8.32,通过
+征服者警用皮卡,belroftmotors:conquest_police,belroftmotors:engine_highlander_v8,,,换装,185.34,65.7 / 92.0 / 138.1 / 185.3,9.58,通过
+征服者警用皮卡,belroftmotors:conquest_police,belroftmotors:engine_highlander_v8_snorkel,,,换装,185.34,65.7 / 92.0 / 138.1 / 185.3,9.58,通过
+征服者警用皮卡,belroftmotors:conquest_police,belroftmotors:engine_mahogany,,,换装,134.76,134.8 / 132.6 / 130.5 / 128.3 / 124.1 / 121.0,1.33,通过
+征服者警用皮卡,belroftmotors:conquest_police,belroftmotors:engine_royal_v8,,,换装,198.34,108.7 / 125.7 / 172.0 / 198.3,9.77,通过
+征服者警用皮卡,belroftmotors:conquest_police,belroftmotors:engine_sunbeam_v8,,,换装,224.87,73.1 / 141.4 / 214.9 / 224.9,15.64,通过
+征服者警用皮卡,belroftmotors:conquest_police,belroftmotors:engine_turbo_hauler_v8,,,换装,163.56,40.1 / 59.0 / 73.2 / 102.2 / 116.8 / 135.2 / 145.9 / 163.6,11.15,通过
+探险者厢式车,belroftmotors:adventure,belroftmotors:enginepounderv8,,,原配,226.29,135.9 / 194.8 / 226.3 / 219.3,11.72,通过
+探险者厢式车,belroftmotors:adventure,mtsofficialpack:engineamci4,,,换装,137.07,57.0 / 109.6 / 137.1,5.55,通过
+探险者厢式车,belroftmotors:adventure,mtsofficialpack:enginedetroitdiesel,,,换装,126.27,22.9 / 41.3 / 71.6 / 107.4 / 126.3,6.36,通过
+探险者厢式车,belroftmotors:adventure,mtsofficialpack:enginemercedesm102,,,换装,170.79,103.7 / 155.2 / 167.7 / 170.8,7.93,通过
+探险者厢式车,belroftmotors:adventure,mtsofficialpack:enginequad,,,换装,96.71,71.3 / 96.7,1.53,通过
+探险者厢式车,belroftmotors:adventure,mtsofficialpack:enginefordfe428,,,换装,204.51,76.8 / 148.6 / 203.3 / 204.5,16.11,通过
+探险者厢式车,belroftmotors:adventure,belroftmotors:bee_i3_engine,,,换装,108.43,95.2 / 107.1 / 108.4 / 107.1,2.38,通过
+探险者厢式车,belroftmotors:adventure,belroftmotors:engine_granite,,,换装,136.97,32.7 / 59.2 / 88.2 / 115.1 / 137.0,9.08,通过
+探险者厢式车,belroftmotors:adventure,belroftmotors:engine_highlander_v8,,,换装,175.46,71.8 / 100.5 / 150.8 / 175.5,10.46,通过
+探险者厢式车,belroftmotors:adventure,belroftmotors:engine_highlander_v8_snorkel,,,换装,175.46,71.8 / 100.5 / 150.8 / 175.5,10.46,通过
+探险者厢式车,belroftmotors:adventure,belroftmotors:engine_mahogany,,,换装,123.88,123.9 / 119.6 / 117.0 / 114.3 / 109.7 / 106.6,1.46,通过
+探险者厢式车,belroftmotors:adventure,belroftmotors:engine_royal_v8,,,换装,184.56,115.8 / 132.2 / 171.2 / 184.6,10.67,通过
+探险者厢式车,belroftmotors:adventure,belroftmotors:engine_sunbeam_v8,,,换装,206.27,79.8 / 154.4 / 206.2 / 206.3,17.08,通过
+探险者救护车,belroftmotors:adventure_ambulance,belroftmotors:enginepounderv8,,,原配,226.29,135.9 / 194.8 / 226.3 / 219.3,11.58,通过
+探险者救护车,belroftmotors:adventure_ambulance,mtsofficialpack:engineamci4,,,换装,137.07,57.0 / 109.6 / 137.1,5.48,通过
+探险者救护车,belroftmotors:adventure_ambulance,mtsofficialpack:enginedetroitdiesel,,,换装,126.27,22.9 / 41.3 / 71.6 / 107.4 / 126.3,6.36,通过
+探险者救护车,belroftmotors:adventure_ambulance,mtsofficialpack:enginemercedesm102,,,换装,170.79,103.7 / 155.2 / 167.7 / 170.8,7.83,通过
+探险者救护车,belroftmotors:adventure_ambulance,mtsofficialpack:enginequad,,,换装,96.71,71.3 / 96.7,1.51,通过
+探险者救护车,belroftmotors:adventure_ambulance,mtsofficialpack:enginefordfe428,,,换装,204.51,76.8 / 148.6 / 203.3 / 204.5,15.95,通过
+探险者救护车,belroftmotors:adventure_ambulance,belroftmotors:bee_i3_engine,,,换装,108.43,95.2 / 107.1 / 108.4 / 107.1,2.35,通过
+探险者救护车,belroftmotors:adventure_ambulance,belroftmotors:engine_granite,,,换装,136.97,32.7 / 59.2 / 88.2 / 115.1 / 137.0,9.08,通过
+探险者救护车,belroftmotors:adventure_ambulance,belroftmotors:engine_highlander_v8,,,换装,175.46,71.8 / 100.5 / 150.8 / 175.5,10.34,通过
+探险者救护车,belroftmotors:adventure_ambulance,belroftmotors:engine_highlander_v8_snorkel,,,换装,175.46,71.8 / 100.5 / 150.8 / 175.5,10.34,通过
+探险者救护车,belroftmotors:adventure_ambulance,belroftmotors:engine_mahogany,,,换装,123.88,123.9 / 119.6 / 117.0 / 114.3 / 109.7 / 106.6,1.44,通过
+探险者救护车,belroftmotors:adventure_ambulance,belroftmotors:engine_royal_v8,,,换装,184.56,115.8 / 132.2 / 171.2 / 184.6,10.55,通过
+探险者救护车,belroftmotors:adventure_ambulance,belroftmotors:engine_sunbeam_v8,,,换装,206.27,79.8 / 154.4 / 206.2 / 206.3,16.9,通过
+探险者警车,belroftmotors:adventure_police,belroftmotors:enginepounderv8,,,原配,226.29,135.9 / 194.8 / 226.3 / 219.3,11.72,通过
+探险者警车,belroftmotors:adventure_police,mtsofficialpack:engineamci4,,,换装,137.07,57.0 / 109.6 / 137.1,5.55,通过
+探险者警车,belroftmotors:adventure_police,mtsofficialpack:enginedetroitdiesel,,,换装,126.27,22.9 / 41.3 / 71.6 / 107.4 / 126.3,6.36,通过
+探险者警车,belroftmotors:adventure_police,mtsofficialpack:enginemercedesm102,,,换装,170.79,103.7 / 155.2 / 167.7 / 170.8,7.93,通过
+探险者警车,belroftmotors:adventure_police,mtsofficialpack:enginequad,,,换装,96.71,71.3 / 96.7,1.53,通过
+探险者警车,belroftmotors:adventure_police,mtsofficialpack:enginefordfe428,,,换装,204.51,76.8 / 148.6 / 203.3 / 204.5,16.11,通过
+探险者警车,belroftmotors:adventure_police,belroftmotors:bee_i3_engine,,,换装,108.43,95.2 / 107.1 / 108.4 / 107.1,2.38,通过
+探险者警车,belroftmotors:adventure_police,belroftmotors:engine_granite,,,换装,136.97,32.7 / 59.2 / 88.2 / 115.1 / 137.0,9.08,通过
+探险者警车,belroftmotors:adventure_police,belroftmotors:engine_highlander_v8,,,换装,175.46,71.8 / 100.5 / 150.8 / 175.5,10.46,通过
+探险者警车,belroftmotors:adventure_police,belroftmotors:engine_highlander_v8_snorkel,,,换装,175.46,71.8 / 100.5 / 150.8 / 175.5,10.46,通过
+探险者警车,belroftmotors:adventure_police,belroftmotors:engine_mahogany,,,换装,123.88,123.9 / 119.6 / 117.0 / 114.3 / 109.7 / 106.6,1.46,通过
+探险者警车,belroftmotors:adventure_police,belroftmotors:engine_royal_v8,,,换装,184.56,115.8 / 132.2 / 171.2 / 184.6,10.67,通过
+探险者警车,belroftmotors:adventure_police,belroftmotors:engine_sunbeam_v8,,,换装,206.27,79.8 / 154.4 / 206.2 / 206.3,17.08,通过
+旅行车,oamp:stationmerc,mtsofficialpack:enginemercedesm102,,,原配,175.21,88.5 / 136.2 / 163.8 / 175.2,9.07,通过
+旅行车,oamp:stationmerc,mtsofficialpack:engineamci4,,,换装,143.6,48.7 / 93.6 / 143.6,6.38,通过
+旅行车,oamp:stationmerc,mtsofficialpack:enginedetroitdiesel,,,换装,119.82,19.6 / 35.3 / 61.2 / 91.7 / 119.8,5.43,通过
+旅行车,oamp:stationmerc,mtsofficialpack:enginequad,,,换装,101.25,60.8 / 101.2,1.78,通过
+旅行车,oamp:stationmerc,belroftmotors:bee_i3_engine,,,换装,111.73,87.9 / 104.8 / 111.7 / 111.6,2.77,通过
+旅行车,oamp:stationmerc,belroftmotors:engine_granite,,,换装,132.65,27.9 / 50.9 / 77.3 / 104.7 / 132.6,7.76,通过
+旅行车,oamp:stationmerc,belroftmotors:engine_mahogany,,,换装,128.09,128.1 / 126.3 / 124.5 / 122.4 / 118.5 / 115.7,1.7,通过
+梅赛德斯,mtsofficialpack:merc230,mtsofficialpack:enginemercedesm102,,,原配,215.18,88.5 / 136.2 / 177.0 / 215.2,11.85,通过
+梅赛德斯,mtsofficialpack:merc230,mtsofficialpack:engineamci4,,,换装,173.8,48.7 / 93.6 / 173.8,8.39,通过
+梅赛德斯,mtsofficialpack:merc230,mtsofficialpack:enginedetroitdiesel,,,换装,122.3,19.6 / 35.3 / 61.2 / 91.7 / 122.3,5.43,通过
+梅赛德斯,mtsofficialpack:merc230,mtsofficialpack:enginequad,,,换装,121.66,60.8 / 121.7,2.4,通过
+梅赛德斯,mtsofficialpack:merc230,belroftmotors:bee_i3_engine,,,换装,140.53,87.9 / 120.1 / 138.2 / 140.5,3.7,通过
+梅赛德斯,mtsofficialpack:merc230,belroftmotors:engine_granite,,,换装,150.01,28.0 / 51.2 / 78.9 / 110.4 / 150.0,7.77,通过
+梅赛德斯,mtsofficialpack:merc230,belroftmotors:engine_mahogany,,,换装,162.68,159.3 / 162.7 / 162.5 / 161.5 / 158.6 / 156.0,2.29,通过
+消防车,mtsofficialpack:firetruck,mtsofficialpack:enginedetroitdiesel,,,原配,122.13,21.0 / 37.8 / 65.6 / 98.4 / 122.1,5.83,通过
+消防车,mtsofficialpack:firetruck,mtsofficialpack:engineamci4,,,换装,138.91,52.2 / 100.4 / 138.9,3.1,通过
+消防车,mtsofficialpack:firetruck,mtsofficialpack:enginemercedesm102,,,换装,171.42,94.9 / 146.0 / 164.5 / 171.4,4.45,通过
+消防车,mtsofficialpack:firetruck,belroftmotors:bee_i3_engine,,,换装,109.05,91.0 / 105.1 / 109.1 / 108.3,1.32,通过
+消防车,mtsofficialpack:firetruck,belroftmotors:engine_granite,,,换装,133.79,29.9 / 54.4 / 81.9 / 109.0 / 133.8,7.88,通过
+消防车,mtsofficialpack:firetruck,belroftmotors:engine_mahogany,,,换装,124.79,124.8 / 121.6 / 119.4 / 117.0 / 112.8 / 109.8,0.81,通过
+牛蛙肌肉车,belroftmotors:bullfrog,belroftmotors:enginepounderv8,,,原配,301.38,121.6 / 174.3 / 261.5 / 301.4,17.84,通过
+牛蛙肌肉车,belroftmotors:bullfrog,mtsofficialpack:engineamci4,,,换装,182.19,51.0 / 98.1 / 182.2,8.58,通过
+牛蛙肌肉车,belroftmotors:bullfrog,mtsofficialpack:enginedetroitdiesel,,,换装,128.2,20.5 / 37.0 / 64.1 / 96.2 / 128.2,5.69,通过
+牛蛙肌肉车,belroftmotors:bullfrog,mtsofficialpack:enginemercedesm102,,,换装,221.83,92.8 / 142.7 / 185.6 / 221.8,12.12,通过
+牛蛙肌肉车,belroftmotors:bullfrog,mtsofficialpack:enginequad,,,换装,127.53,63.8 / 127.5,2.44,通过
+牛蛙肌肉车,belroftmotors:bullfrog,mtsofficialpack:enginefordfe428,,,换装,275.81,68.7 / 133.0 / 206.1 / 275.8,19.09,通过
+牛蛙肌肉车,belroftmotors:bullfrog,belroftmotors:bee_i3_engine,,,换装,144.52,92.2 / 124.6 / 142.4 / 144.5,3.78,通过
+牛蛙肌肉车,belroftmotors:bullfrog,belroftmotors:engine_granite,,,换装,155.81,29.3 / 53.7 / 82.5 / 115.3 / 155.8,8.14,通过
+牛蛙肌肉车,belroftmotors:bullfrog,belroftmotors:engine_highlander_v8,,,换装,192.79,64.3 / 90.0 / 135.0 / 192.8,15.43,通过
+牛蛙肌肉车,belroftmotors:bullfrog,belroftmotors:engine_highlander_v8_snorkel,,,换装,192.79,64.3 / 90.0 / 135.0 / 192.8,15.43,通过
+牛蛙肌肉车,belroftmotors:bullfrog,belroftmotors:engine_mahogany,,,换装,166.92,164.0 / 166.9 / 166.5 / 165.3 / 162.1 / 159.3,2.33,通过
+牛蛙肌肉车,belroftmotors:bullfrog,belroftmotors:engine_royal_v8,,,换装,236.34,108.6 / 127.1 / 185.4 / 236.3,16.07,通过
+牛蛙肌肉车,belroftmotors:bullfrog,belroftmotors:engine_sunbeam_v8,,,换装,274.71,71.4 / 138.2 / 238.0 / 274.7,19.84,通过
+福特野马,mtsofficialpack:fordmustang69,mtsofficialpack:enginefordfe428,,,原配,278.32,73.7 / 142.7 / 221.1 / 278.3,20.27,通过
+福特野马,mtsofficialpack:fordmustang69,mtsofficialpack:engineamci4,,,换装,188.65,54.7 / 105.2 / 188.7,7.42,通过
+福特野马,mtsofficialpack:fordmustang69,mtsofficialpack:enginedetroitdiesel,,,换装,137.53,22.0 / 39.7 / 68.8 / 103.1 / 137.5,6.11,通过
+福特野马,mtsofficialpack:fordmustang69,mtsofficialpack:enginemercedesm102,,,换装,225.48,99.5 / 153.1 / 199.1 / 225.5,10.54,通过
+福特野马,mtsofficialpack:fordmustang69,mtsofficialpack:enginequad,,,换装,132.93,68.4 / 132.9,2.08,通过
+福特野马,mtsofficialpack:fordmustang69,belroftmotors:bee_i3_engine,,,换装,145.82,98.9 / 129.1 / 144.4 / 145.8,3.23,通过
+福特野马,mtsofficialpack:fordmustang69,belroftmotors:enginepounderv8,,,换装,303.01,130.5 / 187.0 / 280.5 / 303.0,15.53,通过
+福特野马,mtsofficialpack:fordmustang69,belroftmotors:engine_granite,,,换装,162.09,31.4 / 57.5 / 88.1 / 122.1 / 162.1,8.73,通过
+福特野马,mtsofficialpack:fordmustang69,belroftmotors:engine_highlander_v8,,,换装,206.81,68.9 / 96.5 / 144.8 / 206.8,13.63,通过
+福特野马,mtsofficialpack:fordmustang69,belroftmotors:engine_highlander_v8_snorkel,,,换装,206.81,68.9 / 96.5 / 144.8 / 206.8,13.63,通过
+福特野马,mtsofficialpack:fordmustang69,belroftmotors:engine_mahogany,,,换装,167.29,166.1 / 167.3 / 166.2 / 164.5 / 160.6 / 157.5,1.98,通过
+福特野马,mtsofficialpack:fordmustang69,belroftmotors:engine_royal_v8,,,换装,240.86,115.9 / 135.3 / 194.3 / 240.9,14.06,通过
+福特野马,mtsofficialpack:fordmustang69,belroftmotors:engine_sunbeam_v8,,,换装,277.89,76.6 / 148.3 / 251.9 / 277.9,21.28,通过
+科迈罗,oamp:camaro,oamp:enginecamarov8,,,原配,293.04,112.0 / 158.7 / 211.6 / 293.0,18.14,通过
+科迈罗,oamp:camaro,mtsofficialpack:engineamci4,,,换装,183.67,51.4 / 98.9 / 183.7,9.43,通过
+科迈罗,oamp:camaro,mtsofficialpack:enginedetroitdiesel,,,换装,129.25,20.7 / 37.3 / 64.6 / 96.9 / 129.3,5.74,通过
+科迈罗,oamp:camaro,mtsofficialpack:enginemercedesm102,,,换装,230.4,93.5 / 143.9 / 187.1 / 230.4,13.31,通过
+科迈罗,oamp:camaro,mtsofficialpack:enginequad,,,换装,128.57,64.3 / 128.6,2.71,通过
+科迈罗,oamp:camaro,mtsofficialpack:enginefordfe428,,,换装,287.72,69.3 / 134.1 / 207.8 / 287.7,19.24,通过
+科迈罗,oamp:camaro,oamp:enginehighwaymanv8,,,换装,291.78,112.0 / 158.7 / 211.6 / 291.8,16.38,通过
+科迈罗,oamp:camaro,oamp:engineescargoti6,,,换装,215.38,101.6 / 172.8 / 215.4,12.81,通过
+科迈罗,oamp:camaro,belroftmotors:bee_i3_engine,,,换装,150.77,92.9 / 127.9 / 148.0 / 150.8,4.18,通过
+科迈罗,oamp:camaro,belroftmotors:enginepounderv8,,,换装,315.1,122.6 / 175.7 / 263.6 / 315.1,19.57,通过
+科迈罗,oamp:camaro,belroftmotors:engine_granite,,,换装,159.66,29.6 / 54.1 / 83.4 / 116.9 / 159.7,8.21,通过
+科迈罗,oamp:camaro,belroftmotors:engine_highlander_v8,,,换装,194.36,64.8 / 90.7 / 136.1 / 194.4,16.81,通过
+科迈罗,oamp:camaro,belroftmotors:engine_highlander_v8_snorkel,,,换装,194.36,64.8 / 90.7 / 136.1 / 194.4,16.81,通过
+科迈罗,oamp:camaro,belroftmotors:engine_mahogany,,,换装,174.85,170.7 / 174.9 / 174.8 / 173.9 / 171.0 / 168.4,2.59,通过
+科迈罗,oamp:camaro,belroftmotors:engine_royal_v8,,,换装,245.08,109.7 / 128.6 / 189.2 / 245.1,17.58,通过
+科迈罗,oamp:camaro,belroftmotors:engine_sunbeam_v8,,,换装,286.15,72.0 / 139.3 / 240.0 / 286.2,20.0,通过
+金粒三轮车,belroftmotors:nugget,belroftmotors:bee_i3_engine,,,原配,170.67,92.1 / 132.0 / 165.2 / 170.7,5.91,通过
+金粒三轮车,belroftmotors:nugget,mtsofficialpack:engineamci4,,,换装,181.95,50.9 / 98.0 / 181.9,12.97,通过
+金粒三轮车,belroftmotors:nugget,mtsofficialpack:enginequad,,,换装,127.36,63.7 / 127.4,3.9,通过
+金粒三轮车,belroftmotors:nugget,belroftmotors:engine_mahogany,,,换装,204.95,191.3 / 201.8 / 204.0 / 204.9 / 204.3 / 202.6,3.72,通过
+金粒警用三轮车,belroftmotors:nugget_police,belroftmotors:bee_i3_engine,,,原配,170.67,92.1 / 132.0 / 165.2 / 170.7,5.91,通过
+金粒警用三轮车,belroftmotors:nugget_police,mtsofficialpack:engineamci4,,,换装,181.95,50.9 / 98.0 / 181.9,12.97,通过
+金粒警用三轮车,belroftmotors:nugget_police,mtsofficialpack:enginequad,,,换装,127.36,63.7 / 127.4,3.9,通过
+金粒警用三轮车,belroftmotors:nugget_police,belroftmotors:engine_mahogany,,,换装,204.95,191.3 / 201.8 / 204.0 / 204.9 / 204.3 / 202.6,3.72,通过
+雪银摩托车,belroftmotors:silver,belroftmotors:engine_mahogany,,,原配,202.62,179.9 / 194.3 / 198.4 / 200.9 / 202.6 / 202.4,8.29,通过
+雪银摩托车,belroftmotors:silver,mtsofficialpack:engineamci4,,,换装,158.42,44.4 / 85.3 / 158.4,12.32,通过
+雪银摩托车,belroftmotors:silver,mtsofficialpack:enginedetroitdiesel,,,换装,111.48,17.8 / 32.2 / 55.7 / 83.6 / 111.5,4.95,通过
+雪银摩托车,belroftmotors:silver,mtsofficialpack:enginemercedesm102,,,换装,230.5,80.7 / 124.1 / 161.3 / 230.5,22.41,通过
+雪银摩托车,belroftmotors:silver,mtsofficialpack:enginequad,,,换装,110.89,55.4 / 110.9,8.52,通过
+雪银摩托车,belroftmotors:silver,belroftmotors:bee_i3_engine,,,换装,161.79,80.2 / 114.9 / 154.8 / 161.8,12.03,通过
+雪银摩托车,belroftmotors:silver,belroftmotors:engine_granite,,,换装,150.51,25.5 / 46.8 / 72.8 / 104.1 / 150.5,7.08,通过
+双翼机,immersive_aircraft:biplane,内置动力,,,原配,46.3,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机,换装,35.05,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨,换装,62.05,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 增强型螺旋桨,换装,49.64,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,改良起落架,换装,46.3,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 改良起落架,换装,35.05,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 改良起落架,换装,62.05,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架,换装,49.64,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,下界发动机,换装,64.85,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 下界发动机,换装,55.59,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 下界发动机,换装,86.88,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机,换装,74.46,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,改良起落架 / 下界发动机,换装,64.85,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 改良起落架 / 下界发动机,换装,55.59,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机,换装,86.88,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 下界发动机,换装,74.46,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,钢制锅炉,换装,57.91,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 钢制锅炉,换装,48.64,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 钢制锅炉,换装,77.57,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 增强型螺旋桨 / 钢制锅炉,换装,65.16,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,改良起落架 / 钢制锅炉,换装,57.91,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 改良起落架 / 钢制锅炉,换装,48.64,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 改良起落架 / 钢制锅炉,换装,77.57,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 钢制锅炉,换装,65.16,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,下界发动机 / 钢制锅炉,换装,76.44,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 下界发动机 / 钢制锅炉,换装,67.17,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 下界发动机 / 钢制锅炉,换装,102.39,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机 / 钢制锅炉,换装,89.98,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,改良起落架 / 下界发动机 / 钢制锅炉,换装,76.44,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 改良起落架 / 下界发动机 / 钢制锅炉,换装,67.17,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机 / 钢制锅炉,换装,102.39,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,加固管道,换装,50.96,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 加固管道,换装,41.22,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 加固管道,换装,68.26,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 增强型螺旋桨 / 加固管道,换装,55.85,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,改良起落架 / 加固管道,换装,50.96,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 改良起落架 / 加固管道,换装,41.22,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 改良起落架 / 加固管道,换装,68.26,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 加固管道,换装,55.85,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,下界发动机 / 加固管道,换装,69.49,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 下界发动机 / 加固管道,换装,60.22,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 下界发动机 / 加固管道,换装,93.08,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机 / 加固管道,换装,80.67,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,改良起落架 / 下界发动机 / 加固管道,换装,69.49,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 改良起落架 / 下界发动机 / 加固管道,换装,60.22,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机 / 加固管道,换装,93.08,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,钢制锅炉 / 加固管道,换装,62.54,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 钢制锅炉 / 加固管道,换装,53.27,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 钢制锅炉 / 加固管道,换装,83.77,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 增强型螺旋桨 / 钢制锅炉 / 加固管道,换装,71.36,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,改良起落架 / 钢制锅炉 / 加固管道,换装,62.54,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 改良起落架 / 钢制锅炉 / 加固管道,换装,53.27,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 改良起落架 / 钢制锅炉 / 加固管道,换装,83.77,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,下界发动机 / 钢制锅炉 / 加固管道,换装,81.07,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,经济型发动机 / 下界发动机 / 钢制锅炉 / 加固管道,换装,71.8,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,增强型螺旋桨 / 下界发动机 / 钢制锅炉 / 加固管道,换装,108.59,,,飞行参数计算
+双翼机,immersive_aircraft:biplane,内置动力,,改良起落架 / 下界发动机 / 钢制锅炉 / 加固管道,换装,81.07,,,飞行参数计算
+四旋翼直升机,immersive_aircraft:quadrocopter,内置动力,,,原配,18.28,,,飞行参数计算
+四旋翼直升机,immersive_aircraft:quadrocopter,内置动力,,经济型发动机,换装,14.62,,,飞行参数计算
+四旋翼直升机,immersive_aircraft:quadrocopter,内置动力,,增强型螺旋桨,换装,20.3,,,飞行参数计算
+四旋翼直升机,immersive_aircraft:quadrocopter,内置动力,,改良起落架,换装,18.28,,,飞行参数计算
+四旋翼直升机,immersive_aircraft:quadrocopter,内置动力,,下界发动机,换装,25.59,,,飞行参数计算
+四旋翼直升机,immersive_aircraft:quadrocopter,内置动力,,钢制锅炉,换装,22.85,,,飞行参数计算
+四旋翼直升机,immersive_aircraft:quadrocopter,内置动力,,加固管道,换装,20.1,,,飞行参数计算
+天鹰,mtsofficialpack:skyhawk,mtsofficialpack:enginelycomingo360,mtsofficialpack:propellersmall2blade,,原配,155.28,,,飞行参数计算
+天鹰,mtsofficialpack:skyhawk,mtsofficialpack:enginelycomingo360,mtsofficialpack:propellersmall3blade,,换装,196.28,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,,原配,55.36,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机,换装,44.29,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,增强型螺旋桨,换装,63.42,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 增强型螺旋桨,换装,50.73,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,改良起落架,换装,55.36,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 改良起落架,换装,44.29,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,增强型螺旋桨 / 改良起落架,换装,63.42,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架,换装,50.73,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,下界发动机,换装,77.5,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 下界发动机,换装,66.43,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,增强型螺旋桨 / 下界发动机,换装,88.78,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机,换装,76.1,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,改良起落架 / 下界发动机,换装,77.5,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 改良起落架 / 下界发动机,换装,66.43,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机,换装,88.78,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,钢制锅炉,换装,69.2,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 钢制锅炉,换装,58.13,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,增强型螺旋桨 / 钢制锅炉,换装,79.27,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 增强型螺旋桨 / 钢制锅炉,换装,66.59,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,改良起落架 / 钢制锅炉,换装,69.2,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 改良起落架 / 钢制锅炉,换装,58.13,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,增强型螺旋桨 / 改良起落架 / 钢制锅炉,换装,79.27,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,下界发动机 / 钢制锅炉,换装,91.34,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 下界发动机 / 钢制锅炉,换装,80.27,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,增强型螺旋桨 / 下界发动机 / 钢制锅炉,换装,104.64,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,改良起落架 / 下界发动机 / 钢制锅炉,换装,91.34,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,加固管道,换装,60.9,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 加固管道,换装,49.82,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,增强型螺旋桨 / 加固管道,换装,69.76,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 增强型螺旋桨 / 加固管道,换装,57.08,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,改良起落架 / 加固管道,换装,60.9,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 改良起落架 / 加固管道,换装,49.82,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,增强型螺旋桨 / 改良起落架 / 加固管道,换装,69.76,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,下界发动机 / 加固管道,换装,83.04,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 下界发动机 / 加固管道,换装,71.97,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,增强型螺旋桨 / 下界发动机 / 加固管道,换装,95.13,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,改良起落架 / 下界发动机 / 加固管道,换装,83.04,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,钢制锅炉 / 加固管道,换装,74.74,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,经济型发动机 / 钢制锅炉 / 加固管道,换装,63.66,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,增强型螺旋桨 / 钢制锅炉 / 加固管道,换装,85.61,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,改良起落架 / 钢制锅炉 / 加固管道,换装,74.74,,,飞行参数计算
+旋翼机,immersive_aircraft:gyrodyne,内置动力,,下界发动机 / 钢制锅炉 / 加固管道,换装,96.88,,,飞行参数计算
+日食500,mtsofficialpack:e500,mtsofficialpack:enginepw610f / mtsofficialpack:enginepw610f,,,原配,301.79,,,飞行参数计算
+橡木塞斯纳172,mtsofficialpack:mc172,mtsofficialpack:enginelycomingo360,mtsofficialpack:propellersmall2blade,,原配,122.34,,,飞行参数计算
+橡木塞斯纳172,mtsofficialpack:mc172,mtsofficialpack:enginelycomingo360,mtsofficialpack:propellersmall3blade,,换装,114.08,,,飞行参数计算
+火神,mtsofficialpack:vulcanair,mtsofficialpack:enginelycomingo360 / mtsofficialpack:enginelycomingo360,mtsofficialpack:propellersmall2blade / mtsofficialpack:propellersmall2blade,,原配,158.82,,,飞行参数计算
+火神,mtsofficialpack:vulcanair,mtsofficialpack:enginelycomingo360 / mtsofficialpack:enginelycomingo360,mtsofficialpack:propellersmall3blade / mtsofficialpack:propellersmall2blade,,换装,173.44,,,飞行参数计算
+火神,mtsofficialpack:vulcanair,mtsofficialpack:enginelycomingo360 / mtsofficialpack:enginelycomingo360,mtsofficialpack:propellersmall2blade / mtsofficialpack:propellersmall3blade,,换装,173.44,,,飞行参数计算
+火神,mtsofficialpack:vulcanair,mtsofficialpack:enginelycomingo360 / mtsofficialpack:enginelycomingo360,mtsofficialpack:propellersmall3blade / mtsofficialpack:propellersmall3blade,,换装,207.95,,,飞行参数计算
+福特三发,mtsofficialpack:trimotor,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellerlarge2blade / mtsofficialpack:propellerlarge2blade / mtsofficialpack:propellerlarge2blade,,原配,121.77,,,飞行参数计算
+福特三发,mtsofficialpack:trimotor,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellersmall2blade / mtsofficialpack:propellerlarge2blade / mtsofficialpack:propellerlarge2blade,,换装,113.31,,,飞行参数计算
+福特三发,mtsofficialpack:trimotor,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellersmall3blade / mtsofficialpack:propellerlarge2blade / mtsofficialpack:propellerlarge2blade,,换装,113.83,,,飞行参数计算
+福特三发,mtsofficialpack:trimotor,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellerlarge2blade / mtsofficialpack:propellersmall2blade / mtsofficialpack:propellerlarge2blade,,换装,113.31,,,飞行参数计算
+福特三发,mtsofficialpack:trimotor,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellerlarge2blade / mtsofficialpack:propellersmall3blade / mtsofficialpack:propellerlarge2blade,,换装,113.83,,,飞行参数计算
+福特三发,mtsofficialpack:trimotor,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellerlarge2blade / mtsofficialpack:propellerlarge2blade / mtsofficialpack:propellersmall2blade,,换装,113.31,,,飞行参数计算
+福特三发,mtsofficialpack:trimotor,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellerlarge2blade / mtsofficialpack:propellerlarge2blade / mtsofficialpack:propellersmall3blade,,换装,113.83,,,飞行参数计算
+福特三发,mtsofficialpack:trimotor,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellersmall2blade / mtsofficialpack:propellersmall2blade / mtsofficialpack:propellersmall2blade,,换装,90.73,,,飞行参数计算
+福特三发,mtsofficialpack:trimotor,mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury / mtsofficialpack:enginebristolmercury,mtsofficialpack:propellersmall3blade / mtsofficialpack:propellersmall3blade / mtsofficialpack:propellersmall3blade,,换装,88.63,,,飞行参数计算
+科曼奇,mtsofficialpack:comanche,mtsofficialpack:enginelycomingo360 / mtsofficialpack:enginelycomingo360,mtsofficialpack:propellersmall2blade / mtsofficialpack:propellersmall2blade,,原配,150.42,,,飞行参数计算
+科曼奇,mtsofficialpack:comanche,mtsofficialpack:enginelycomingo360 / mtsofficialpack:enginelycomingo360,mtsofficialpack:propellersmall3blade / mtsofficialpack:propellersmall2blade,,换装,158.74,,,飞行参数计算
+科曼奇,mtsofficialpack:comanche,mtsofficialpack:enginelycomingo360 / mtsofficialpack:enginelycomingo360,mtsofficialpack:propellersmall2blade / mtsofficialpack:propellersmall3blade,,换装,158.74,,,飞行参数计算
+科曼奇,mtsofficialpack:comanche,mtsofficialpack:enginelycomingo360 / mtsofficialpack:enginelycomingo360,mtsofficialpack:propellersmall3blade / mtsofficialpack:propellersmall3blade,,换装,177.76,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,,原配,46.3,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机,换装,35.05,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨,换装,62.05,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 增强型螺旋桨,换装,49.64,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,改良起落架,换装,46.3,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 改良起落架,换装,35.05,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 改良起落架,换装,62.05,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架,换装,49.64,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,下界发动机,换装,64.85,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 下界发动机,换装,55.59,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 下界发动机,换装,86.88,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机,换装,74.46,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,改良起落架 / 下界发动机,换装,64.85,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 改良起落架 / 下界发动机,换装,55.59,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机,换装,86.88,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 下界发动机,换装,74.46,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,钢制锅炉,换装,57.91,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 钢制锅炉,换装,48.64,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 钢制锅炉,换装,77.57,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 增强型螺旋桨 / 钢制锅炉,换装,65.16,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,改良起落架 / 钢制锅炉,换装,57.91,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 改良起落架 / 钢制锅炉,换装,48.64,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 改良起落架 / 钢制锅炉,换装,77.57,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 钢制锅炉,换装,65.16,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,下界发动机 / 钢制锅炉,换装,76.44,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 下界发动机 / 钢制锅炉,换装,67.17,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 下界发动机 / 钢制锅炉,换装,102.39,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机 / 钢制锅炉,换装,89.98,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,改良起落架 / 下界发动机 / 钢制锅炉,换装,76.44,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 改良起落架 / 下界发动机 / 钢制锅炉,换装,67.17,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机 / 钢制锅炉,换装,102.39,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,加固管道,换装,50.96,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 加固管道,换装,41.22,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 加固管道,换装,68.26,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 增强型螺旋桨 / 加固管道,换装,55.85,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,改良起落架 / 加固管道,换装,50.96,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 改良起落架 / 加固管道,换装,41.22,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 改良起落架 / 加固管道,换装,68.26,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 加固管道,换装,55.85,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,下界发动机 / 加固管道,换装,69.49,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 下界发动机 / 加固管道,换装,60.22,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 下界发动机 / 加固管道,换装,93.08,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机 / 加固管道,换装,80.67,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,改良起落架 / 下界发动机 / 加固管道,换装,69.49,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 改良起落架 / 下界发动机 / 加固管道,换装,60.22,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机 / 加固管道,换装,93.08,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,钢制锅炉 / 加固管道,换装,62.54,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 钢制锅炉 / 加固管道,换装,53.27,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 钢制锅炉 / 加固管道,换装,83.77,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 增强型螺旋桨 / 钢制锅炉 / 加固管道,换装,71.36,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,改良起落架 / 钢制锅炉 / 加固管道,换装,62.54,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 改良起落架 / 钢制锅炉 / 加固管道,换装,53.27,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 改良起落架 / 钢制锅炉 / 加固管道,换装,83.77,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,下界发动机 / 钢制锅炉 / 加固管道,换装,81.07,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,经济型发动机 / 下界发动机 / 钢制锅炉 / 加固管道,换装,71.8,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,增强型螺旋桨 / 下界发动机 / 钢制锅炉 / 加固管道,换装,108.59,,,飞行参数计算
+竹制浮筒飞机,immersive_aircraft:bamboo_hopper,内置动力,,改良起落架 / 下界发动机 / 钢制锅炉 / 加固管道,换装,81.07,,,飞行参数计算
+贝尔 206,mtsofficialpack:bell206,mtsofficialpack:engineallison250,mtsofficialpack:propellerrotor206,,原配,173.3,,,飞行参数计算
+贝尔47G,mtsofficialpack:bell47g,mtsofficialpack:enginefranklin0335,mtsofficialpack:propellerrotor,,原配,116.02,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,,原配,27.02,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机,换装,21.62,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨,换装,36.2,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 增强型螺旋桨,换装,28.96,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,改良起落架,换装,27.02,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 改良起落架,换装,21.62,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 改良起落架,换装,36.2,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架,换装,28.96,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,下界发动机,换装,37.83,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 下界发动机,换装,32.43,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 下界发动机,换装,50.68,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机,换装,43.44,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,改良起落架 / 下界发动机,换装,37.83,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 改良起落架 / 下界发动机,换装,32.43,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机,换装,50.68,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 下界发动机,换装,43.44,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,钢制锅炉,换装,33.78,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 钢制锅炉,换装,28.37,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 钢制锅炉,换装,45.25,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 钢制锅炉,换装,38.01,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,改良起落架 / 钢制锅炉,换装,33.78,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 改良起落架 / 钢制锅炉,换装,28.37,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 改良起落架 / 钢制锅炉,换装,45.25,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 钢制锅炉,换装,38.01,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,下界发动机 / 钢制锅炉,换装,44.59,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 下界发动机 / 钢制锅炉,换装,39.18,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 下界发动机 / 钢制锅炉,换装,59.73,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机 / 钢制锅炉,换装,52.49,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,改良起落架 / 下界发动机 / 钢制锅炉,换装,44.59,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 改良起落架 / 下界发动机 / 钢制锅炉,换装,39.18,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机 / 钢制锅炉,换装,59.73,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,加固管道,换装,29.73,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 加固管道,换装,24.32,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 加固管道,换装,39.82,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 加固管道,换装,32.58,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,改良起落架 / 加固管道,换装,29.73,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 改良起落架 / 加固管道,换装,24.32,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 改良起落架 / 加固管道,换装,39.82,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架 / 加固管道,换装,32.58,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,下界发动机 / 加固管道,换装,40.53,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 下界发动机 / 加固管道,换装,35.13,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 下界发动机 / 加固管道,换装,54.3,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机 / 加固管道,换装,47.06,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,改良起落架 / 下界发动机 / 加固管道,换装,40.53,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 改良起落架 / 下界发动机 / 加固管道,换装,35.13,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机 / 加固管道,换装,54.3,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,钢制锅炉 / 加固管道,换装,36.48,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 钢制锅炉 / 加固管道,换装,31.08,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 钢制锅炉 / 加固管道,换装,48.87,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 钢制锅炉 / 加固管道,换装,41.63,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,改良起落架 / 钢制锅炉 / 加固管道,换装,36.48,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 改良起落架 / 钢制锅炉 / 加固管道,换装,31.08,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 改良起落架 / 钢制锅炉 / 加固管道,换装,48.87,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,下界发动机 / 钢制锅炉 / 加固管道,换装,47.29,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,经济型发动机 / 下界发动机 / 钢制锅炉 / 加固管道,换装,41.89,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,增强型螺旋桨 / 下界发动机 / 钢制锅炉 / 加固管道,换装,63.35,,,飞行参数计算
+货运飞艇,immersive_aircraft:cargo_airship,内置动力,,改良起落架 / 下界发动机 / 钢制锅炉 / 加固管道,换装,47.29,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,,原配,30.88,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机,换装,24.71,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,增强型螺旋桨,换装,41.37,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 增强型螺旋桨,换装,33.1,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,改良起落架,换装,30.88,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 改良起落架,换装,24.71,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,增强型螺旋桨 / 改良起落架,换装,41.37,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 改良起落架,换装,33.1,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,下界发动机,换装,43.24,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 下界发动机,换装,37.06,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,增强型螺旋桨 / 下界发动机,换装,57.92,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 下界发动机,换装,49.64,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,改良起落架 / 下界发动机,换装,43.24,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 改良起落架 / 下界发动机,换装,37.06,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,增强型螺旋桨 / 改良起落架 / 下界发动机,换装,57.92,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,钢制锅炉,换装,38.6,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 钢制锅炉,换装,32.43,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,增强型螺旋桨 / 钢制锅炉,换装,51.71,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 钢制锅炉,换装,43.44,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,改良起落架 / 钢制锅炉,换装,38.6,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 改良起落架 / 钢制锅炉,换装,32.43,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,增强型螺旋桨 / 改良起落架 / 钢制锅炉,换装,51.71,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,下界发动机 / 钢制锅炉,换装,50.96,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 下界发动机 / 钢制锅炉,换装,44.78,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,增强型螺旋桨 / 下界发动机 / 钢制锅炉,换装,68.26,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,改良起落架 / 下界发动机 / 钢制锅炉,换装,50.96,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,加固管道,换装,33.97,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 加固管道,换装,27.79,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,增强型螺旋桨 / 加固管道,换装,45.51,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 增强型螺旋桨 / 加固管道,换装,37.23,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,改良起落架 / 加固管道,换装,33.97,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 改良起落架 / 加固管道,换装,27.79,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,增强型螺旋桨 / 改良起落架 / 加固管道,换装,45.51,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,下界发动机 / 加固管道,换装,46.32,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 下界发动机 / 加固管道,换装,40.15,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,增强型螺旋桨 / 下界发动机 / 加固管道,换装,62.05,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,改良起落架 / 下界发动机 / 加固管道,换装,46.32,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,钢制锅炉 / 加固管道,换装,41.69,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,经济型发动机 / 钢制锅炉 / 加固管道,换装,35.52,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,增强型螺旋桨 / 钢制锅炉 / 加固管道,换装,55.85,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,改良起落架 / 钢制锅炉 / 加固管道,换装,41.69,,,飞行参数计算
+飞艇,immersive_aircraft:airship,内置动力,,下界发动机 / 钢制锅炉 / 加固管道,换装,54.05,,,飞行参数计算
+海星号船艇,belroftmotors:starfish,belroftmotors:engine_barracuda / belroftmotors:engine_barracuda / belroftmotors:engine_barracuda,belroftmotors:barracuda_propeller / belroftmotors:barracuda_propeller / belroftmotors:barracuda_propeller,,原配,106.11,,,通过
+海星号船艇,belroftmotors:starfish,belroftmotors:engine_tuna / belroftmotors:engine_barracuda / belroftmotors:engine_barracuda,belroftmotors:tuna_propeller / belroftmotors:barracuda_propeller / belroftmotors:barracuda_propeller,,换装,100.13,,,通过
+海星号船艇,belroftmotors:starfish,belroftmotors:engine_barracuda / belroftmotors:engine_tuna / belroftmotors:engine_barracuda,belroftmotors:barracuda_propeller / belroftmotors:tuna_propeller / belroftmotors:barracuda_propeller,,换装,100.13,,,通过
+海星号船艇,belroftmotors:starfish,belroftmotors:engine_barracuda / belroftmotors:engine_barracuda / belroftmotors:engine_tuna,belroftmotors:barracuda_propeller / belroftmotors:barracuda_propeller / belroftmotors:tuna_propeller,,换装,100.13,,,通过
+海星号船艇,belroftmotors:starfish,belroftmotors:engine_tuna / belroftmotors:engine_tuna / belroftmotors:engine_barracuda,belroftmotors:tuna_propeller / belroftmotors:tuna_propeller / belroftmotors:barracuda_propeller,,换装,93.0,,,通过
+海星号船艇,belroftmotors:starfish,belroftmotors:engine_tuna / belroftmotors:engine_barracuda / belroftmotors:engine_tuna,belroftmotors:tuna_propeller / belroftmotors:barracuda_propeller / belroftmotors:tuna_propeller,,换装,93.0,,,通过
+海星号船艇,belroftmotors:starfish,belroftmotors:engine_barracuda / belroftmotors:engine_tuna / belroftmotors:engine_tuna,belroftmotors:barracuda_propeller / belroftmotors:tuna_propeller / belroftmotors:tuna_propeller,,换装,93.0,,,通过
+海星号船艇,belroftmotors:starfish,belroftmotors:engine_tuna / belroftmotors:engine_tuna / belroftmotors:engine_tuna,belroftmotors:tuna_propeller / belroftmotors:tuna_propeller / belroftmotors:tuna_propeller,,换装,84.19,,,通过
+珊瑚号船艇,belroftmotors:corallum,belroftmotors:engine_barracuda / belroftmotors:engine_barracuda,belroftmotors:barracuda_propeller / belroftmotors:barracuda_propeller,,原配,90.47,,,通过
+珊瑚号船艇,belroftmotors:corallum,belroftmotors:engine_tuna / belroftmotors:engine_barracuda,belroftmotors:tuna_propeller / belroftmotors:barracuda_propeller,,换装,81.65,,,通过
+珊瑚号船艇,belroftmotors:corallum,belroftmotors:engine_barracuda / belroftmotors:engine_tuna,belroftmotors:barracuda_propeller / belroftmotors:tuna_propeller,,换装,81.65,,,通过
+珊瑚号船艇,belroftmotors:corallum,belroftmotors:engine_tuna / belroftmotors:engine_tuna,belroftmotors:tuna_propeller / belroftmotors:tuna_propeller,,换装,68.93,,,通过
+珊瑚号警用船艇,belroftmotors:corallum_police,belroftmotors:engine_barracuda / belroftmotors:engine_barracuda,belroftmotors:barracuda_propeller / belroftmotors:barracuda_propeller,,原配,90.47,,,通过
+珊瑚号警用船艇,belroftmotors:corallum_police,belroftmotors:engine_tuna / belroftmotors:engine_barracuda,belroftmotors:tuna_propeller / belroftmotors:barracuda_propeller,,换装,81.65,,,通过
+珊瑚号警用船艇,belroftmotors:corallum_police,belroftmotors:engine_barracuda / belroftmotors:engine_tuna,belroftmotors:barracuda_propeller / belroftmotors:tuna_propeller,,换装,81.65,,,通过
+珊瑚号警用船艇,belroftmotors:corallum_police,belroftmotors:engine_tuna / belroftmotors:engine_tuna,belroftmotors:tuna_propeller / belroftmotors:tuna_propeller,,换装,68.93,,,通过
+菲斯克小艇,belroftmotors:fisker_type_a,belroftmotors:engine_tuna,belroftmotors:tuna_propeller,,原配,48.42,,,通过
+菲斯克小艇,belroftmotors:fisker_type_a,belroftmotors:engine_barracuda,belroftmotors:barracuda_propeller,,换装,68.22,,,通过
+菲斯克小艇（B型）,belroftmotors:fisker_type_b,belroftmotors:engine_tuna,belroftmotors:tuna_propeller,,原配,48.42,,,通过
+菲斯克小艇（B型）,belroftmotors:fisker_type_b,belroftmotors:engine_barracuda,belroftmotors:barracuda_propeller,,换装,68.22,,,通过

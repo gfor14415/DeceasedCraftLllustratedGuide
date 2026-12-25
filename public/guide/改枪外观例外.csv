@@ -1,0 +1,224 @@
+﻿枪械,枪械编号,配件,配件编号,外观说明
+“手”枪,bf1:handgun,幻象 手枪消音器,tacz:muzzle_silencer_mirage,无安装骨骼，仅应用属性
+“手”枪,bf1:handgun,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,无安装骨骼，仅应用属性
+“手”枪,bf1:handgun,幽灵 手枪消音器,tacz:muzzle_silencer_wraith,无安装骨骼，仅应用属性
+刘易斯 轻机枪,bf1:lewis,DBAL-A2 战术镭射,suffuse:sight_dbala2,原挂点有间隙
+刘将军步枪,bf1:liu,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+M1916 自动装填步枪,bf1:m1916,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+M1916 自动装填步枪,bf1:m1916,PPCo 2.5-4x 光学瞄具,bf1:marksman_scope,接口重叠较多，需复核
+M1916 自动装填步枪,bf1:m1916,DBAL-A2 战术镭射,suffuse:sight_dbala2,原挂点有间隙
+马提尼-亨利 步枪,bf1:martini,PPCo 2.5-4x 光学瞄具,bf1:marksman_scope,接口重叠较多，需复核
+马提尼-亨利 步枪,bf1:martini,DBAL-A2 战术镭射,suffuse:sight_dbala2,原挂点有间隙
+MG08/15 机枪,bf1:mg0815,PPCo 2.5-4x 光学瞄具,bf1:marksman_scope,接口重叠较多，需复核
+MG08/15 机枪,bf1:mg0815,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+莫辛-纳甘截短手枪,bf1:obrez,DBAL-A2 战术镭射,suffuse:sight_dbala2,原挂点有间隙
+罗氏 Mk-4 轨道炮,bf1:rorsch_mk4,Nydar M47 反射式瞄具,bf1:sight_nydar,接口重叠较多，需复核
+RSC 1917 半自动步枪,bf1:rsc1917,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+SMG08/18 冲锋枪,bf1:smg0818,DBAL-A2 战术镭射,suffuse:sight_dbala2,原挂点有间隙
+SMG08/18 冲锋枪,bf1:smg0818,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+3号左轮手枪,bf1:sw_model3,战壕奇兵棒,bf1:raider_club,独立副手，按左手挂点显示
+VG1-5 人民突击步枪,bf1:vg15,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+VG1-5 人民突击步枪,bf1:vg15,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+ZK-383 冲锋枪,bf1:zk383,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+第一波Vector45 ACP,gz:1st_vector45acp,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+陨铁之鞴「原初之火{Aestus estus)」,gz:arx200_nero,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+陨铁之鞴「原初之火{Aestus estus)」,gz:arx200_nero,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+AUG A3-CQC,gz:auga3cqc,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+AUG A3-CQC,gz:auga3cqc,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+AUG 9mm,gz:aug_9mm,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+AUG 9mm,gz:aug_9mm,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+黑市AKM,gz:black_market_akm,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+黑市AKM,gz:black_market_akm,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+黑市RPK74,gz:black_market_rpk74,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+黑市RPK74,gz:black_market_rpk74,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+经典M1A,gz:classic_m1a,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+经典RPK74,gz:classic_rpk74,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+经典RPK74,gz:classic_rpk74,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+定制P416 G3,gz:custom_p416_g3,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+定制P416 G3,gz:custom_p416_g3,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+轻型M4,gz:lightweight_m4,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+轻型M4,gz:lightweight_m4,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+LVOA_C,gz:lvoa_c,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+LVOA_C,gz:lvoa_c,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+M16A2,gz:m16a2,DBAL-A2 战术镭射,suffuse:sight_dbala2,原挂点有间隙
+M16A2,gz:m16a2,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+M16A2,gz:m16a2,风暴 三叉戟 枪口补偿器,tacz:muzzle_compensator_trident,接口重叠较多，需复核
+M700 碳纤维,gz:m700_carbon,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+军规AK74,gz:military_ak74,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+军规AK74,gz:military_ak74,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+军规P416,gz:military_p416,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+军规P416,gz:military_p416,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+三连发MP5A4,gz:mp5a2,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+三连发MP5A4,gz:mp5a2,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+MP5ST,gz:mp5st,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+MP5ST,gz:mp5st,气旋 D2 枪口制退器,tacz:muzzle_brake_cyclone_d2,接口重叠较多，需复核
+海军MP5-N,gz:navy_mp5n,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+海军MP5-N,gz:navy_mp5n,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+警用M4,gz:police_m4,Nydar M47 反射式瞄具,bf1:sight_nydar,接口重叠较多，需复核
+警用M4,gz:police_m4,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+警用M4,gz:police_m4,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+PP-19,gz:pp19,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+KP9,gz:pp19_01,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+Saiga-12,gz:sasg_12,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+Saiga-12,gz:sasg_12,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+T5-SMG,gz:t5smg,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+老兵,gz:t81lmg,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+T81S,gz:t81s,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+T97NSR G3,gz:t97nsrg3,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+T97NSR G3,gz:t97nsrg3,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+战术KP9,gz:tactical_pp19_01,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+战术KP9,gz:tactical_pp19_01,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+战术Saiga-12K,gz:tactical_sasg_12k,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+战术Saiga-12K,gz:tactical_sasg_12k,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+战术T81S,gz:tactical_t81s,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+ASR 半自动步枪,rebel:asr,DBAL-A2 战术镭射,suffuse:sight_dbala2,原挂点有间隙
+ASR 半自动步枪,rebel:asr,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+ASR 半自动步枪,rebel:asr,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+CSG-19B 冲锋枪,rebel:csg19b,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+AN94 突击步枪,suffuse:an94,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+AR57 ULT 卡宾步枪,suffuse:ar57,埃斯坦-290 制退器,gucci_attachments:muzzle_b_estein290,接口重叠较多，需复核
+AR57 ULT 卡宾步枪,suffuse:ar57,科莫多重型 制退器,gucci_attachments:muzzle_b_komodo,接口重叠较多，需复核
+AR57 ULT 卡宾步枪,suffuse:ar57,暗色KX30 消焰器,gucci_attachments:muzzle_fr_kx30,接口重叠较多，需复核
+AR57 ULT 卡宾步枪,suffuse:ar57,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+AR57 ULT 卡宾步枪,suffuse:ar57,3DP宽口 消音器,gucci_attachments:muzzle_s_widemouth,接口重叠较多，需复核
+AR57 ULT 卡宾步枪,suffuse:ar57,气旋 D2 枪口制退器,tacz:muzzle_brake_cyclone_d2,接口重叠较多，需复核
+AR57 ULT 卡宾步枪,suffuse:ar57,风暴 三叉戟 枪口补偿器,tacz:muzzle_compensator_trident,接口重叠较多，需复核
+ASH12 突击步枪,suffuse:ash12,DBAL-A2 战术镭射,suffuse:sight_dbala2,原挂点有间隙
+ASH12 突击步枪,suffuse:ash12,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+ASH12 突击步枪,suffuse:ash12,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,无安装骨骼，仅应用属性
+ASH12 突击步枪,suffuse:ash12,DBAL-A2 战术镭射,suffuse:laser_dbala2,无安装骨骼，仅应用属性
+ASH12 突击步枪,suffuse:ash12,低姿战术激光指示器,tacz:laser_lopro,无安装骨骼，仅应用属性
+ASH12 突击步枪,suffuse:ash12,NGAL 激光指示器,tacz:laser_ngal,无安装骨骼，仅应用属性
+精密国际 AW-50 反器材狙击步枪,suffuse:aw50,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+精密国际 AXMC 狙击步枪,suffuse:axmc,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+精密国际 AXSR 狙击步枪,suffuse:axsr,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+DVL-10 狙击步枪,suffuse:dvl10,Magpul AFG 斜角握把,tacz:grip_magpul_afg,接口重叠较多，需复核
+DVL-10 狙击步枪,suffuse:dvl10,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+Gepard “猎豹” PDW 个人防卫武器,suffuse:gepardpdw,DBAL-A2 战术镭射,suffuse:sight_dbala2,原挂点有间隙
+Gepard “猎豹” PDW 个人防卫武器,suffuse:gepardpdw,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+KAC PDW 个人防卫武器,suffuse:kacpdw,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+马林 M1895 杠杆步枪,suffuse:m1895,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,RF克劳恩50 制退器,gucci_attachments:muzzle_b_claun50,接口重叠较多，需复核
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,埃斯坦-290 制退器,gucci_attachments:muzzle_b_estein290,接口重叠较多，需复核
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,FJX支点精英 制退器,gucci_attachments:muzzle_b_fjx,接口重叠较多，需复核
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,科莫多重型 制退器,gucci_attachments:muzzle_b_komodo,接口重叠较多，需复核
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,"""克拉肯"" 制退器",gucci_attachments:muzzle_kraken,接口重叠较多，需复核
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,PWS 缓和器,gucci_attachments:muzzle_pws,接口重叠较多，需复核
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,FSS隐秘5型 消音器,gucci_attachments:muzzle_s_fss5,接口重叠较多，需复核
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,3DP宽口 消音器,gucci_attachments:muzzle_s_widemouth,接口重叠较多，需复核
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,克苏鲁 K7 制退器,tacz:muzzle_brake_cthulhu,接口重叠较多，需复核
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,气旋 D2 枪口制退器,tacz:muzzle_brake_cyclone_d2,接口重叠较多，需复核
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,先锋 A3 制退器,tacz:muzzle_brake_pioneer,接口重叠较多，需复核
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,霸王龙 重型制退器,tacz:muzzle_brake_trex,接口重叠较多，需复核
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,风暴 三叉戟 枪口补偿器,tacz:muzzle_compensator_trident,接口重叠较多，需复核
+CheyTac M200 “干预” 狙击步枪,suffuse:m200,秃鹫.50口径消音器,tacz:muzzle_silencer_vulture,接口重叠较多，需复核
+马盖普 PDR 个人防卫武器,suffuse:mpdr,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+Noveske N4 突击步枪,suffuse:n4,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+PP19 “野牛” 冲锋枪,suffuse:pp19,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+PP19 “野牛” 冲锋枪,suffuse:pp19,原厂战术枪托,tacz:oem_stock_tactical,无对应节点，机身不变
+QBU-191 精确射手步枪,suffuse:qbu191,埃斯坦-290 制退器,gucci_attachments:muzzle_b_estein290,接口重叠较多，需复核
+QBU-191 精确射手步枪,suffuse:qbu191,暗色KX30 消焰器,gucci_attachments:muzzle_fr_kx30,接口重叠较多，需复核
+QBU-191 精确射手步枪,suffuse:qbu191,FSS隐秘5型 消音器,gucci_attachments:muzzle_s_fss5,接口重叠较多，需复核
+QBU-191 精确射手步枪,suffuse:qbu191,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+QBU-191 精确射手步枪,suffuse:qbu191,3DP宽口 消音器,gucci_attachments:muzzle_s_widemouth,接口重叠较多，需复核
+QBU-191 精确射手步枪,suffuse:qbu191,气旋 D2 枪口制退器,tacz:muzzle_brake_cyclone_d2,接口重叠较多，需复核
+QBU-191 精确射手步枪,suffuse:qbu191,先锋 A3 制退器,tacz:muzzle_brake_pioneer,接口重叠较多，需复核
+QBU-191 精确射手步枪,suffuse:qbu191,风暴 三叉戟 枪口补偿器,tacz:muzzle_compensator_trident,接口重叠较多，需复核
+QBZ-191 突击步枪,suffuse:qbz191,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+QBZ-192 短突击步枪,suffuse:qbz192,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+QBZ-192 短突击步枪,suffuse:qbz192,埃斯坦-290 制退器,gucci_attachments:muzzle_b_estein290,接口重叠较多，需复核
+QBZ-192 短突击步枪,suffuse:qbz192,科莫多重型 制退器,gucci_attachments:muzzle_b_komodo,接口重叠较多，需复核
+QBZ-192 短突击步枪,suffuse:qbz192,暗色KX30 消焰器,gucci_attachments:muzzle_fr_kx30,接口重叠较多，需复核
+QBZ-192 短突击步枪,suffuse:qbz192,FSS隐秘5型 消音器,gucci_attachments:muzzle_s_fss5,接口重叠较多，需复核
+QBZ-192 短突击步枪,suffuse:qbz192,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+QBZ-192 短突击步枪,suffuse:qbz192,3DP宽口 消音器,gucci_attachments:muzzle_s_widemouth,接口重叠较多，需复核
+QBZ-192 短突击步枪,suffuse:qbz192,气旋 D2 枪口制退器,tacz:muzzle_brake_cyclone_d2,接口重叠较多，需复核
+QBZ-192 短突击步枪,suffuse:qbz192,先锋 A3 制退器,tacz:muzzle_brake_pioneer,接口重叠较多，需复核
+QBZ-192 短突击步枪,suffuse:qbz192,霸王龙 重型制退器,tacz:muzzle_brake_trex,接口重叠较多，需复核
+QBZ-192 短突击步枪,suffuse:qbz192,风暴 三叉戟 枪口补偿器,tacz:muzzle_compensator_trident,接口重叠较多，需复核
+QBZ-192 短突击步枪,suffuse:qbz192,圣焰 RC1 特种作战快拆消音器,tacz:muzzle_silencer_socom_rc1,接口重叠较多，需复核
+QBZ-95-1 突击步枪,suffuse:qbz951,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+QBZ-95-1 突击步枪,suffuse:qbz951,埃斯坦-290 制退器,gucci_attachments:muzzle_b_estein290,接口重叠较多，需复核
+QBZ-95-1 突击步枪,suffuse:qbz951,暗色KX30 消焰器,gucci_attachments:muzzle_fr_kx30,接口重叠较多，需复核
+QBZ-95-1 突击步枪,suffuse:qbz951,FSS隐秘5型 消音器,gucci_attachments:muzzle_s_fss5,接口重叠较多，需复核
+QBZ-95-1 突击步枪,suffuse:qbz951,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+QBZ-95-1 突击步枪,suffuse:qbz951,3DP宽口 消音器,gucci_attachments:muzzle_s_widemouth,接口重叠较多，需复核
+QBZ-95-1 突击步枪,suffuse:qbz951,气旋 D2 枪口制退器,tacz:muzzle_brake_cyclone_d2,接口重叠较多，需复核
+QBZ-95-1 突击步枪,suffuse:qbz951,先锋 A3 制退器,tacz:muzzle_brake_pioneer,接口重叠较多，需复核
+QBZ-95-1 突击步枪,suffuse:qbz951,霸王龙 重型制退器,tacz:muzzle_brake_trex,接口重叠较多，需复核
+QBZ-95-1 突击步枪,suffuse:qbz951,风暴 三叉戟 枪口补偿器,tacz:muzzle_compensator_trident,接口重叠较多，需复核
+QBZ-95-1 突击步枪,suffuse:qbz951,原厂战术枪托,tacz:oem_stock_tactical,无对应节点，机身不变
+QBZ-95-1 战术改件 突击步枪,suffuse:qbz951s,Nydar M47 反射式瞄具,bf1:sight_nydar,接口重叠较多，需复核
+QBZ-95-1 战术改件 突击步枪,suffuse:qbz951s,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+QBZ-95-1 战术改件 突击步枪,suffuse:qbz951s,埃斯坦-290 制退器,gucci_attachments:muzzle_b_estein290,接口重叠较多，需复核
+QBZ-95-1 战术改件 突击步枪,suffuse:qbz951s,暗色KX30 消焰器,gucci_attachments:muzzle_fr_kx30,接口重叠较多，需复核
+QBZ-95-1 战术改件 突击步枪,suffuse:qbz951s,FSS隐秘5型 消音器,gucci_attachments:muzzle_s_fss5,接口重叠较多，需复核
+QBZ-95-1 战术改件 突击步枪,suffuse:qbz951s,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+QBZ-95-1 战术改件 突击步枪,suffuse:qbz951s,3DP宽口 消音器,gucci_attachments:muzzle_s_widemouth,接口重叠较多，需复核
+QBZ-95-1 战术改件 突击步枪,suffuse:qbz951s,气旋 D2 枪口制退器,tacz:muzzle_brake_cyclone_d2,接口重叠较多，需复核
+QBZ-95-1 战术改件 突击步枪,suffuse:qbz951s,先锋 A3 制退器,tacz:muzzle_brake_pioneer,接口重叠较多，需复核
+QBZ-95-1 战术改件 突击步枪,suffuse:qbz951s,霸王龙 重型制退器,tacz:muzzle_brake_trex,接口重叠较多，需复核
+QBZ-95-1 战术改件 突击步枪,suffuse:qbz951s,风暴 三叉戟 枪口补偿器,tacz:muzzle_compensator_trident,接口重叠较多，需复核
+QBZ-95-1 战术改件 突击步枪,suffuse:qbz951s,原厂战术枪托,tacz:oem_stock_tactical,无对应节点，机身不变
+RM277 突击步枪,suffuse:rm277,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+德拉贡诺夫 SVD 狙击步枪,suffuse:svd,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+Tec9 冲锋手枪,suffuse:tec9,相位3型 握把,gucci_attachments:grip_phase,接口重叠较多，需复核
+Tec9 冲锋手枪,suffuse:tec9,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+UMP45 冲锋枪,suffuse:ump45,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+SIG XM7 突击步枪,suffuse:xm7,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+AKM 突击步枪,tacz:ak47,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+AUG 突击步枪,tacz:aug,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+.50 沙漠之鹰,tacz:deagle,DBAL-A2 战术镭射,suffuse:sight_dbala2,原挂点有间隙
+.357 黄金沙漠之鹰,tacz:deagle_golden,DBAL-A2 战术镭射,suffuse:sight_dbala2,原挂点有间隙
+FN EVOLYS 机枪,tacz:fn_evolys,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+FN FAL 战斗步枪,tacz:fn_fal,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+G36K 突击步枪,tacz:g36k,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+G36K 突击步枪,tacz:g36k,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+HK-416A5 突击步枪,tacz:hk416d,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+G3 战斗步枪,tacz:hk_g3,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+MP5A5 冲锋枪,tacz:hk_mp5a5,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+MP5A5 冲锋枪,tacz:hk_mp5a5,原厂轻型枪托,tacz:oem_stock_light,隐藏原枪托，无替换节点
+M16A1 制式步枪,tacz:m16a1,DBAL-A2 战术镭射,suffuse:sight_dbala2,原挂点有间隙
+M16A1 制式步枪,tacz:m16a1,暗色KX30 消焰器,gucci_attachments:muzzle_fr_kx30,接口重叠较多，需复核
+M16A1 制式步枪,tacz:m16a1,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+M16A1 制式步枪,tacz:m16a1,3DP宽口 消音器,gucci_attachments:muzzle_s_widemouth,接口重叠较多，需复核
+M16A1 制式步枪,tacz:m16a1,气旋 D2 枪口制退器,tacz:muzzle_brake_cyclone_d2,接口重叠较多，需复核
+M16A1 制式步枪,tacz:m16a1,风暴 三叉戟 枪口补偿器,tacz:muzzle_compensator_trident,接口重叠较多，需复核
+M16A4 制式步枪,tacz:m16a4,TROY 模块化斜角握把,tacz:grip_troy,接口重叠较多，需复核
+M16A4 制式步枪,tacz:m16a4,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+M16A4 制式步枪,tacz:m16a4,风暴 三叉戟 枪口补偿器,tacz:muzzle_compensator_trident,接口重叠较多，需复核
+M249 机枪,tacz:m249,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+M4A1 卡宾枪,tacz:m4a1,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+M700 狙击步枪,tacz:m700,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+MK14 EBR 精确射手步枪,tacz:mk14,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+P90 冲锋枪,tacz:p90,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+191式 突击步枪,tacz:qbz_191,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+.357 犀牛 左轮手枪,tacz:rhino357,DBAL-A2 战术镭射,suffuse:sight_dbala2,原挂点有间隙
+RPK 轻机枪,tacz:rpk,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+SCAR-H 战斗步枪,tacz:scar_h,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+SCAR-L 突击步枪,tacz:scar_l,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+SKS 战术步枪,tacz:sks_tactical,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+SKS 战术步枪,tacz:sks_tactical,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+SKS 战术步枪,tacz:sks_tactical,原厂轻型枪托,tacz:oem_stock_light,隐藏原枪托，无替换节点
+SPR-15 HB “射手座” 反狙击步枪,tacz:spr15hb,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+81-1式 制式步枪,tacz:type_81,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+UMP45 冲锋枪,tacz:ump45,SE-5 斜握把,tacz:grip_se_5,接口重叠较多，需复核
+UMP45 冲锋枪,tacz:ump45,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+乌兹冲锋枪,tacz:uzi,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+维克托 冲锋枪,tacz:vector45,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+AK-12 突击步枪,tacz:ak12,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+AK-12 突击步枪,tacz:ak12,原厂轻型枪托,tacz:oem_stock_light,隐藏原枪托，无替换节点
+AK-12 突击步枪,tacz:ak12,原厂战术枪托,tacz:oem_stock_tactical,隐藏原枪托，无替换节点
+AK-74M 突击步枪,tacz:ak74m,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+AK-74M 突击步枪,tacz:ak74m,原厂轻型枪托,tacz:oem_stock_light,隐藏原枪托，无替换节点
+H.C.A.R “重型反突击步枪”,tacz:hcar,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+MP7A1 冲锋枪,tacz:hk_mp7a1,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+MCX Spear lt 突击步枪,tacz:mcx_spear_lt,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+MK18 特种作战步枪,tacz:mk18,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+PKM 通用机枪,tacz:pkm,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+QR-24 “原型” 突击步枪,tacz:qr_24,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+SCAR-MK20 精确射手步枪,tacz:scar_mk20,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+SVD 狙击步枪,tacz:svd,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对
+URGI 突击步枪,tacz:urgi,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,GS-X 贴图待核对

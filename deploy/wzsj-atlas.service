@@ -1,0 +1,27 @@
+[Unit]
+Description=wzsj-atlas (亡者世界图鉴)
+Documentation=https://github.com/ffdkj/DeceasedCraftLllustratedGuide
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=wzsj
+Group=wzsj
+WorkingDirectory=/opt/wzsj-atlas
+EnvironmentFile=/opt/wzsj-atlas/.env
+ExecStart=/usr/bin/node dist/server/index.js
+Restart=always
+RestartSec=3
+# 进程只监听本机，公网流量全部经 Cloudflare Tunnel 进来
+Environment=HOST=127.0.0.1
+
+# 基本加固
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/wzsj
+
+[Install]
+WantedBy=multi-user.target

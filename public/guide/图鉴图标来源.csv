@@ -1,0 +1,465 @@
+﻿分类,条目 ID,名称,图标引用,压缩包原图路径,网站地址,状态
+枪械,bf1:chauchat,绍沙 轻机枪,bf1:gun/slot/chauchat,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/chauchat.png,./images/guns/bf1_chauchat.png,沿用
+枪械,bf1:de_lisle,德利尔 微声卡宾枪,bf1:gun/slot/de_lisle,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/de_lisle.png,./images/guns/bf1_de_lisle.png,沿用
+枪械,bf1:ef46,46型冲锋火焰喷射器,bf1:gun/slot/ef46,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/ef46.png,./images/guns/bf1_ef46.png,沿用
+枪械,bf1:f_faust,刺拳防空火箭筒B型,bf1:gun/slot/f_faust,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/f_faust.png,./images/guns/bf1_f_faust.png,沿用
+枪械,bf1:handgun,“手”枪,bf1:gun/slot/handgun,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/handgun.png,./images/guns/bf1_handgun.png,沿用
+枪械,bf1:kolibri,蜂鸟 手枪,bf1:gun/slot/kolibri,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/kolibri.png,./images/guns/bf1_kolibri.png,沿用
+枪械,bf1:lewis,刘易斯 轻机枪,bf1:gun/slot/lewis,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/lewis.png,./images/guns/bf1_lewis.png,沿用
+枪械,bf1:liu,刘将军步枪,bf1:gun/slot/liu,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/liu.png,./images/guns/bf1_liu.png,沿用
+枪械,bf1:lunge_mine,四式反坦克刺雷,bf1:gun/slot/lunge_mine,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/lunge_mine.png,./images/guns/bf1_lunge_mine.png,沿用
+枪械,bf1:m1916,M1916 自动装填步枪,bf1:gun/slot/m1916,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/m1916.png,./images/guns/bf1_m1916.png,沿用
+枪械,bf1:m2_2,M2 火焰喷射器,bf1:gun/slot/m2_2,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/m2_2.png,./images/guns/bf1_m2_2.png,沿用
+枪械,bf1:man_m95,曼利夏 M1895 步枪,bf1:gun/slot/man_m95,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/man_m95.png,./images/guns/bf1_man_m95.png,沿用
+枪械,bf1:martini,马提尼-亨利 步枪,bf1:gun/slot/martini,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/martini.png,./images/guns/bf1_martini.png,沿用
+枪械,bf1:mg0815,MG08/15 机枪,bf1:gun/slot/mg0815,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/mg0815.png,./images/guns/bf1_mg0815.png,沿用
+枪械,bf1:mg42,MG42 通用机枪,bf1:gun/slot/mg42,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/mg42.png,./images/guns/bf1_mg42.png,沿用
+枪械,bf1:mhgl,马提尼-亨利 步枪榴弹发射器,bf1:gun/slot/mhgl,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/mhgl.png,./images/guns/bf1_mhgl.png,沿用
+枪械,bf1:model10,Model 10-A 霰弹枪,bf1:gun/slot/model10,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/model10.png,./images/guns/bf1_model10.png,沿用
+枪械,bf1:obrez,莫辛-纳甘截短手枪,bf1:gun/slot/obrez,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/obrez.png,./images/guns/bf1_obrez.png,沿用
+枪械,bf1:rorsch_mk4,罗氏 Mk-4 轨道炮,bf1:gun/slot/rorsch_mk4,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/rorsch_mk4.png,./images/guns/bf1_rorsch_mk4.png,沿用
+枪械,bf1:rsc1917,RSC 1917 半自动步枪,bf1:gun/slot/rsc1917,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/rsc1917.png,./images/guns/bf1_rsc1917.png,沿用
+枪械,bf1:sjogren,舍格伦 惯性霰弹枪,bf1:gun/slot/sjogren,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/sjogren.png,./images/guns/bf1_sjogren.png,沿用
+枪械,bf1:smg0818,SMG08/18 冲锋枪,bf1:gun/slot/smg0818,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/smg0818.png,./images/guns/bf1_smg0818.png,沿用
+枪械,bf1:sw_model3,3号左轮手枪,bf1:gun/slot/sw_model3,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/sw_model3.png,./images/guns/bf1_sw_model3.png,沿用
+枪械,bf1:syringe,医疗用针筒,bf1:gun/slot/syringe,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/syringe.png,./images/guns/bf1_syringe.png,沿用
+枪械,bf1:tg1918,M1918 反坦克步枪,bf1:gun/slot/tg1918,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/tg1918.png,./images/guns/bf1_tg1918.png,沿用
+枪械,bf1:vg15,VG1-5 人民突击步枪,bf1:gun/slot/vg15,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/vg15.png,./images/guns/bf1_vg15.png,沿用
+枪械,bf1:vp1915,维拉·佩罗萨 冲锋枪,bf1:gun/slot/vp1915,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/vp1915.png,./images/guns/bf1_vp1915.png,沿用
+枪械,bf1:welrod,威尔洛德 微声手枪,bf1:gun/slot/welrod,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/welrod.png,./images/guns/bf1_welrod.png,沿用
+枪械,bf1:wex,Wex 火焰喷射器,bf1:gun/slot/wex,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/wex.png,./images/guns/bf1_wex.png,沿用
+枪械,bf1:zk383,ZK-383 冲锋枪,bf1:gun/slot/zk383,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/slot/zk383.png,./images/guns/bf1_zk383.png,沿用
+枪械,gz:1st_vector45acp,第一波Vector45 ACP,gz:gun/slot/1st_vector45acp,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/1st_vector45acp.png,./images/guns/gz_1st_vector45acp.png,沿用
+枪械,gz:arx200_nero,陨铁之鞴「原初之火{Aestus estus)」,gz:gun/slot/arx200_nero,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/arx200_nero.png,./images/guns/gz_arx200_nero.png,沿用
+枪械,gz:aug_9mm,AUG 9mm,gz:gun/slot/aug_9mm,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/aug_9mm.png,./images/guns/gz_aug_9mm.png,沿用
+枪械,gz:auga3cqc,AUG A3-CQC,gz:gun/slot/auga3cqc,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/auga3cqc.png,./images/guns/gz_auga3cqc.png,沿用
+枪械,gz:black_market_akm,黑市AKM,gz:gun/slot/black_market_akm,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/black_market_akm.png,./images/guns/gz_black_market_akm.png,沿用
+枪械,gz:black_market_rpk74,黑市RPK74,gz:gun/slot/black_market_rpk74,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/black_market_rpk74.png,./images/guns/gz_black_market_rpk74.png,沿用
+枪械,gz:cargo_terminal,l恶名昭彰,gz:gun/slot/cargo_terminal,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/cargo_terminal.png,./images/guns/gz_cargo_terminal.png,沿用
+枪械,gz:classic_m1a,经典M1A,gz:gun/slot/classic_m1a,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/classic_m1a.png,./images/guns/gz_classic_m1a.png,沿用
+枪械,gz:classic_rpk74,经典RPK74,gz:gun/slot/classic_rpk74,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/classic_rpk74.png,./images/guns/gz_classic_rpk74.png,沿用
+枪械,gz:custom_p416_g3,定制P416 G3,gz:gun/slot/custom_p416_g3,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/custom_p416_g3.png,./images/guns/gz_custom_p416_g3.png,沿用
+枪械,gz:enhanced_pp19,增强型PP-19,gz:gun/slot/enhanced_pp19,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/enhanced_pp19.png,./images/guns/gz_enhanced_pp19.png,沿用
+枪械,gz:lightweight_m4,轻型M4,gz:gun/slot/lightweight_m4,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/lightweight_m4.png,./images/guns/gz_lightweight_m4.png,沿用
+枪械,gz:lvoa_c,LVOA_C,gz:gun/slot/lvoa_c,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/lvoa_c.png,./images/guns/gz_lvoa_c.png,沿用
+枪械,gz:m16a2,M16A2,gz:gun/slot/m16a2,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/m16a2.png,./images/guns/gz_m16a2.png,沿用
+枪械,gz:m4_exotic_t1,迅鹰之人,gz:gun/slot/m4_exotic_t1,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/m4_exotic_t1.png,./images/guns/gz_m4_exotic_t1.png,沿用
+枪械,gz:m4_exotic_t2,圣艾尔摩引擎,gz:gun/slot/m4_exotic_t2,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/m4_exotic_t2.png,./images/guns/gz_m4_exotic_t2.png,沿用
+枪械,gz:m700_carbon,M700 碳纤维,gz:gun/slot/m700_carbon,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/m700_carbon.png,./images/guns/gz_m700_carbon.png,沿用
+枪械,gz:military_ak74,军规AK74,gz:gun/slot/military_ak74,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/military_ak74.png,./images/guns/gz_military_ak74.png,沿用
+枪械,gz:military_p416,军规P416,gz:gun/slot/military_p416,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/military_p416.png,./images/guns/gz_military_p416.png,沿用
+枪械,gz:mp5a2,三连发MP5A4,gz:gun/slot/mp5a2,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/mp5a2.png,./images/guns/gz_mp5a2.png,沿用
+枪械,gz:mp5st,MP5ST,gz:gun/slot/mp5st,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/mp5st.png,./images/guns/gz_mp5st.png,沿用
+枪械,gz:navy_mp5n,海军MP5-N,gz:gun/slot/navy_mp5n,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/navy_mp5n.png,./images/guns/gz_navy_mp5n.png,沿用
+枪械,gz:patriots,l爱国者,gz:gun/slot/patriots,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/patriots.png,./images/guns/gz_patriots.png,沿用
+枪械,gz:police_m4,警用M4,gz:gun/slot/police_m4,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/police_m4.png,./images/guns/gz_police_m4.png,沿用
+枪械,gz:pp19,PP-19,gz:gun/slot/pp19,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/pp19.png,./images/guns/gz_pp19.png,沿用
+枪械,gz:pp19_01,KP9,gz:gun/slot/pp19_01,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/pp19_01.png,./images/guns/gz_pp19_01.png,沿用
+枪械,gz:sasg_12,Saiga-12,gz:gun/slot/sasg_12,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/sasg_12.png,./images/guns/gz_sasg_12.png,沿用
+枪械,gz:t5smg,T5-SMG,gz:gun/slot/t5smg,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/t5smg.png,./images/guns/gz_t5smg.png,沿用
+枪械,gz:t81lmg,老兵,gz:gun/slot/t81lmg,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/t81lmg.png,./images/guns/gz_t81lmg.png,沿用
+枪械,gz:t81s,T81S,gz:gun/slot/t81s,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/t81s.png,./images/guns/gz_t81s.png,沿用
+枪械,gz:t97nsrg3,T97NSR G3,gz:gun/slot/t97nsrg3,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/t97nsrg3.png,./images/guns/gz_t97nsrg3.png,沿用
+枪械,gz:tactical_pp19_01,战术KP9,gz:gun/slot/tactical_pp19_01,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/tactical_pp19_01.png,./images/guns/gz_tactical_pp19_01.png,沿用
+枪械,gz:tactical_sasg_12k,战术Saiga-12K,gz:gun/slot/tactical_sasg_12k,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/tactical_sasg_12k.png,./images/guns/gz_tactical_sasg_12k.png,沿用
+枪械,gz:tactical_t81s,战术T81S,gz:gun/slot/tactical_t81s,overrides/tacz/gz_default_gun/assets/gz/textures/gun/slot/tactical_t81s.png,./images/guns/gz_tactical_t81s.png,沿用
+枪械,rebel:92g,QSZ92G式 9mm 手枪,rebel:gun/slot/92g,overrides/tacz/rebel_default_gun/assets/rebel/textures/gun/slot/92g.png,./images/guns/rebel_92g.png,沿用
+枪械,rebel:asr,ASR 半自动步枪,rebel:gun/slot/asr,overrides/tacz/rebel_default_gun/assets/rebel/textures/gun/slot/asr.png,./images/guns/rebel_asr.png,沿用
+枪械,rebel:bq01,BQ1对讲机（105mm HE 火炮支援）,rebel:gun/slot/bq01,overrides/tacz/rebel_default_gun/assets/rebel/textures/gun/slot/bq01.png,./images/guns/rebel_bq01.png,沿用
+枪械,rebel:c23,C23 “粉碎机”,rebel:gun/slot/c23,overrides/tacz/rebel_default_gun/assets/rebel/textures/gun/slot/c23.png,./images/guns/rebel_c23.png,沿用
+枪械,rebel:csg19b,CSG-19B 冲锋枪,rebel:gun/slot/csg19b,overrides/tacz/rebel_default_gun/assets/rebel/textures/gun/slot/csg19b.png,./images/guns/rebel_csg19b.png,沿用
+枪械,rebel:fmc,FMC 火焰喷射器,rebel:gun/slot/fmc,overrides/tacz/rebel_default_gun/assets/rebel/textures/gun/slot/fmc.png,./images/guns/rebel_fmc.png,沿用
+枪械,rebel:hsp,Hsp 生存手枪,rebel:gun/slot/hsp,overrides/tacz/rebel_default_gun/assets/rebel/textures/gun/slot/hsp.png,./images/guns/rebel_hsp.png,沿用
+枪械,rebel:lpm2020,Lpm Mod.2020 手枪,rebel:gun/slot/lpm2020,overrides/tacz/rebel_default_gun/assets/rebel/textures/gun/slot/lpm2020.png,./images/guns/rebel_lpm2020.png,沿用
+枪械,rebel:lss,Lss 冲锋手枪,rebel:gun/slot/lss,overrides/tacz/rebel_default_gun/assets/rebel/textures/gun/slot/lss.png,./images/guns/rebel_lss.png,沿用
+枪械,rebel:mta,MTA 35mm掷弹筒,rebel:gun/slot/mta,overrides/tacz/rebel_default_gun/assets/rebel/textures/gun/slot/mta.png,./images/guns/rebel_mta.png,沿用
+枪械,rebel:rs1,Rs1轻型改 霰弹枪,rebel:gun/slot/rs1,overrides/tacz/rebel_default_gun/assets/rebel/textures/gun/slot/rs1.png,./images/guns/rebel_rs1.png,沿用
+枪械,rebel:rs1mahe,Rs1-MA 霰弹枪 (高爆霰弹),rebel:gun/slot/rs1mahe,overrides/tacz/rebel_default_gun/assets/rebel/textures/gun/slot/rs1mahe.png,./images/guns/rebel_rs1mahe.png,沿用
+枪械,rebel:t70th,坦克头,rebel:gun/slot/t70th,overrides/tacz/rebel_default_gun/assets/rebel/textures/gun/slot/t70th.png,./images/guns/rebel_t70th.png,沿用
+枪械,suffuse:aiyasinrpg,RPG-7 亚辛 105毫米 火箭发射器,suffuse:gun/slot/rpg_7,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/rpg_7.png,./images/guns/suffuse_rpg_7.png,沿用
+枪械,suffuse:aks74u,AKs74u 突击步枪,suffuse:gun/slot/aks74u,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/aks74u.png,./images/guns/suffuse_aks74u.png,沿用
+枪械,suffuse:an94,AN94 突击步枪,suffuse:gun/slot/an94,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/an94.png,./images/guns/suffuse_an94.png,沿用
+枪械,suffuse:ar57,AR57 ULT 卡宾步枪,suffuse:gun/slot/ar57,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/ar57.png,./images/guns/suffuse_ar57.png,沿用
+枪械,suffuse:ash12,ASH12 突击步枪,suffuse:gun/slot/ash12,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/ash12.png,./images/guns/suffuse_ash12.png,沿用
+枪械,suffuse:aw50,精密国际 AW-50 反器材狙击步枪,suffuse:gun/slot/aw50,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/aw50.png,./images/guns/suffuse_aw50.png,沿用
+枪械,suffuse:axmc,精密国际 AXMC 狙击步枪,suffuse:gun/slot/axmc,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/axmc.png,./images/guns/suffuse_axmc.png,沿用
+枪械,suffuse:axsr,精密国际 AXSR 狙击步枪,suffuse:gun/slot/axsr,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/axsr.png,./images/guns/suffuse_axsr.png,沿用
+枪械,suffuse:dvl10,DVL-10 狙击步枪,suffuse:gun/slot/dvl10,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/dvl10.png,./images/guns/suffuse_dvl10.png,沿用
+枪械,suffuse:gepardpdw,Gepard “猎豹” PDW 个人防卫武器,suffuse:gun/slot/gepard_pdw,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/gepard_pdw.png,./images/guns/suffuse_gepard_pdw.png,沿用
+枪械,suffuse:gm6,GM6 Lynx “山猫” 反器材狙击步枪,suffuse:gun/slot/gm6,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/gm6.png,./images/guns/suffuse_gm6.png,沿用
+枪械,suffuse:kacpdw,KAC PDW 个人防卫武器,suffuse:gun/slot/kac_pdw,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/kac_pdw.png,./images/guns/suffuse_kac_pdw.png,沿用
+枪械,suffuse:ks23m,KS-23M 霰弹枪,suffuse:gun/slot/ks23m,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/ks23m.png,./images/guns/suffuse_ks23m.png,沿用
+枪械,suffuse:lifecard,LifeCard 单发折叠手枪,suffuse:gun/slot/lifecard,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/lifecard.png,./images/guns/suffuse_lifecard.png,沿用
+枪械,suffuse:m1895,马林 M1895 杠杆步枪,suffuse:gun/slot/m1895,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/m1895.png,./images/guns/suffuse_m1895.png,沿用
+枪械,suffuse:m200,CheyTac M200 “干预” 狙击步枪,suffuse:gun/slot/m200,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/m200.png,./images/guns/suffuse_m200.png,沿用
+枪械,suffuse:m203,M203 榴弹发射器,suffuse:gun/slot/m203,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/m203.png,./images/guns/suffuse_m203.png,沿用
+枪械,suffuse:m79,M79 40毫米 榴弹发射器,suffuse:gun/slot/m79,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/m79.png,./images/guns/suffuse_m79.png,沿用
+枪械,suffuse:mas38,MAS-38型 冲锋枪,suffuse:gun/slot/mas38,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/mas38.png,./images/guns/suffuse_mas38.png,沿用
+枪械,suffuse:mpdr,马盖普 PDR 个人防卫武器,suffuse:gun/slot/mpdr,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/mpdr.png,./images/guns/suffuse_mpdr.png,沿用
+枪械,suffuse:n4,Noveske N4 突击步枪,suffuse:gun/slot/n4,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/n4.png,./images/guns/suffuse_n4.png,沿用
+枪械,suffuse:np762,北方工业 NP762型 自动手枪,suffuse:gun/slot/np762,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/np762.png,./images/guns/suffuse_np762.png,沿用
+枪械,suffuse:pf98a,PF-98A 120毫米 火箭发射器,suffuse:gun/slot/pf98a,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/pf98a.png,./images/guns/suffuse_pf98a.png,沿用
+枪械,suffuse:pkp,PKP “佩切涅格” 轻机枪,suffuse:gun/slot/pkp,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/pkp.png,./images/guns/suffuse_pkp.png,沿用
+枪械,suffuse:pp19,PP19 “野牛” 冲锋枪,suffuse:gun/slot/pp19,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/pp19.png,./images/guns/suffuse_pp19.png,沿用
+枪械,suffuse:python,Python Colt “蟒蛇” 左轮手枪,suffuse:gun/slot/python,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/python.png,./images/guns/suffuse_python.png,沿用
+枪械,suffuse:qbu191,QBU-191 精确射手步枪,suffuse:gun/slot/qbu191,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/qbu191.png,./images/guns/suffuse_qbu191.png,沿用
+枪械,suffuse:qbz191,QBZ-191 突击步枪,suffuse:gun/slot/qbz191,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/qbz191.png,./images/guns/suffuse_qbz191.png,沿用
+枪械,suffuse:qbz192,QBZ-192 短突击步枪,suffuse:gun/slot/qbz192,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/qbz192.png,./images/guns/suffuse_qbz192.png,沿用
+枪械,suffuse:qbz951,QBZ-95-1 突击步枪,suffuse:gun/slot/qbz951,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/qbz951.png,./images/guns/suffuse_qbz951.png,沿用
+枪械,suffuse:qbz951s,QBZ-95-1 战术改件 突击步枪,suffuse:gun/slot/qbz951s,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/qbz951s.png,./images/guns/suffuse_qbz951s.png,沿用
+枪械,suffuse:qlu11,QLU-11 狙击榴弹发射器,suffuse:gun/slot/qlu11,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/qlu11.png,./images/guns/suffuse_qlu11.png,沿用
+枪械,suffuse:rm277,RM277 突击步枪,suffuse:gun/slot/rm277,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/rm277.png,./images/guns/suffuse_rm277.png,沿用
+枪械,suffuse:saddam_golden_ak,萨达姆的黄金AK,suffuse:gun/slot/saddam_golden_ak,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/saddam_golden_ak.png,./images/guns/suffuse_saddam_golden_ak.png,沿用
+枪械,suffuse:spas12,弗兰基 SPAS-12 多用途霰弹枪,suffuse:gun/slot/spas12,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/spas12.png,./images/guns/suffuse_spas12.png,沿用
+枪械,suffuse:svd,德拉贡诺夫 SVD 狙击步枪,suffuse:gun/slot/svd,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/svd.png,./images/guns/suffuse_svd.png,沿用
+枪械,suffuse:tec9,Tec9 冲锋手枪,suffuse:gun/slot/tec9,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/tec9.png,./images/guns/suffuse_tec9.png,沿用
+枪械,suffuse:trapper50cal,Traditions Trapper 50口径 火帽枪,suffuse:gun/slot/trapper50cal,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/trapper50cal.png,./images/guns/suffuse_trapper50cal.png,沿用
+枪械,suffuse:tt33,TT-33 手枪,suffuse:gun/slot/tt33,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/tt33.png,./images/guns/suffuse_tt33.png,沿用
+枪械,suffuse:tti2011,TTI Pit Viper “蝮蛇” 手枪,suffuse:gun/slot/tti2011,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/tti2011.png,./images/guns/suffuse_tti2011.png,沿用
+枪械,suffuse:ump45,UMP45 冲锋枪,suffuse:gun/slot/ump45,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/ump45.png,./images/guns/suffuse_ump45.png,沿用
+枪械,suffuse:usp45,HK USP45 手枪 沙色款,suffuse:gun/slot/usp45,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/usp45.png,./images/guns/suffuse_usp45.png,沿用
+枪械,suffuse:usp45_black,HK USP45 手枪 黑色款,suffuse:gun/slot/usp45_black,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/usp45_black.png,./images/guns/suffuse_usp45_black.png,沿用
+枪械,suffuse:viper2011,Viper 2011 “蝰蛇” 手枪,suffuse:gun/slot/viper2011,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/viper2011.png,./images/guns/suffuse_viper2011.png,沿用
+枪械,suffuse:webley1913,Webley Mk. 1 自动装填手枪,suffuse:gun/slot/webley1913,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/webley1913.png,./images/guns/suffuse_webley1913.png,沿用
+枪械,suffuse:xm7,SIG XM7 突击步枪,suffuse:gun/slot/xm7,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/gun/slot/xm7.png,./images/guns/suffuse_xm7.png,沿用
+枪械,tacz:aa12,AA12 霰弹枪,tacz:gun/slot/aa12,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/aa12.png,./images/guns/tacz_aa12.png,沿用
+枪械,tacz:ai_awp,精密国际 AWM 狙击步枪,tacz:gun/slot/ai_awp,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/ai_awp.png,./images/guns/tacz_ai_awp.png,更新
+枪械,tacz:ak12,AK-12 突击步枪,tacz:gun/slot/ak12,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/ak12.png,./images/guns/tacz_ak12.png,新增
+枪械,tacz:ak47,AKM 突击步枪,tacz:gun/slot/ak47,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/ak47.png,./images/guns/tacz_ak47.png,沿用
+枪械,tacz:ak74m,AK-74M 突击步枪,tacz:gun/slot/ak74m,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/ak74m.png,./images/guns/tacz_ak74m.png,新增
+枪械,tacz:aug,AUG 突击步枪,tacz:gun/slot/aug,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/aug.png,./images/guns/tacz_aug.png,沿用
+枪械,tacz:b93r,B93R 冲锋手枪,tacz:gun/slot/b93r_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/b93r_slot.png,./images/guns/tacz_b93r_slot.png,沿用
+枪械,tacz:cz75,CZ 75 自动手枪,tacz:gun/slot/cz75,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/cz75.png,./images/guns/tacz_cz75.png,沿用
+枪械,tacz:db_long,DB-4 乌萨斯,tacz:gun/slot/db_long,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/db_long.png,./images/guns/tacz_db_long.png,沿用
+枪械,tacz:db_short,DB-2 杜林人,tacz:gun/slot/db_short,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/db_short.png,./images/guns/tacz_db_short.png,沿用
+枪械,tacz:deagle,.50 沙漠之鹰,tacz:gun/slot/deagle,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/deagle.png,./images/guns/tacz_deagle.png,沿用
+枪械,tacz:deagle_golden,.357 黄金沙漠之鹰,tacz:gun/slot/deagle_golden,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/deagle_golden.png,./images/guns/tacz_deagle_golden.png,沿用
+枪械,tacz:fn_evolys,FN EVOLYS 机枪,tacz:gun/slot/fn_evolys,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/fn_evolys.png,./images/guns/tacz_fn_evolys.png,沿用
+枪械,tacz:fn_fal,FN FAL 战斗步枪,tacz:gun/slot/fn_fal,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/fn_fal.png,./images/guns/tacz_fn_fal.png,沿用
+枪械,tacz:g36k,G36K 突击步枪,tacz:gun/slot/g36k,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/g36k.png,./images/guns/tacz_g36k.png,沿用
+枪械,tacz:glock_17,格洛克 17 手枪,tacz:gun/slot/glock_17,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/glock_17.png,./images/guns/tacz_glock_17.png,沿用
+枪械,tacz:hcar,H.C.A.R “重型反突击步枪”,tacz:gun/slot/hcar,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/hcar.png,./images/guns/tacz_hcar.png,新增
+枪械,tacz:hk416d,HK-416A5 突击步枪,tacz:gun/slot/hk416a5,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/hk416a5.png,./images/guns/tacz_hk416a5.png,沿用
+枪械,tacz:hk_g3,G3 战斗步枪,tacz:gun/slot/hk_g3,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/hk_g3.png,./images/guns/tacz_hk_g3.png,沿用
+枪械,tacz:hk_mk23,MK23 进攻手枪,tacz:gun/slot/hk_mk23,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/hk_mk23.png,./images/guns/tacz_hk_mk23.png,沿用
+枪械,tacz:hk_mp5a5,MP5A5 冲锋枪,tacz:gun/slot/hk_mp5a5,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/hk_mp5a5.png,./images/guns/tacz_hk_mp5a5.png,沿用
+枪械,tacz:hk_mp7a1,MP7A1 冲锋枪,tacz:gun/slot/hk_mp7a1,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/hk_mp7a1.png,./images/guns/tacz_hk_mp7a1.png,新增
+枪械,tacz:hm50b,HM50B .50口径反器材步枪,tacz:gun/slot/hm50b,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/hm50b.png,./images/guns/tacz_hm50b.png,新增
+枪械,tacz:kar98,毛瑟 KAR98K 制式步枪,tacz:gun/slot/kar98,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/kar98.png,./images/guns/tacz_kar98.png,沿用
+枪械,tacz:lonetrail,.30-06 孤星 手炮,tacz:gun/slot/lonetrail,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/lonetrail.png,./images/guns/tacz_lonetrail.png,沿用
+枪械,tacz:m1014,M1014 战斗霰弹枪,tacz:gun/slot/m1014,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m1014.png,./images/guns/tacz_m1014.png,沿用
+枪械,tacz:m107,M107 .50口径反器材步枪,tacz:gun/slot/m107,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m107.png,./images/guns/tacz_m107.png,沿用
+枪械,tacz:m16a1,M16A1 制式步枪,tacz:gun/slot/m16a1,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m16a1.png,./images/guns/tacz_m16a1.png,沿用
+枪械,tacz:m16a4,M16A4 制式步枪,tacz:gun/slot/m16a4,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m16a4.png,./images/guns/tacz_m16a4.png,沿用
+枪械,tacz:m1866,温彻斯特 1866 杠杆步枪,tacz:gun/slot/m1866,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m1866.png,./images/guns/tacz_m1866.png,新增
+枪械,tacz:m1897,M1897 “堑壕清扫者”,tacz:gun/slot/m1897,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m1897.png,./images/guns/tacz_m1897.png,新增
+枪械,tacz:m1911,M1911 手枪,tacz:gun/slot/m1911,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m1911.png,./images/guns/tacz_m1911.png,沿用
+枪械,tacz:m249,M249 机枪,tacz:gun/slot/m249,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m249.png,./images/guns/tacz_m249.png,沿用
+枪械,tacz:m320,M320 榴弹发射器,tacz:gun/slot/m320,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m320.png,./images/guns/tacz_m320.png,沿用
+枪械,tacz:m4a1,M4A1 卡宾枪,tacz:gun/slot/m4a1,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m4a1.png,./images/guns/tacz_m4a1.png,更新
+枪械,tacz:m700,M700 狙击步枪,tacz:gun/slot/m700,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m700.png,./images/guns/tacz_m700.png,沿用
+枪械,tacz:m870,M870 霰弹枪,tacz:gun/slot/m870,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m870.png,./images/guns/tacz_m870.png,沿用
+枪械,tacz:m95,M95 .50口径反器材步枪,tacz:gun/slot/m95,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m95.png,./images/guns/tacz_m95.png,沿用
+枪械,tacz:m9a4,伯莱塔 M9A4 手枪,tacz:gun/slot/m9a4,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/m9a4.png,./images/guns/tacz_m9a4.png,沿用
+枪械,tacz:mcx_spear_lt,MCX Spear lt 突击步枪,tacz:gun/slot/mcx_spear_lt,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/mcx_spear_lt.png,./images/guns/tacz_mcx_spear_lt.png,新增
+枪械,tacz:minigun,M134 转管机枪,tacz:gun/slot/minigun,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/minigun.png,./images/guns/tacz_minigun.png,沿用
+枪械,tacz:mk14,MK14 EBR 精确射手步枪,tacz:gun/slot/mk14,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/mk14.png,./images/guns/tacz_mk14.png,沿用
+枪械,tacz:mk18,MK18 特种作战步枪,tacz:gun/slot/mk18,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/mk18.png,./images/guns/tacz_mk18.png,新增
+枪械,tacz:mrad,MRAD 狙击步枪,tacz:gun/slot/mrad,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/mrad.png,./images/guns/tacz_mrad.png,新增
+枪械,tacz:p320,P320 手枪,tacz:gun/slot/p320,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/p320.png,./images/guns/tacz_p320.png,沿用
+枪械,tacz:p90,P90 冲锋枪,tacz:gun/slot/p90,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/p90.png,./images/guns/tacz_p90.png,沿用
+枪械,tacz:pkm,PKM 通用机枪,tacz:gun/slot/pkm,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/pkm.png,./images/guns/tacz_pkm.png,新增
+枪械,tacz:qbz_191,191式 突击步枪,tacz:gun/slot/qbz_191,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/qbz_191.png,./images/guns/tacz_qbz_191.png,沿用
+枪械,tacz:qbz_95,"95式 ""长弓"" 突击步枪",tacz:gun/slot/qbz_95,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/qbz_95.png,./images/guns/tacz_qbz_95.png,沿用
+枪械,tacz:qr_24,QR-24 “原型” 突击步枪,tacz:gun/slot/qr_24,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/qr_24.png,./images/guns/tacz_qr_24.png,新增
+枪械,tacz:rhino357,.357 犀牛 左轮手枪,tacz:gun/slot/rhino357,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/rhino357.png,./images/guns/tacz_rhino357.png,沿用
+枪械,tacz:rpg7,RPG-7 火箭筒,tacz:gun/slot/rpg7,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/rpg7.png,./images/guns/tacz_rpg7.png,沿用
+枪械,tacz:rpk,RPK 轻机枪,tacz:gun/slot/rpk,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/rpk.png,./images/guns/tacz_rpk.png,沿用
+枪械,tacz:scar_h,SCAR-H 战斗步枪,tacz:gun/slot/scar_h,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/scar_h.png,./images/guns/tacz_scar_h.png,沿用
+枪械,tacz:scar_l,SCAR-L 突击步枪,tacz:gun/slot/scar_l,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/scar_l.png,./images/guns/tacz_scar_l.png,沿用
+枪械,tacz:scar_mk20,SCAR-MK20 精确射手步枪,tacz:gun/slot/scar_mk20,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/scar_mk20.png,./images/guns/tacz_scar_mk20.png,新增
+枪械,tacz:sks_tactical,SKS 战术步枪,tacz:gun/slot/sks_tactical,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/sks_tactical.png,./images/guns/tacz_sks_tactical.png,沿用
+枪械,tacz:spas_12,SPAS-12 多功能霰弹枪,tacz:gun/slot/spas_12,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/spas_12.png,./images/guns/tacz_spas_12.png,沿用
+枪械,tacz:spr15hb,SPR-15 HB “射手座” 反狙击步枪,tacz:gun/slot/spr15hb_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/spr15hb_slot.png,./images/guns/tacz_spr15hb_slot.png,沿用
+枪械,tacz:springfield1873,春田 1873 活门步枪,tacz:gun/slot/springfield1873_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/springfield1873_slot.png,./images/guns/tacz_springfield1873_slot.png,沿用
+枪械,tacz:svd,SVD 狙击步枪,tacz:gun/slot/svd,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/svd.png,./images/guns/tacz_svd.png,新增
+枪械,tacz:taurus500,"金牛座 ""狂暴猎手"" 手炮",tacz:gun/slot/taurus500,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/taurus500.png,./images/guns/tacz_taurus500.png,沿用
+枪械,tacz:taurus943,.22 943型 左轮手枪,tacz:gun/slot/taurus943,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/taurus943.png,./images/guns/tacz_taurus943.png,更新
+枪械,tacz:tec_9,TEC 9 自动手枪,tacz:gun/slot/tec_9,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/tec_9.png,./images/guns/tacz_tec_9.png,新增
+枪械,tacz:timeless50,永恒 .50 Z型,tacz:gun/slot/timeless50_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/timeless50_slot.png,./images/guns/tacz_timeless50_slot.png,沿用
+枪械,tacz:type_81,81-1式 制式步枪,tacz:gun/slot/type_81,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/type_81.png,./images/guns/tacz_type_81.png,沿用
+枪械,tacz:ump45,UMP45 冲锋枪,tacz:gun/slot/ump45,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/ump45.png,./images/guns/tacz_ump45.png,沿用
+枪械,tacz:urgi,URGI 突击步枪,tacz:gun/slot/urgi,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/urgi.png,./images/guns/tacz_urgi.png,新增
+枪械,tacz:uzi,乌兹冲锋枪,tacz:gun/slot/uzi,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/uzi.png,./images/guns/tacz_uzi.png,沿用
+枪械,tacz:vector45,维克托 冲锋枪,tacz:gun/slot/vector45,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/slot/vector45.png,./images/guns/tacz_vector45.png,沿用
+弹药,bf1:fuel,燃油,bf1:ammo/slot/fuel,overrides/tacz/bf1_default_gun/assets/bf1/textures/ammo/slot/fuel.png,./images/ammo/bf1_fuel.png,沿用
+弹药,bf1:medkit,急救包,bf1:ammo/slot/medkit,overrides/tacz/bf1_default_gun/assets/bf1/textures/ammo/slot/medkit.png,./images/ammo/bf1_medkit.png,沿用
+弹药,rebel:105ac,105mm HE 火炮支援请求,rebel:ammo/slot/105ac,overrides/tacz/rebel_default_gun/assets/rebel/textures/ammo/slot/105ac.png,./images/ammo/rebel_105ac.png,沿用
+弹药,rebel:37aphe,37mm APHE-T(曳光穿甲榴弹),rebel:ammo/slot/37aphe,overrides/tacz/rebel_default_gun/assets/rebel/textures/ammo/slot/37aphe.png,./images/ammo/rebel_37aphe.png,沿用
+弹药,suffuse:boomstickshot,Boomstickshot,suffuse:ammo/slot/boomstickshot,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/ammo/slot/boomstickshot.png,./images/ammo/suffuse_boomstickshot.png,沿用
+弹药,tacz:12g,12 号口径霰弹,tacz:ammo/slot/12g,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/12g.png,./images/ammo/tacz_12g.png,更新
+弹药,tacz:308,.308 温彻斯特 步枪弹,tacz:ammo/slot/308,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/308.png,./images/ammo/tacz_308.png,更新
+弹药,tacz:30_06,.30-06 春田 步枪弹,tacz:ammo/slot/30_06,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/30_06.png,./images/ammo/tacz_30_06.png,更新
+弹药,tacz:338,.338 拉普马格南 狙击弹,tacz:ammo/slot/338,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/338.png,./images/ammo/tacz_338.png,更新
+弹药,tacz:357mag,.357 马格南 手枪弹,tacz:ammo/slot/357mag,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/357mag.png,./images/ammo/tacz_357mag.png,更新
+弹药,tacz:40mm,40mm 榴弹,tacz:ammo/slot/40mm,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/40mm.png,./images/ammo/tacz_40mm.png,更新
+弹药,tacz:45acp,.45 ACP 手枪弹,tacz:ammo/slot/45acp,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/45acp.png,./images/ammo/tacz_45acp.png,更新
+弹药,tacz:500mag,.500 马格南 手枪弹,tacz:ammo/slot/500mag,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/500mag.png,./images/ammo/tacz_500mag.png,更新
+弹药,tacz:50ae,.50 AE 手枪弹,tacz:ammo/slot/50ae,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/50ae.png,./images/ammo/tacz_50ae.png,更新
+弹药,tacz:50bmg,.50 BMG 狙击弹,tacz:ammo/slot/50bmg,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/50bmg.png,./images/ammo/tacz_50bmg.png,更新
+弹药,tacz:556x45,5.56x45mm 步枪弹,tacz:ammo/slot/556x45,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/556x45.png,./images/ammo/tacz_556x45.png,更新
+弹药,tacz:57x28,5.7x28mm 穿甲弹,tacz:ammo/slot/57x28,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/57x28.png,./images/ammo/tacz_57x28.png,更新
+弹药,tacz:58x42,5.8x42mm 步枪弹,tacz:ammo/slot/58x42,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/58x42.png,./images/ammo/tacz_58x42.png,更新
+弹药,tacz:762x39,7.62x39mm 步枪弹,tacz:ammo/slot/762x39,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/762x39.png,./images/ammo/tacz_762x39.png,更新
+弹药,tacz:762x54,7.62x54mm 步枪弹,tacz:ammo/slot/762x54,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/762x54.png,./images/ammo/tacz_762x54.png,更新
+弹药,tacz:9mm,9mm 手枪弹,tacz:ammo/slot/9mm,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/9mm.png,./images/ammo/tacz_9mm.png,更新
+弹药,tacz:rpg_rocket,RPG-7 火箭弹,tacz:ammo/slot/rpg_rocket,overrides/tacz/tacz_default_gun/assets/tacz/textures/ammo/slot/rpg_rocket.png,./images/ammo/tacz_rpg_rocket.png,更新
+配件,bf1:ammo_mod_chauchat,轻型枪机,bf1:attachment/slot/ammo_mod_chauchat,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/ammo_mod_chauchat.png,./images/attachments/bf1_ammo_mod_chauchat.png,沿用
+配件,bf1:ammo_mod_slug,独头弹,bf1:attachment/slot/ammo_mod_slug,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/ammo_mod_slug.png,./images/attachments/bf1_ammo_mod_slug.png,沿用
+配件,bf1:bayonet_general,原厂刺刀,bf1:attachment/slot/bayonet_general,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/bayonet_general.png,./images/attachments/bf1_bayonet_general.png,沿用
+配件,bf1:grip_light_bipods,原厂轻型脚架,bf1:attachment/slot/grip_light_bipods,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/grip_light_bipods.png,./images/attachments/bf1_grip_light_bipods.png,沿用
+配件,bf1:grip_trench_bipods,原厂重型脚架,bf1:attachment/slot/grip_trench_bipods,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/grip_trench_bipods.png,./images/attachments/bf1_grip_trench_bipods.png,沿用
+配件,bf1:laser_integrated,5毫瓦 内嵌式激光指示器,bf1:attachment/slot/laser_integrated,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/laser_integrated.png,./images/attachments/bf1_laser_integrated.png,沿用
+配件,bf1:marksman_scope,PPCo 2.5-4x 光学瞄具,bf1:attachment/slot/marksman_scope,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/marksman_scope.png,./images/attachments/bf1_marksman_scope.png,沿用
+配件,bf1:oem_muzzle_choke,原厂扼流器,bf1:attachment/slot/oem_muzzle_choke,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/oem_muzzle_choke.png,./images/attachments/bf1_oem_muzzle_choke.png,沿用
+配件,bf1:raider_club,战壕奇兵棒,bf1:attachment/slot/raider_club,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/raider_club.png,./images/attachments/bf1_raider_club.png,沿用
+配件,bf1:scope_nvk_nxt,NVK-NXT 2x 复合瞄具,bf1:attachment/slot/scope_nvk_nxt,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/scope_nvk_nxt.png,./images/attachments/bf1_scope_nvk_nxt.png,沿用
+配件,bf1:sight_fusion_holo,融合全息准镜,bf1:attachment/slot/sight_fusion_holo,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/sight_fusion_holo.png,./images/attachments/bf1_sight_fusion_holo.png,沿用
+配件,bf1:sight_nydar,Nydar M47 反射式瞄具,bf1:attachment/slot/sight_nydar,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/sight_nydar.png,./images/attachments/bf1_sight_nydar.png,沿用
+配件,bf1:sight_okp8,K8 增高 全息准镜,bf1:attachment/slot/sight_okp8,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/sight_okp8.png,./images/attachments/bf1_sight_okp8.png,沿用
+配件,bf1:sight_reflector,RAF 反射式瞄具,bf1:attachment/slot/sight_reflector,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/sight_reflector.png,./images/attachments/bf1_sight_reflector.png,沿用
+配件,bf1:sniper_scope,PPCo 6-10x 光学瞄具,bf1:attachment/slot/sniper_scope,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/slot/sniper_scope.png,./images/attachments/bf1_sniper_scope.png,沿用
+配件,gucci_attachments:grip_anchorage,刀锋47握把,gucci_attachments:attachment/slot/grip_anchorage,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_anchorage.png,./images/attachments/gucci_attachments_grip_anchorage.png,沿用
+配件,gucci_attachments:grip_angled3,戴摩硬握把,gucci_attachments:attachment/slot/grip_angled3,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_angled3.png,./images/attachments/gucci_attachments_grip_angled3.png,沿用
+配件,gucci_attachments:grip_bcm,BCM 握把,gucci_attachments:attachment/slot/grip_bcm,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_bcm.png,./images/attachments/gucci_attachments_grip_bcm.png,沿用
+配件,gucci_attachments:grip_bipod1,水平两脚架,gucci_attachments:attachment/slot/grip_bipod1,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_bipod1.png,./images/attachments/gucci_attachments_grip_bipod1.png,沿用
+配件,gucci_attachments:grip_bipod2,基石两脚架,gucci_attachments:attachment/slot/grip_bipod2,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_bipod2.png,./images/attachments/gucci_attachments_grip_bipod2.png,沿用
+配件,gucci_attachments:grip_bipod_aio,两脚架V9握把,gucci_attachments:attachment/slot/grip_bipod_aio,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_bipod_aio.png,./images/attachments/gucci_attachments_grip_bipod_aio.png,沿用
+配件,gucci_attachments:grip_bojin1,弗基泰克死神56前握把,gucci_attachments:attachment/slot/grip_anchorage,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_anchorage.png,./images/attachments/gucci_attachments_grip_anchorage.png,沿用
+配件,gucci_attachments:grip_cqr,CQR 握把,gucci_attachments:attachment/slot/grip_cqr,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_cqr.png,./images/attachments/gucci_attachments_grip_cqr.png,沿用
+配件,gucci_attachments:grip_flat,水平两脚架,gucci_attachments:attachment/slot/grip_flat,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_flat.png,./images/attachments/gucci_attachments_grip_flat.png,沿用
+配件,gucci_attachments:grip_phase,相位3型 握把,gucci_attachments:attachment/slot/grip_phase,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_phase.png,./images/attachments/gucci_attachments_grip_phase.png,沿用
+配件,gucci_attachments:grip_rk1_b25u,RK-1斜握把,gucci_attachments:attachment/slot/grip_rk1_b25u,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_rk1_b25u.png,./images/attachments/gucci_attachments_grip_rk1_b25u.png,沿用
+配件,gucci_attachments:grip_rk2,RK-2 握把,gucci_attachments:attachment/slot/grip_rk2,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_rk2.png,./images/attachments/gucci_attachments_grip_rk2.png,沿用
+配件,gucci_attachments:grip_rk6,RK-6 握把,gucci_attachments:attachment/slot/grip_rk6,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_rk6.png,./images/attachments/gucci_attachments_grip_rk6.png,沿用
+配件,gucci_attachments:grip_td,TD 握把,gucci_attachments:attachment/slot/grip_td,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_td.png,./images/attachments/gucci_attachments_grip_td.png,沿用
+配件,gucci_attachments:grip_vert1,默克前握把,gucci_attachments:attachment/slot/grip_vert1,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_vert1.png,./images/attachments/gucci_attachments_grip_vert1.png,沿用
+配件,gucci_attachments:grip_vert2,特战前握把,gucci_attachments:attachment/slot/grip_vert2,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_vert2.png,./images/attachments/gucci_attachments_grip_vert2.png,沿用
+配件,gucci_attachments:grip_vert3,伏尔特战术粉碎者握把,gucci_attachments:attachment/slot/grip_vert3,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_vert3.png,./images/attachments/gucci_attachments_grip_vert3.png,沿用
+配件,gucci_attachments:grip_vert6,艾斯迪特烈火握把,gucci_attachments:attachment/slot/grip_vert6,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/grip_vert6.png,./images/attachments/gucci_attachments_grip_vert6.png,沿用
+配件,gucci_attachments:muzzle_b_claun50,RF克劳恩50 制退器,gucci_attachments:attachment/slot/muzzle_b_claun50,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_b_claun50.png,./images/attachments/gucci_attachments_muzzle_b_claun50.png,沿用
+配件,gucci_attachments:muzzle_b_estein290,埃斯坦-290 制退器,gucci_attachments:attachment/slot/muzzle_b_estein290,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_b_estein290.png,./images/attachments/gucci_attachments_muzzle_b_estein290.png,沿用
+配件,gucci_attachments:muzzle_b_fjx,FJX支点精英 制退器,gucci_attachments:attachment/slot/muzzle_b_fjx,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_b_fjx.png,./images/attachments/gucci_attachments_muzzle_b_fjx.png,沿用
+配件,gucci_attachments:muzzle_b_komodo,科莫多重型 制退器,gucci_attachments:attachment/slot/muzzle_b_komodo,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_b_komodo.png,./images/attachments/gucci_attachments_muzzle_b_komodo.png,沿用
+配件,gucci_attachments:muzzle_fr_coors2,科沃斯2代 消焰器,gucci_attachments:attachment/slot/muzzle_fr_coors2,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_fr_coors2.png,./images/attachments/gucci_attachments_muzzle_fr_coors2.png,沿用
+配件,gucci_attachments:muzzle_fr_kx30,暗色KX30 消焰器,gucci_attachments:attachment/slot/muzzle_fr_kx30,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_fr_kx30.png,./images/attachments/gucci_attachments_muzzle_fr_kx30.png,沿用
+配件,gucci_attachments:muzzle_fr_wolf,沃尔夫大型 消焰器,gucci_attachments:attachment/slot/muzzle_fr_wolf,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_fr_wolf.png,./images/attachments/gucci_attachments_muzzle_fr_wolf.png,沿用
+配件,gucci_attachments:muzzle_kraken,"""克拉肯"" 制退器",gucci_attachments:attachment/slot/muzzle_kraken,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_kraken.png,./images/attachments/gucci_attachments_muzzle_kraken.png,沿用
+配件,gucci_attachments:muzzle_pws,PWS 缓和器,gucci_attachments:attachment/slot/muzzle_pws,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_pws.png,./images/attachments/gucci_attachments_muzzle_pws.png,沿用
+配件,gucci_attachments:muzzle_s_fd197,Muzzle s fd197,gucci_attachments:attachment/slot/muzzle_s_fd197,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_s_fd197.png,./images/attachments/gucci_attachments_muzzle_s_fd197.png,沿用
+配件,gucci_attachments:muzzle_s_fss5,FSS隐秘5型 消音器,gucci_attachments:attachment/slot/muzzle_s_fss5,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_s_fss5.png,./images/attachments/gucci_attachments_muzzle_s_fss5.png,沿用
+配件,gucci_attachments:muzzle_s_gogol9,高格9一体式 消音器,gucci_attachments:attachment/slot/muzzle_s_gogol9,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_s_gogol9.png,./images/attachments/gucci_attachments_muzzle_s_gogol9.png,沿用
+配件,gucci_attachments:muzzle_s_gsx,艾克兰GS-X 消音器,gucci_attachments:attachment/slot/muzzle_s_gsx,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_s_gsx.png,./images/attachments/gucci_attachments_muzzle_s_gsx.png,沿用
+配件,gucci_attachments:muzzle_s_osprey,Muzzle s osprey,gucci_attachments:attachment/slot/muzzle_s_osprey,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_s_osprey.png,./images/attachments/gucci_attachments_muzzle_s_osprey.png,沿用
+配件,gucci_attachments:muzzle_s_widemouth,3DP宽口 消音器,gucci_attachments:attachment/slot/muzzle_s_widemouth,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_s_widemouth.png,./images/attachments/gucci_attachments_muzzle_s_widemouth.png,沿用
+配件,gucci_attachments:muzzle_s_z60,Z60 消音器,gucci_attachments:attachment/slot/muzzle_s_z60,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/muzzle_s_z60.png,./images/attachments/gucci_attachments_muzzle_s_z60.png,沿用
+配件,gucci_attachments:scope_bojin1,JAK无框瞄具,gucci_attachments:attachment/slot/scope_bojin1,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/scope_bojin1.png,./images/attachments/gucci_attachments_scope_bojin1.png,沿用
+配件,gucci_attachments:scope_karrina,"""卡瑞娜"" 速瞄",gucci_attachments:attachment/slot/scope_karrina,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/scope_karrina.png,./images/attachments/gucci_attachments_scope_karrina.png,沿用
+配件,gucci_attachments:sight_hco,HCO 全息瞄准镜,gucci_attachments:attachment/slot/sight_hco,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/sight_hco.png,./images/attachments/gucci_attachments_sight_hco.png,沿用
+配件,gucci_attachments:sight_olight_red_dot,傲雷 红点瞄准镜,gucci_attachments:attachment/slot/sight_olight_red_dot,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/sight_olight_red_dot.png,./images/attachments/gucci_attachments_sight_olight_red_dot.png,沿用
+配件,gucci_attachments:stock_ar1,沃尔夫标准枪托,gucci_attachments:attachment/slot/stock_ar1,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/stock_ar1.png,./images/attachments/gucci_attachments_stock_ar1.png,沿用
+配件,gucci_attachments:stock_ar2,暗色KP80战术枪托,gucci_attachments:attachment/slot/stock_ar2,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/stock_ar2.png,./images/attachments/gucci_attachments_stock_ar2.png,沿用
+配件,gucci_attachments:stock_ar3,掠劫8型战术枪托,gucci_attachments:attachment/slot/stock_ar3,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/stock_ar3.png,./images/attachments/gucci_attachments_stock_ar3.png,沿用
+配件,gucci_attachments:stock_bojin1,铂金I型高精度枪托,gucci_attachments:attachment/slot/stock_bojin1,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/stock_bojin1.png,./images/attachments/gucci_attachments_stock_bojin1.png,沿用
+配件,gucci_attachments:stock_heavy1,欧特6高精度枪托,gucci_attachments:attachment/slot/stock_heavy1,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/stock_heavy1.png,./images/attachments/gucci_attachments_stock_heavy1.png,沿用
+配件,gucci_attachments:stock_heavy2,科利欧精确标准枪托,gucci_attachments:attachment/slot/stock_heavy2,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/stock_heavy2.png,./images/attachments/gucci_attachments_stock_heavy2.png,沿用
+配件,gucci_attachments:stock_light1,泰普斯P80强袭枪托,gucci_attachments:attachment/slot/stock_light1,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/stock_light1.png,./images/attachments/gucci_attachments_stock_light1.png,沿用
+配件,gucci_attachments:stock_light2,派普兰精英轻型枪托,gucci_attachments:attachment/slot/stock_light2,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/stock_light2.png,./images/attachments/gucci_attachments_stock_light2.png,沿用
+配件,gucci_attachments:stock_light3,戴摩精英枪托,gucci_attachments:attachment/slot/stock_light3,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/stock_light3.png,./images/attachments/gucci_attachments_stock_light3.png,沿用
+配件,gucci_attachments:stock_precise,精确射手枪托,gucci_attachments:attachment/slot/stock_precise,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/slot/stock_precise.png,./images/attachments/gucci_attachments_stock_precise.png,沿用
+配件,rebel:bayonet_macd1,MACD1 刺刀,rebel:attachment/slot/bayonet_macd1,overrides/tacz/rebel_default_gun/assets/rebel/textures/attachment/slot/bayonet_macd1.png,./images/attachments/rebel_bayonet_macd1.png,沿用
+配件,rebel:rs1_axe,Rs1轻型改 专用手斧,rebel:attachment/slot/rs1_axe,overrides/tacz/rebel_default_gun/assets/rebel/textures/attachment/slot/rs1_axe.png,./images/attachments/rebel_rs1_axe.png,沿用
+配件,rebel:scope_70s,70s 坦克炮镜,rebel:attachment/slot/scope_70s,overrides/tacz/rebel_default_gun/assets/rebel/textures/attachment/slot/scope_70s.png,./images/attachments/rebel_scope_70s.png,沿用
+配件,rebel:stock_sp,Hsp/Lss通用 轻量化枪托,rebel:attachment/slot/stock_sp,overrides/tacz/rebel_default_gun/assets/rebel/textures/attachment/slot/stock_sp.png,./images/attachments/rebel_stock_sp.png,沿用
+配件,rebel:stock_spa,Lss专用枪托,rebel:attachment/slot/stock_spa,overrides/tacz/rebel_default_gun/assets/rebel/textures/attachment/slot/stock_spa.png,./images/attachments/rebel_stock_spa.png,沿用
+配件,suffuse:grip_flashlight,CAG Gangster 握把,suffuse:attachment/slot/grip_flashlight,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/grip_flashlight.png,./images/attachments/suffuse_grip_flashlight.png,沿用
+配件,suffuse:grip_m203,M203 下挂垂直前握把,suffuse:attachment/slot/grip_m203,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/grip_m203.png,./images/attachments/suffuse_grip_m203.png,沿用
+配件,suffuse:grip_td,TD 快拆握把 沙色款,suffuse:attachment/slot/grip_td,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/grip_td.png,./images/attachments/suffuse_grip_td.png,沿用
+配件,suffuse:grip_td_black,TD 快拆握把 黑色款,suffuse:attachment/slot/grip_td_black,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/grip_td_black.png,./images/attachments/suffuse_grip_td_black.png,沿用
+配件,suffuse:grip_td_blue_grey,TD 快拆握把 灰蓝色款,suffuse:attachment/slot/grip_td_blue_grey,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/grip_td_blue_grey.png,./images/attachments/suffuse_grip_td_blue_grey.png,沿用
+配件,suffuse:grip_td_green,TD 快拆握把 绿色款,suffuse:attachment/slot/grip_td_green,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/grip_td_green.png,./images/attachments/suffuse_grip_td_green.png,沿用
+配件,suffuse:laser_an_peq_2a,AN/PEQ-2 战术镭射,suffuse:attachment/slot/laser_an_peq_2a,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/laser_an_peq_2a.png,./images/attachments/suffuse_laser_an_peq_2a.png,沿用
+配件,suffuse:laser_dbala2,DBAL-A2 战术镭射,suffuse:attachment/slot/laser_dbala2,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/laser_dbala2.png,./images/attachments/suffuse_laser_dbala2.png,沿用
+配件,suffuse:laser_pistol,手枪式紧凑镭射,suffuse:attachment/slot/pistollaser,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/pistollaser.png,./images/attachments/suffuse_pistollaser.png,沿用
+配件,suffuse:m7_silencer,M7 消音器,suffuse:attachment/slot/m7_silencer,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/m7_silencer.png,./images/attachments/suffuse_m7_silencer.png,沿用
+配件,suffuse:pistollaser,手枪式紧凑镭射,suffuse:attachment/slot/pistollaser,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/pistollaser.png,./images/attachments/suffuse_pistollaser.png,沿用
+配件,suffuse:rm277_silencer,RM277 消音器,suffuse:attachment/slot/rm277_silencer,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/rm277_silencer.png,./images/attachments/suffuse_rm277_silencer.png,沿用
+配件,suffuse:scope_compm4,Aimpoint CompM4 红点瞄准镜,suffuse:attachment/slot/scope_compm4,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/scope_compm4.png,./images/attachments/suffuse_scope_compm4.png,沿用
+配件,suffuse:scope_ks23m,PU 短型光学瞄具,suffuse:attachment/slot/scope_ks23m,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/scope_ks23m.png,./images/attachments/suffuse_scope_ks23m.png,沿用
+配件,suffuse:scope_pf98a,PF-98A 固定式瞄具,suffuse:attachment/slot/scope_pf98a,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/scope_pf98a.png,,缺少独立图标，保留默认占位
+配件,suffuse:scope_qlu11s,QLU-11 光电瞄具,suffuse:attachment/slot/scope_qlu11s,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/scope_qlu11s.png,./images/attachments/suffuse_scope_qlu11s.png,沿用
+配件,suffuse:scope_sig_tango_msr_1_6,SIG TANGO 1-6 速瞄具,suffuse:attachment/slot/scope_sig_tango_msr_1_6,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/scope_sig_tango_msr_1_6.png,./images/attachments/suffuse_scope_sig_tango_msr_1_6.png,沿用
+配件,suffuse:sight_cobra_ekp_818,EKP-8-18 反射式瞄具,suffuse:attachment/slot/sight_cobra_ekp_818,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/sight_cobra_ekp_818.png,./images/attachments/suffuse_sight_cobra_ekp_818.png,沿用
+配件,suffuse:sight_dbala2,DBAL-A2 战术镭射,suffuse:attachment/slot/laser_dbala2,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/laser_dbala2.png,./images/attachments/suffuse_laser_dbala2.png,沿用
+配件,suffuse:stock_bcm_mod2_sopmod,BCM MOD2 SOPMOD 战术枪托,suffuse:attachment/slot/stock_bcm_mod2_sopmod,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/stock_bcm_mod2_sopmod.png,./images/attachments/suffuse_stock_bcm_mod2_sopmod.png,沿用
+配件,suffuse:stock_colt,Colt M4标准式 战术枪托,suffuse:attachment/slot/stock_colt,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/stock_colt.png,./images/attachments/suffuse_stock_colt.png,沿用
+配件,suffuse:stock_colt_plus,Colt M4增厚托垫型 战术枪托,suffuse:attachment/slot/stock_colt_plus,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/stock_colt_plus.png,./images/attachments/suffuse_stock_colt_plus.png,沿用
+配件,suffuse:stock_elf_ultralight,ELF 轻型枪托,suffuse:attachment/slot/stock_elf_ultralight,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/stock_elf_ultralight.png,./images/attachments/suffuse_stock_elf_ultralight.png,沿用
+配件,suffuse:stock_n4,Magpul MOE-SL-K 战术枪托,suffuse:attachment/slot/stock_n4,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/stock_n4.png,./images/attachments/suffuse_stock_n4.png,沿用
+配件,suffuse:stock_sig_black,SIG 战术枪托 黑色款,suffuse:attachment/slot/stock_sig_black,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/stock_sig_black.png,./images/attachments/suffuse_stock_sig_black.png,沿用
+配件,suffuse:stock_sig_blue_grey,SIG 战术枪托 灰蓝色款,suffuse:attachment/slot/stock_sig_blue_grey,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/stock_sig_blue_grey.png,./images/attachments/suffuse_stock_sig_blue_grey.png,沿用
+配件,suffuse:stock_sig_desert,SIG 战术枪托 沙色款,suffuse:attachment/slot/stock_sig_desert,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/stock_sig_desert.png,./images/attachments/suffuse_stock_sig_desert.png,沿用
+配件,suffuse:stock_vltor_emod_black,VLTOR E-MOD 增强型 模块化枪托 黑色款,suffuse:attachment/slot/stock_vltor_emod_black,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/stock_vltor_emod_black.png,./images/attachments/suffuse_stock_vltor_emod_black.png,沿用
+配件,suffuse:stock_vltor_emod_desert,VLTOR E-MOD 增强型 模块化枪托 沙色款,suffuse:attachment/slot/stock_vltor_emod_desert,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/stock_vltor_emod_desert.png,./images/attachments/suffuse_stock_vltor_emod_desert.png,沿用
+配件,suffuse:stock_vltor_emod_green,VLTOR E-MOD 增强型 模块化枪托 绿色款,suffuse:attachment/slot/stock_vltor_emod_green,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/slot/stock_vltor_emod_green.png,./images/attachments/suffuse_stock_vltor_emod_green.png,沿用
+配件,tacz:ammo_mod_fmj,全金属被甲弹,tacz:attachment/slot/ammo_mod_fmj,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/ammo_mod_fmj.png,./images/attachments/tacz_ammo_mod_fmj.png,更新
+配件,tacz:ammo_mod_he,高爆弹,tacz:attachment/slot/ammo_mod_he,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/ammo_mod_he.png,./images/attachments/tacz_ammo_mod_he.png,更新
+配件,tacz:ammo_mod_hp,空尖弹,tacz:attachment/slot/ammo_mod_hp,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/ammo_mod_hp.png,./images/attachments/tacz_ammo_mod_hp.png,更新
+配件,tacz:ammo_mod_i,燃烧弹,tacz:attachment/slot/ammo_mod_i,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/ammo_mod_i.png,./images/attachments/tacz_ammo_mod_i.png,更新
+配件,tacz:ammo_mod_overpressure_recoil,超压反冲弹,tacz:attachment/slot/ammo_mod_overpressure_recoil,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/ammo_mod_overpressure_recoil.png,./images/attachments/tacz_ammo_mod_overpressure_recoil.png,新增
+配件,tacz:ammo_mod_slug,独头弹,tacz:attachment/slot/ammo_mod_slug,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/ammo_mod_slug.png,./images/attachments/tacz_ammo_mod_slug.png,更新
+配件,tacz:bayonet_6h3,6H3 刺刀,tacz:attachment/slot/bayonet_6h3,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/bayonet_6h3.png,./images/attachments/tacz_bayonet_6h3.png,沿用
+配件,tacz:bayonet_m9,M9 刺刀,tacz:attachment/slot/bayonet_m9,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/bayonet_m9.png,./images/attachments/tacz_bayonet_m9.png,沿用
+配件,tacz:deagle_golden_long_barrel,.357 黄金沙漠之鹰加长枪管,tacz:attachment/slot/deagle_golden_long_barrel,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/deagle_golden_long_barrel.png,./images/attachments/tacz_deagle_golden_long_barrel.png,沿用
+配件,tacz:extended_mag_1,重型弹药扩容弹匣,tacz:attachment/slot/extended_mag_1,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/extended_mag_1.png,./images/attachments/tacz_extended_mag_1.png,更新
+配件,tacz:extended_mag_2,重型弹药扩容弹匣,tacz:attachment/slot/extended_mag_2,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/extended_mag_2.png,./images/attachments/tacz_extended_mag_2.png,更新
+配件,tacz:extended_mag_3,重型弹药扩容弹匣,tacz:attachment/slot/extended_mag_3,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/extended_mag_3.png,./images/attachments/tacz_extended_mag_3.png,更新
+配件,tacz:grip_cobra,SI 三角斜角握把,tacz:attachment/slot/grip_cobra,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_cobra.png,./images/attachments/tacz_grip_cobra.png,沿用
+配件,tacz:grip_cqr,CQR 战术握把,tacz:attachment/slot/grip_cqr,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_cqr.png,./images/attachments/tacz_grip_cqr.png,沿用
+配件,tacz:grip_magpul_afg,Magpul AFG 斜角握把,tacz:attachment/slot/grip_magpul_afg,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_magpul_afg.png,./images/attachments/tacz_grip_magpul_afg.png,新增
+配件,tacz:grip_magpul_afg_2,塔伦 AFG2 斜角握把,tacz:attachment/slot/grip_magpul_afg_2,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_magpul_afg_2.png,./images/attachments/tacz_grip_magpul_afg_2.png,更新
+配件,tacz:grip_osovets_black,P-2 战术垂直握把,tacz:attachment/slot/grip_osovets_black,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_osovets_black.png,./images/attachments/tacz_grip_osovets_black.png,沿用
+配件,tacz:grip_rk0,RK-0 垂直握把,tacz:attachment/slot/grip_rk0,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_rk0.png,./images/attachments/tacz_grip_rk0.png,沿用
+配件,tacz:grip_rk1_b25u,RK-1 斜握把,tacz:attachment/slot/grip_rk1_b25u,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_rk1_b25u.png,./images/attachments/tacz_grip_rk1_b25u.png,沿用
+配件,tacz:grip_rk6,RK-6 轻型阻手,tacz:attachment/slot/grip_rk6,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_rk6.png,./images/attachments/tacz_grip_rk6.png,沿用
+配件,tacz:grip_se_5,SE-5 斜握把,tacz:attachment/slot/grip_se_5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_se_5.png,./images/attachments/tacz_grip_se_5.png,沿用
+配件,tacz:grip_td,TD 骷髅斜握把,tacz:attachment/slot/grip_td,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_td.png,./images/attachments/tacz_grip_td.png,沿用
+配件,tacz:grip_troy,TROY 模块化斜角握把,tacz:attachment/slot/grip_troy,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_troy.png,./images/attachments/tacz_grip_troy.png,新增
+配件,tacz:grip_vertical_military,名驹 军用制式握把,tacz:attachment/slot/grip_vertical_military,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_vertical_military.png,./images/attachments/tacz_grip_vertical_military.png,沿用
+配件,tacz:grip_vertical_ranger,科赫 游骑兵重型握把,tacz:attachment/slot/grip_vertical_ranger,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_vertical_ranger.png,./images/attachments/tacz_grip_vertical_ranger.png,沿用
+配件,tacz:grip_vertical_talon,塔伦 SG2 前握把,tacz:attachment/slot/grip_vertical_talon,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_vertical_talon.png,./images/attachments/tacz_grip_vertical_talon.png,沿用
+配件,tacz:laser_compact,米利泰克 小型激光指示器,tacz:attachment/slot/laser_compact_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/laser_compact_slot.png,./images/attachments/tacz_laser_compact_slot.png,沿用
+配件,tacz:laser_lopro,低姿战术激光指示器,tacz:attachment/slot/laser_lopro_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/laser_lopro_slot.png,./images/attachments/tacz_laser_lopro_slot.png,沿用
+配件,tacz:laser_ngal,NGAL 激光指示器,tacz:attachment/slot/laser_ngal,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/laser_ngal.png,./images/attachments/tacz_laser_ngal.png,新增
+配件,tacz:laser_nightstick,夜槌 便携式激光指示器,tacz:attachment/slot/laser_nightstick_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/laser_nightstick_slot.png,./images/attachments/tacz_laser_nightstick_slot.png,沿用
+配件,tacz:laser_peq15,Laser peq15,tacz:attachment/slot/grip_td,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_td.png,./images/attachments/tacz_grip_td.png,沿用
+配件,tacz:laser_peq6,PEQ6 集成激光瞄准模块,tacz:attachment/slot/laser_peq6,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/laser_peq6.png,./images/attachments/tacz_laser_peq6.png,沿用
+配件,tacz:light_extended_mag_1,轻型弹药扩容弹匣,tacz:attachment/slot/light_extended_mag_1,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/light_extended_mag_1.png,./images/attachments/tacz_light_extended_mag_1.png,更新
+配件,tacz:light_extended_mag_2,轻型弹药扩容弹匣,tacz:attachment/slot/light_extended_mag_2,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/light_extended_mag_2.png,./images/attachments/tacz_light_extended_mag_2.png,更新
+配件,tacz:light_extended_mag_3,轻型弹药扩容弹匣,tacz:attachment/slot/light_extended_mag_3,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/light_extended_mag_3.png,./images/attachments/tacz_light_extended_mag_3.png,更新
+配件,tacz:muzzle_brake_cthulhu,克苏鲁 K7 制退器,tacz:attachment/slot/muzzle_brake_cthulhu,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_brake_cthulhu.png,./images/attachments/tacz_muzzle_brake_cthulhu.png,沿用
+配件,tacz:muzzle_brake_cyclone_d2,气旋 D2 枪口制退器,tacz:attachment/slot/muzzle_brake_cyclone_d2,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_brake_cyclone_d2.png,./images/attachments/tacz_muzzle_brake_cyclone_d2.png,沿用
+配件,tacz:muzzle_brake_mastiff_sg,獒犬 制退器,tacz:attachment/slot/muzzle_brake_mastiff_sg,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_brake_mastiff_sg.png,./images/attachments/tacz_muzzle_brake_mastiff_sg.png,沿用
+配件,tacz:muzzle_brake_pioneer,先锋 A3 制退器,tacz:attachment/slot/muzzle_brake_pioneer,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_brake_pioneer.png,./images/attachments/tacz_muzzle_brake_pioneer.png,沿用
+配件,tacz:muzzle_brake_timeless50,永恒 .50口径制退器,tacz:attachment/slot/muzzle_brake_timeless50_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_brake_timeless50_slot.png,./images/attachments/tacz_muzzle_brake_timeless50_slot.png,沿用
+配件,tacz:muzzle_brake_trex,霸王龙 重型制退器,tacz:attachment/slot/muzzle_brake_trex,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_brake_trex.png,./images/attachments/tacz_muzzle_brake_trex.png,沿用
+配件,tacz:muzzle_choke_sg,扼流器,tacz:attachment/slot/muzzle_choke_sg,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_choke_sg.png,./images/attachments/tacz_muzzle_choke_sg.png,沿用
+配件,tacz:muzzle_compensator_trident,风暴 三叉戟 枪口补偿器,tacz:attachment/slot/muzzle_compensator_trident,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_compensator_trident.png,./images/attachments/tacz_muzzle_compensator_trident.png,沿用
+配件,tacz:muzzle_silencer_knight_qd,骑士快拆消音器,tacz:attachment/slot/muzzle_silencer_knight_qd,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_silencer_knight_qd.png,./images/attachments/tacz_muzzle_silencer_knight_qd.png,沿用
+配件,tacz:muzzle_silencer_mirage,幻象 手枪消音器,tacz:attachment/slot/muzzle_silencer_mirage,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_silencer_mirage.png,./images/attachments/tacz_muzzle_silencer_mirage.png,沿用
+配件,tacz:muzzle_silencer_phantom_s1,幽影 S1 消音器,tacz:attachment/slot/muzzle_silencer_phantom_s1,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_silencer_phantom_s1.png,./images/attachments/tacz_muzzle_silencer_phantom_s1.png,沿用
+配件,tacz:muzzle_silencer_ptilopsis,"PO-2 ""白面鸮"" 手枪消音器",tacz:attachment/slot/muzzle_silencer_ptilopsis,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_silencer_ptilopsis.png,./images/attachments/tacz_muzzle_silencer_ptilopsis.png,沿用
+配件,tacz:muzzle_silencer_sg,12号口径消音器,tacz:attachment/slot/muzzle_silencer_sg,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_silencer_sg.png,./images/attachments/tacz_muzzle_silencer_sg.png,沿用
+配件,tacz:muzzle_silencer_socom_rc1,圣焰 RC1 特种作战快拆消音器,tacz:attachment/slot/muzzle_silencer_socom_rc1,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_silencer_socom_rc1.png,./images/attachments/tacz_muzzle_silencer_socom_rc1.png,新增
+配件,tacz:muzzle_silencer_ursus,乌萨斯制式消音器,tacz:attachment/slot/muzzle_silencer_ursus,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_silencer_ursus.png,./images/attachments/tacz_muzzle_silencer_ursus.png,沿用
+配件,tacz:muzzle_silencer_vulture,秃鹫.50口径消音器,tacz:attachment/slot/muzzle_silencer_vulture,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_silencer_vulture.png,./images/attachments/tacz_muzzle_silencer_vulture.png,沿用
+配件,tacz:muzzle_silencer_wraith,幽灵 手枪消音器,tacz:attachment/slot/muzzle_silencer_wraith,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_silencer_wraith.png,./images/attachments/tacz_muzzle_silencer_wraith.png,沿用
+配件,tacz:oem_barrel_cannon,原厂炮兵枪管,tacz:attachment/slot/oem_barrel_cannon,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_barrel_cannon.png,./images/attachments/tacz_oem_barrel_cannon.png,新增
+配件,tacz:oem_grip_cover,原厂护木片2,tacz:attachment/slot/oem_grip_cover,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_grip_cover.png,./images/attachments/tacz_oem_grip_cover.png,新增
+配件,tacz:oem_m16a1_handguard_a2,突击护木,tacz:attachment/slot/oem_handguard_assault,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_handguard_assault.png,./images/attachments/tacz_oem_handguard_assault.png,新增
+配件,tacz:oem_m1897_bayonet,M1897 原厂刺刀,tacz:attachment/slot/oem_m1897_bayonet,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_m1897_bayonet.png,./images/attachments/tacz_oem_m1897_bayonet.png,新增
+配件,tacz:oem_side_cover,原厂护木片1,tacz:attachment/slot/oem_side_cover,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_side_cover.png,./images/attachments/tacz_oem_side_cover.png,新增
+配件,tacz:oem_sight_1,原厂战术机瞄,tacz:attachment/slot/oem_sight_1,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_sight_1.png,./images/attachments/tacz_oem_sight_1.png,新增
+配件,tacz:oem_sight_2,原厂格斗机瞄,tacz:attachment/slot/oem_sight_2,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_sight_2.png,./images/attachments/tacz_oem_sight_2.png,新增
+配件,tacz:oem_sight_aug,AUG 原厂机瞄,tacz:attachment/slot/oem_sight_aug,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_sight_aug.png,./images/attachments/tacz_oem_sight_aug.png,新增
+配件,tacz:oem_sight_hk,原厂HK机瞄,tacz:attachment/slot/oem_sight_hk,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_sight_hk.png,./images/attachments/tacz_oem_sight_hk.png,新增
+配件,tacz:oem_stock_heavy,原厂重型枪托,tacz:attachment/slot/oem_stock_heavy,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_stock_heavy.png,./images/attachments/tacz_oem_stock_heavy.png,更新
+配件,tacz:oem_stock_light,原厂轻型枪托,tacz:attachment/slot/oem_stock_light,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_stock_light.png,./images/attachments/tacz_oem_stock_light.png,更新
+配件,tacz:oem_stock_removed,移除原厂枪托,tacz:attachment/slot/oem_stock_removed,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_stock_removed.png,./images/attachments/tacz_oem_stock_removed.png,新增
+配件,tacz:oem_stock_tactical,原厂战术枪托,tacz:attachment/slot/oem_stock_tactical,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_stock_tactical.png,./images/attachments/tacz_oem_stock_tactical.png,更新
+配件,tacz:oem_stock_unfolded,原厂展开枪托,tacz:attachment/slot/oem_stock_unfolded,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_stock_unfolded.png,./images/attachments/tacz_oem_stock_unfolded.png,新增
+配件,tacz:scope_1866_4x,老式 温彻斯特神射手瞄具,tacz:attachment/slot/scope_1866_4x_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_1866_4x_slot.png,./images/attachments/tacz_scope_1866_4x_slot.png,新增
+配件,tacz:scope_1873_6x,老式 春田神射手瞄具,tacz:attachment/slot/scope_1873_6x_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_1873_6x_slot.png,./images/attachments/tacz_scope_1873_6x_slot.png,沿用
+配件,tacz:scope_98k,毛瑟 4x 光学瞄具,tacz:attachment/slot/scope_98k,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_98k.png,./images/attachments/tacz_scope_98k.png,沿用
+配件,tacz:scope_acog_ta31,TA31 2x 先进战斗光学瞄具,tacz:attachment/slot/scope_acog_ta31,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_acog_ta31.png,./images/attachments/tacz_scope_acog_ta31.png,更新
+配件,tacz:scope_amg_10,旋涡 AMG 10 组合式光学瞄具,tacz:attachment/slot/scope_amg_10,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_amg_10.png,./images/attachments/tacz_scope_amg_10.png,新增
+配件,tacz:scope_aug_default,AUG 内置瞄具,tacz:attachment/slot/scope_aug_default,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_aug_default.png,./images/attachments/tacz_scope_aug_default.png,沿用
+配件,tacz:scope_c79,C79 重型光学瞄具,tacz:attachment/slot/scope_c79,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_c79.png,./images/attachments/tacz_scope_c79.png,新增
+配件,tacz:scope_contender,竞技者 4x 光学瞄具,tacz:attachment/slot/scope_contender_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_contender_slot.png,./images/attachments/tacz_scope_contender_slot.png,沿用
+配件,tacz:scope_elcan_4x,埃尔坎 4x 光学瞄具,tacz:attachment/slot/scope_elcan_4x,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_elcan_4x.png,./images/attachments/tacz_scope_elcan_4x.png,沿用
+配件,tacz:scope_hamr,HAMR 3x 组合式光学瞄具,tacz:attachment/slot/scope_hamr_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_hamr_slot.png,./images/attachments/tacz_scope_hamr_slot.png,沿用
+配件,tacz:scope_lpvo_1_6,LPVO 1-6倍瞄具,tacz:attachment/slot/scope_lpvo_1_6,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_lpvo_1_6.png,./images/attachments/tacz_scope_lpvo_1_6.png,沿用
+配件,tacz:scope_mk4ert,Mark 4 ER/T 8x 光学瞄具,tacz:attachment/slot/scope_mk4ert,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_mk4ert.png,./images/attachments/tacz_scope_mk4ert.png,新增
+配件,tacz:scope_mk5hd,Mark 5 HD 5-25x 组合式光学瞄具,tacz:attachment/slot/scope_mk5hd_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_mk5hd_slot.png,./images/attachments/tacz_scope_mk5hd_slot.png,沿用
+配件,tacz:scope_pso_1,PSO-1 光学瞄具,tacz:attachment/slot/scope_pso_1,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_pso_1.png,./images/attachments/tacz_scope_pso_1.png,新增
+配件,tacz:scope_qmk152,QMK-152 3x 白光瞄准镜,tacz:attachment/slot/scope_qmk152,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_qmk152.png,./images/attachments/tacz_scope_qmk152.png,沿用
+配件,tacz:scope_reap_ir,REAP-IR 2-4x 热成像瞄具,tacz:attachment/slot/scope_reap_ir,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_reap_ir.png,./images/attachments/tacz_scope_reap_ir.png,新增
+配件,tacz:scope_retro_2x,"3x 光学瞄具""复古""",tacz:attachment/slot/scope_retro_2x,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_retro_2x.png,./images/attachments/tacz_scope_retro_2x.png,沿用
+配件,tacz:scope_standard_8x,斥候 4-10x 光学瞄具,tacz:attachment/slot/scope_scout_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_scout_slot.png,./images/attachments/tacz_scope_scout_slot.png,沿用
+配件,tacz:scope_vudu,巫毒 1-6x 组合式精确瞄具,tacz:attachment/slot/scope_vudu,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_vudu.png,./images/attachments/tacz_scope_vudu.png,沿用
+配件,tacz:scope_xl50,脉冲星 XL50 6-10x 热成像瞄具,tacz:attachment/slot/scope_xl50,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_xl50.png,./images/attachments/tacz_scope_xl50.png,新增
+配件,tacz:scope_xm157,XM157 4-8x 火控瞄具,tacz:attachment/slot/scope_xm157_slot,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_xm157_slot.png,./images/attachments/tacz_scope_xm157_slot.png,新增
+配件,tacz:shotgun_extended_mag_1,霰弹弹药扩容弹匣,tacz:attachment/slot/shotgun_extended_mag_1,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/shotgun_extended_mag_1.png,./images/attachments/tacz_shotgun_extended_mag_1.png,更新
+配件,tacz:shotgun_extended_mag_2,霰弹弹药扩容弹匣,tacz:attachment/slot/shotgun_extended_mag_2,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/shotgun_extended_mag_2.png,./images/attachments/tacz_shotgun_extended_mag_2.png,更新
+配件,tacz:shotgun_extended_mag_3,霰弹弹药扩容弹匣,tacz:attachment/slot/shotgun_extended_mag_3,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/shotgun_extended_mag_3.png,./images/attachments/tacz_shotgun_extended_mag_3.png,更新
+配件,tacz:sight_1p87,1P87 反射式瞄具,tacz:attachment/slot/sight_1p87,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_1p87.png,./images/attachments/tacz_sight_1p87.png,新增
+配件,tacz:sight_552,EOTECH 552全息瞄具,tacz:attachment/slot/sight_552,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_552.png,./images/attachments/tacz_sight_552.png,更新
+配件,tacz:sight_acro_pistol,ACRO P-1 反射式瞄具,tacz:attachment/slot/sight_acro_pistol,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_acro_pistol.png,./images/attachments/tacz_sight_acro_pistol.png,沿用
+配件,tacz:sight_acro_rifle,ACRO P-1 增高 反射式瞄具,tacz:attachment/slot/sight_acro_rifle,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_acro_rifle.png,./images/attachments/tacz_sight_acro_rifle.png,沿用
+配件,tacz:sight_apm4s,APM4s 红点反射式瞄具,tacz:attachment/slot/sight_apm4s,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_apm4s.png,./images/attachments/tacz_sight_apm4s.png,新增
+配件,tacz:sight_coyote,Coyote 红点瞄准镜,tacz:attachment/slot/sight_coyote,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_coyote.png,./images/attachments/tacz_sight_coyote.png,更新
+配件,tacz:sight_deltapoint_pistol,DeltaPoint 反射式瞄具,tacz:attachment/slot/sight_deltapoint_pistol,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_deltapoint_pistol.png,./images/attachments/tacz_sight_deltapoint_pistol.png,沿用
+配件,tacz:sight_deltapoint_rifle,DeltaPoint 增高 反射式瞄具,tacz:attachment/slot/sight_deltapoint_rifle,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_deltapoint_rifle.png,./images/attachments/tacz_sight_deltapoint_rifle.png,沿用
+配件,tacz:sight_exp3,EXP3全息瞄具,tacz:attachment/slot/sight_exp3,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_exp3.png,./images/attachments/tacz_sight_exp3.png,更新
+配件,tacz:sight_fastfire_pistol,FastFire 反射式瞄具,tacz:attachment/slot/sight_fastfire_pistol,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_fastfire_pistol.png,./images/attachments/tacz_sight_fastfire_pistol.png,沿用
+配件,tacz:sight_fastfire_rifle,FastFire 增高 射式瞄具,tacz:attachment/slot/sight_fastfire_rifle,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_fastfire_rifle.png,./images/attachments/tacz_sight_fastfire_rifle.png,沿用
+配件,tacz:sight_infitac_fmp13,FMP13 微型热成像瞄具,tacz:attachment/slot/sight_infitac_fmp13,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_infitac_fmp13.png,./images/attachments/tacz_sight_infitac_fmp13.png,新增
+配件,tacz:sight_okp7,OKP-7 反射式瞄具,tacz:attachment/slot/sight_okp7,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_okp7.png,./images/attachments/tacz_sight_okp7.png,沿用
+配件,tacz:sight_p90,Sight p90,tacz:attachment/slot/sight_p90,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_p90.png,./images/attachments/tacz_sight_p90.png,沿用
+配件,tacz:sight_pk06_pistol,PK06 反射式瞄具,tacz:attachment/slot/sight_pk06_pistol,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_pk06_pistol.png,./images/attachments/tacz_sight_pk06_pistol.png,沿用
+配件,tacz:sight_pk06_rifle,PK06 增高 反射式瞄具,tacz:attachment/slot/sight_pk06_rifle,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_pk06_rifle.png,./images/attachments/tacz_sight_pk06_rifle.png,沿用
+配件,tacz:sight_rmr_dot,RMR迷你红点瞄具,tacz:attachment/slot/sight_rmr_dot,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_rmr_dot.png,./images/attachments/tacz_sight_rmr_dot.png,沿用
+配件,tacz:sight_sro_dot,SRO 微型红点瞄具,tacz:attachment/slot/sight_sro_dot,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_sro_dot.png,./images/attachments/tacz_sight_sro_dot.png,沿用
+配件,tacz:sight_srs_02,SRS-02 反射式瞄具,tacz:attachment/slot/sight_srs_02,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_srs_02.png,./images/attachments/tacz_sight_srs_02.png,沿用
+配件,tacz:sight_t1,T1封闭式红点瞄具,tacz:attachment/slot/sight_t1,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_t1.png,./images/attachments/tacz_sight_t1.png,沿用
+配件,tacz:sight_t2,T2封闭式红点瞄具,tacz:attachment/slot/sight_t2,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_t2.png,./images/attachments/tacz_sight_t2.png,沿用
+配件,tacz:sight_uh1,UH-1 智能数显瞄具,tacz:attachment/slot/sight_uh1,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_uh1.png,./images/attachments/tacz_sight_uh1.png,更新
+配件,tacz:sniper_extended_mag_1,狙击弹药扩容弹匣,tacz:attachment/slot/sniper_extended_mag_1,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sniper_extended_mag_1.png,./images/attachments/tacz_sniper_extended_mag_1.png,更新
+配件,tacz:sniper_extended_mag_2,狙击弹药扩容弹匣,tacz:attachment/slot/sniper_extended_mag_2,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sniper_extended_mag_2.png,./images/attachments/tacz_sniper_extended_mag_2.png,更新
+配件,tacz:sniper_extended_mag_3,狙击弹药扩容弹匣,tacz:attachment/slot/sniper_extended_mag_3,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/sniper_extended_mag_3.png,./images/attachments/tacz_sniper_extended_mag_3.png,更新
+配件,tacz:stock_ak12,伊兹玛什 战术枪托,tacz:attachment/slot/stock_ak12,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_ak12.png,./images/attachments/tacz_stock_ak12.png,沿用
+配件,tacz:stock_carbon_bone_c5,碳骨 C5 轻型枪托,tacz:attachment/slot/stock_carbon_bone_c5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_carbon_bone_c5.png,./images/attachments/tacz_stock_carbon_bone_c5.png,沿用
+配件,tacz:stock_heavy_ctr,CTR重型枪托,tacz:attachment/slot/stock_heavy_ctr,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_heavy_ctr.png,./images/attachments/tacz_stock_heavy_ctr.png,新增
+配件,tacz:stock_heavy_spas_12,弗兰基 重型枪托,tacz:attachment/slot/stock_heavy_spas_12,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_heavy_spas_12.png,./images/attachments/tacz_stock_heavy_spas_12.png,沿用
+配件,tacz:stock_hk_slim_line,KS 战术枪托,tacz:attachment/slot/stock_hk_slim_line,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_hk_slim_line.png,./images/attachments/tacz_stock_hk_slim_line.png,沿用
+配件,tacz:stock_m4ss,M4SS 战术枪托,tacz:attachment/slot/stock_m4ss,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_m4ss.png,./images/attachments/tacz_stock_m4ss.png,更新
+配件,tacz:stock_militech_b5,军科 B5 战术枪托,tacz:attachment/slot/stock_militech_b5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_militech_b5.png,./images/attachments/tacz_stock_militech_b5.png,沿用
+配件,tacz:stock_moe,MOE 轻型枪托,tacz:attachment/slot/stock_moe,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_moe.png,./images/attachments/tacz_stock_moe.png,沿用
+配件,tacz:stock_psg,PSG 神射手枪托,tacz:attachment/slot/stock_psg,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_psg.png,./images/attachments/tacz_stock_psg.png,新增
+配件,tacz:stock_ripstock,RS 超轻型枪托,tacz:attachment/slot/stock_ripstock,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_ripstock.png,./images/attachments/tacz_stock_ripstock.png,沿用
+配件,tacz:stock_sba3,SBA3 枪托,tacz:attachment/slot/stock_sba3,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_sba3.png,./images/attachments/tacz_stock_sba3.png,沿用
+配件,tacz:stock_tactical_ar,CTR战术枪托,tacz:attachment/slot/stock_tactical_ar,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_tactical_ar.png,./images/attachments/tacz_stock_tactical_ar.png,沿用
+配件,tacz:stock_tactical_spas_12,弗兰基 战术枪托,tacz:attachment/slot/stock_tactical_spas_12,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_tactical_spas_12.png,./images/attachments/tacz_stock_tactical_spas_12.png,沿用
+近战或护甲,spore:armads,感染战斧,spore:item/armads,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/armads.png,./images/legacy19/spore/armads.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:cleaver,感染斩马刀,spore:item/cleaver,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/cleaver.png,./images/legacy19/spore/cleaver.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:combat_shovel,感染战斗铲,spore:item/combat_shovel,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/combat_shovel.png,./images/legacy19/spore/combat_shovel.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:greatsword,感染巨剑,spore:item/great_sword,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/great_sword.png,./images/legacy19/spore/great_sword.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:halberd,感染长戟,spore:item/halberd,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/halberd.png,./images/legacy19/spore/halberd.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:knife,感染小刀,spore:item/knife,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/knife.png,./images/legacy19/spore/knife.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:mace,感染锤矛,spore:item/mace,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/mace.png,./images/legacy19/spore/mace.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:maul,感染战锤,spore:item/maul,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/maul.png,./images/legacy19/spore/maul.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:saber,感染军刀,spore:item/saber,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/saber.png,./images/legacy19/spore/saber.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:scythe,感染镰刀,spore:item/scythe,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/scythe.png,./images/legacy19/spore/scythe.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:sickle,感染短镰刀,spore:item/infected_sickle,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/infected_sickle.png,./images/legacy19/spore/infected_sickle.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:living_helmet,血肉头盔,spore:item/infected_helmet_inner,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/infected_helmet_inner.png,./images/legacy19/spore/infected_helmet_inner.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:living_chest,血肉胸甲,spore:item/infected_chestplate_inner,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/infected_chestplate_inner.png,./images/legacy19/spore/infected_chestplate_inner.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:living_pants,血肉护腿,spore:item/infected_leggings_inner,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/infected_leggings_inner.png,./images/legacy19/spore/infected_leggings_inner.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:living_boots,血肉靴子,spore:item/infected_boots_inner,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/infected_boots_inner.png,./images/legacy19/spore/infected_boots_inner.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:inf_helmet,活体头盔,spore:item/infected_helmet,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/infected_helmet.png,./images/legacy19/spore/infected_helmet.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:inf_chest,活体胸甲,spore:item/infected_chestplate,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/infected_chestplate.png,./images/legacy19/spore/infected_chestplate.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:inf_pants,活体护腿,spore:item/infected_leggings,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/infected_leggings.png,./images/legacy19/spore/infected_leggings.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:inf_boots,活体靴子,spore:item/infected_boots,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/infected_boots.png,./images/legacy19/spore/infected_boots.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:plated_helmet,骸骨头盔,spore:item/infected_helmet_outer,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/infected_helmet_outer.png,./images/legacy19/spore/infected_helmet_outer.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:plated_chest,骸骨胸甲,spore:item/infected_chestplate_outer,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/infected_chestplate_outer.png,./images/legacy19/spore/infected_chestplate_outer.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:plated_pants,骸骨护腿,spore:item/infected_leggings_outer,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/infected_leggings_outer.png,./images/legacy19/spore/infected_leggings_outer.png,旧版参考 · CB 5.11.19
+近战或护甲,spore:plated_boots,骸骨靴子,spore:item/infected_boots_outer,spore_2.2.0h_1.20.1.jar!/assets/spore/textures/item/infected_boots_outer.png,./images/legacy19/spore/infected_boots_outer.png,旧版参考 · CB 5.11.19

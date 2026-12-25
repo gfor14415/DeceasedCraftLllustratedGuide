@@ -1,0 +1,558 @@
+﻿枪械,枪械 ID,配件甲,甲 ID,配件乙,乙 ID,重叠深度（模型像素）,筛查结论
+莫辛-纳甘截短手枪,bf1:obrez,DBAL-A2 战术镭射,suffuse:sight_dbala2,骑士快拆消音器,tacz:muzzle_silencer_knight_qd,0.499,原挂点包围盒相交，需看实物轮廓
+莫辛-纳甘截短手枪,bf1:obrez,DBAL-A2 战术镭射,suffuse:sight_dbala2,幽影 S1 消音器,tacz:muzzle_silencer_phantom_s1,0.398,原挂点包围盒相交，需看实物轮廓
+莫辛-纳甘截短手枪,bf1:obrez,DBAL-A2 战术镭射,suffuse:sight_dbala2,圣焰 RC1 特种作战快拆消音器,tacz:muzzle_silencer_socom_rc1,0.174,原挂点包围盒相交，需看实物轮廓
+莫辛-纳甘截短手枪,bf1:obrez,DBAL-A2 战术镭射,suffuse:sight_dbala2,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.465,原挂点包围盒相交，需看实物轮廓
+莫辛-纳甘截短手枪,bf1:obrez,EOTECH 552全息瞄具,tacz:sight_552,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.122,原挂点包围盒相交，需看实物轮廓
+第一波Vector45 ACP,gz:1st_vector45acp,刀锋47握把,gucci_attachments:grip_anchorage,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.67,原挂点包围盒相交，需看实物轮廓
+第一波Vector45 ACP,gz:1st_vector45acp,戴摩硬握把,gucci_attachments:grip_angled3,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.157,原挂点包围盒相交，需看实物轮廓
+第一波Vector45 ACP,gz:1st_vector45acp,弗基泰克死神56前握把,gucci_attachments:grip_bojin1,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.67,原挂点包围盒相交，需看实物轮廓
+第一波Vector45 ACP,gz:1st_vector45acp,CQR 握把,gucci_attachments:grip_cqr,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.528,原挂点包围盒相交，需看实物轮廓
+第一波Vector45 ACP,gz:1st_vector45acp,相位3型 握把,gucci_attachments:grip_phase,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.25,原挂点包围盒相交，需看实物轮廓
+第一波Vector45 ACP,gz:1st_vector45acp,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.716,原挂点包围盒相交，需看实物轮廓
+第一波Vector45 ACP,gz:1st_vector45acp,手枪式紧凑镭射,suffuse:pistollaser,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.381,原挂点包围盒相交，需看实物轮廓
+第一波Vector45 ACP,gz:1st_vector45acp,SI 三角斜角握把,tacz:grip_cobra,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.641,原挂点包围盒相交，需看实物轮廓
+第一波Vector45 ACP,gz:1st_vector45acp,Magpul AFG 斜角握把,tacz:grip_magpul_afg,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.548,原挂点包围盒相交，需看实物轮廓
+第一波Vector45 ACP,gz:1st_vector45acp,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.3,原挂点包围盒相交，需看实物轮廓
+第一波Vector45 ACP,gz:1st_vector45acp,TROY 模块化斜角握把,tacz:grip_troy,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.486,原挂点包围盒相交，需看实物轮廓
+第一波Vector45 ACP,gz:1st_vector45acp,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.508,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,刀锋47握把,gucci_attachments:grip_anchorage,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.734,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,戴摩硬握把,gucci_attachments:grip_angled3,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.157,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,弗基泰克死神56前握把,gucci_attachments:grip_bojin1,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.734,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,CQR 握把,gucci_attachments:grip_cqr,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.528,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,相位3型 握把,gucci_attachments:grip_phase,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.25,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.716,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,TD 快拆握把 黑色款,suffuse:grip_td_black,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.069,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.081,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,手枪式紧凑镭射,suffuse:pistollaser,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.453,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,SI 三角斜角握把,tacz:grip_cobra,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.641,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,Magpul AFG 斜角握把,tacz:grip_magpul_afg,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.548,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.3,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,TROY 模块化斜角握把,tacz:grip_troy,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.486,原挂点包围盒相交，需看实物轮廓
+AUG A3-CQC,gz:auga3cqc,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.508,原挂点包围盒相交，需看实物轮廓
+AUG 9mm,gz:aug_9mm,刀锋47握把,gucci_attachments:grip_anchorage,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.777,原挂点包围盒相交，需看实物轮廓
+AUG 9mm,gz:aug_9mm,戴摩硬握把,gucci_attachments:grip_angled3,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.157,原挂点包围盒相交，需看实物轮廓
+AUG 9mm,gz:aug_9mm,弗基泰克死神56前握把,gucci_attachments:grip_bojin1,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.777,原挂点包围盒相交，需看实物轮廓
+AUG 9mm,gz:aug_9mm,CQR 握把,gucci_attachments:grip_cqr,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.7,原挂点包围盒相交，需看实物轮廓
+AUG 9mm,gz:aug_9mm,相位3型 握把,gucci_attachments:grip_phase,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.25,原挂点包围盒相交，需看实物轮廓
+AUG 9mm,gz:aug_9mm,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.616,原挂点包围盒相交，需看实物轮廓
+AUG 9mm,gz:aug_9mm,手枪式紧凑镭射,suffuse:pistollaser,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.312,原挂点包围盒相交，需看实物轮廓
+AUG 9mm,gz:aug_9mm,SI 三角斜角握把,tacz:grip_cobra,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.688,原挂点包围盒相交，需看实物轮廓
+AUG 9mm,gz:aug_9mm,Magpul AFG 斜角握把,tacz:grip_magpul_afg,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.573,原挂点包围盒相交，需看实物轮廓
+AUG 9mm,gz:aug_9mm,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.369,原挂点包围盒相交，需看实物轮廓
+AUG 9mm,gz:aug_9mm,TROY 模块化斜角握把,tacz:grip_troy,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.41,原挂点包围盒相交，需看实物轮廓
+AUG 9mm,gz:aug_9mm,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.45,原挂点包围盒相交，需看实物轮廓
+三连发MP5A4,gz:mp5a2,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.488,原挂点包围盒相交，需看实物轮廓
+三连发MP5A4,gz:mp5a2,TROY 模块化斜角握把,tacz:grip_troy,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.066,原挂点包围盒相交，需看实物轮廓
+MP5ST,gz:mp5st,刀锋47握把,gucci_attachments:grip_anchorage,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.519,原挂点包围盒相交，需看实物轮廓
+MP5ST,gz:mp5st,戴摩硬握把,gucci_attachments:grip_angled3,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.155,原挂点包围盒相交，需看实物轮廓
+MP5ST,gz:mp5st,弗基泰克死神56前握把,gucci_attachments:grip_bojin1,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.519,原挂点包围盒相交，需看实物轮廓
+MP5ST,gz:mp5st,CQR 握把,gucci_attachments:grip_cqr,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.406,原挂点包围盒相交，需看实物轮廓
+MP5ST,gz:mp5st,相位3型 握把,gucci_attachments:grip_phase,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.225,原挂点包围盒相交，需看实物轮廓
+MP5ST,gz:mp5st,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.704,原挂点包围盒相交，需看实物轮廓
+MP5ST,gz:mp5st,手枪式紧凑镭射,suffuse:pistollaser,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.508,原挂点包围盒相交，需看实物轮廓
+MP5ST,gz:mp5st,SI 三角斜角握把,tacz:grip_cobra,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.394,原挂点包围盒相交，需看实物轮廓
+MP5ST,gz:mp5st,Magpul AFG 斜角握把,tacz:grip_magpul_afg,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.426,原挂点包围盒相交，需看实物轮廓
+MP5ST,gz:mp5st,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.234,原挂点包围盒相交，需看实物轮廓
+MP5ST,gz:mp5st,TROY 模块化斜角握把,tacz:grip_troy,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.364,原挂点包围盒相交，需看实物轮廓
+MP5ST,gz:mp5st,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.584,原挂点包围盒相交，需看实物轮廓
+海军MP5-N,gz:navy_mp5n,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.535,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,刀锋47握把,gucci_attachments:grip_anchorage,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.797,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,刀锋47握把,gucci_attachments:grip_anchorage,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.127,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,戴摩硬握把,gucci_attachments:grip_angled3,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.873,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,戴摩硬握把,gucci_attachments:grip_angled3,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.072,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,戴摩硬握把,gucci_attachments:grip_angled3,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.132,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,BCM 握把,gucci_attachments:grip_bcm,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,1.126,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,BCM 握把,gucci_attachments:grip_bcm,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.077,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,水平两脚架,gucci_attachments:grip_bipod1,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.656,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,水平两脚架,gucci_attachments:grip_bipod1,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.068,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,基石两脚架,gucci_attachments:grip_bipod2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.25,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,基石两脚架,gucci_attachments:grip_bipod2,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.081,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,两脚架V9握把,gucci_attachments:grip_bipod_aio,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.484,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,两脚架V9握把,gucci_attachments:grip_bipod_aio,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.069,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,弗基泰克死神56前握把,gucci_attachments:grip_bojin1,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.797,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,弗基泰克死神56前握把,gucci_attachments:grip_bojin1,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.127,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,CQR 握把,gucci_attachments:grip_cqr,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.792,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,CQR 握把,gucci_attachments:grip_cqr,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.077,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,水平两脚架,gucci_attachments:grip_flat,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.244,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,水平两脚架,gucci_attachments:grip_flat,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.157,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,相位3型 握把,gucci_attachments:grip_phase,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.769,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,相位3型 握把,gucci_attachments:grip_phase,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.102,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,相位3型 握把,gucci_attachments:grip_phase,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.082,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,RK-1斜握把,gucci_attachments:grip_rk1_b25u,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.551,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,RK-1斜握把,gucci_attachments:grip_rk1_b25u,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.124,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,RK-2 握把,gucci_attachments:grip_rk2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.655,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,RK-2 握把,gucci_attachments:grip_rk2,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.124,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,RK-6 握把,gucci_attachments:grip_rk6,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.655,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,RK-6 握把,gucci_attachments:grip_rk6,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.124,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 握把,gucci_attachments:grip_td,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.55,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 握把,gucci_attachments:grip_td,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.092,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 握把,gucci_attachments:grip_td,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.073,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,默克前握把,gucci_attachments:grip_vert1,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.484,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,默克前握把,gucci_attachments:grip_vert1,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.069,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,特战前握把,gucci_attachments:grip_vert2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.709,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,特战前握把,gucci_attachments:grip_vert2,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.084,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,伏尔特战术粉碎者握把,gucci_attachments:grip_vert3,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.469,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,伏尔特战术粉碎者握把,gucci_attachments:grip_vert3,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.069,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,艾斯迪特烈火握把,gucci_attachments:grip_vert6,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.422,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,艾斯迪特烈火握把,gucci_attachments:grip_vert6,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.069,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.704,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,CAG Gangster 握把,suffuse:grip_flashlight,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.126,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,CAG Gangster 握把,suffuse:grip_flashlight,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.162,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 沙色款,suffuse:grip_td,FJX支点精英 制退器,gucci_attachments:muzzle_b_fjx,0.07,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 沙色款,suffuse:grip_td,科沃斯2代 消焰器,gucci_attachments:muzzle_fr_coors2,0.133,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 沙色款,suffuse:grip_td,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.743,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 沙色款,suffuse:grip_td,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,0.133,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 沙色款,suffuse:grip_td,3DP宽口 消音器,gucci_attachments:muzzle_s_widemouth,0.07,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 沙色款,suffuse:grip_td,Z60 消音器,gucci_attachments:muzzle_s_z60,0.075,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 沙色款,suffuse:grip_td,幽影 S1 消音器,tacz:muzzle_silencer_phantom_s1,0.07,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 沙色款,suffuse:grip_td,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.269,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 沙色款,suffuse:grip_td,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.249,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 黑色款,suffuse:grip_td_black,FJX支点精英 制退器,gucci_attachments:muzzle_b_fjx,0.067,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 黑色款,suffuse:grip_td_black,科沃斯2代 消焰器,gucci_attachments:muzzle_fr_coors2,0.129,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 黑色款,suffuse:grip_td_black,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.743,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 黑色款,suffuse:grip_td_black,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,0.129,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 黑色款,suffuse:grip_td_black,3DP宽口 消音器,gucci_attachments:muzzle_s_widemouth,0.067,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 黑色款,suffuse:grip_td_black,Z60 消音器,gucci_attachments:muzzle_s_z60,0.071,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 黑色款,suffuse:grip_td_black,幽影 S1 消音器,tacz:muzzle_silencer_phantom_s1,0.067,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 黑色款,suffuse:grip_td_black,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.265,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 黑色款,suffuse:grip_td_black,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.246,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,科沃斯2代 消焰器,gucci_attachments:muzzle_fr_coors2,0.128,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.752,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,0.128,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,Z60 消音器,gucci_attachments:muzzle_s_z60,0.07,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.264,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.244,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 绿色款,suffuse:grip_td_green,科沃斯2代 消焰器,gucci_attachments:muzzle_fr_coors2,0.118,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 绿色款,suffuse:grip_td_green,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.734,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 绿色款,suffuse:grip_td_green,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,0.118,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 绿色款,suffuse:grip_td_green,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.254,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 快拆握把 绿色款,suffuse:grip_td_green,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.234,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,手枪式紧凑镭射,suffuse:pistollaser,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.655,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,手枪式紧凑镭射,suffuse:pistollaser,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.069,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,SI 三角斜角握把,tacz:grip_cobra,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.797,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,SI 三角斜角握把,tacz:grip_cobra,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.069,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,Magpul AFG 斜角握把,tacz:grip_magpul_afg,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.742,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,Magpul AFG 斜角握把,tacz:grip_magpul_afg,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.144,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,科沃斯2代 消焰器,gucci_attachments:muzzle_fr_coors2,0.076,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.898,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,0.076,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.192,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,P-2 战术垂直握把,tacz:grip_osovets_black,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.563,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,RK-0 垂直握把,tacz:grip_rk0,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.541,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,RK-1 斜握把,tacz:grip_rk1_b25u,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.614,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,RK-6 轻型阻手,tacz:grip_rk6,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.505,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,SE-5 斜握把,tacz:grip_se_5,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,1.125,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,SE-5 斜握把,tacz:grip_se_5,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.089,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,SE-5 斜握把,tacz:grip_se_5,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.069,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TD 骷髅斜握把,tacz:grip_td,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.43,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TROY 模块化斜角握把,tacz:grip_troy,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.585,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,TROY 模块化斜角握把,tacz:grip_troy,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,0.144,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,名驹 军用制式握把,tacz:grip_vertical_military,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.938,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.821,原挂点包围盒相交，需看实物轮廓
+T5-SMG,gz:t5smg,塔伦 SG2 前握把,tacz:grip_vertical_talon,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.359,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,刀锋47握把,gucci_attachments:grip_anchorage,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.576,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,戴摩硬握把,gucci_attachments:grip_angled3,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.272,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,BCM 握把,gucci_attachments:grip_bcm,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.879,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,水平两脚架,gucci_attachments:grip_bipod1,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.331,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,基石两脚架,gucci_attachments:grip_bipod2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.213,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,两脚架V9握把,gucci_attachments:grip_bipod_aio,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.403,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,弗基泰克死神56前握把,gucci_attachments:grip_bojin1,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.576,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,CQR 握把,gucci_attachments:grip_cqr,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.656,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,水平两脚架,gucci_attachments:grip_flat,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.25,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,相位3型 握把,gucci_attachments:grip_phase,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.446,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,RK-1斜握把,gucci_attachments:grip_rk1_b25u,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.393,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,RK-2 握把,gucci_attachments:grip_rk2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.386,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,RK-6 握把,gucci_attachments:grip_rk6,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.386,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,TD 握把,gucci_attachments:grip_td,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.375,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,默克前握把,gucci_attachments:grip_vert1,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.403,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,特战前握把,gucci_attachments:grip_vert2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.403,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,伏尔特战术粉碎者握把,gucci_attachments:grip_vert3,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.269,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,艾斯迪特烈火握把,gucci_attachments:grip_vert6,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.327,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.601,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,TD 快拆握把 沙色款,suffuse:grip_td,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.694,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,TD 快拆握把 黑色款,suffuse:grip_td_black,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.688,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.687,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,TD 快拆握把 绿色款,suffuse:grip_td_green,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.683,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,手枪式紧凑镭射,suffuse:pistollaser,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.514,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,SI 三角斜角握把,tacz:grip_cobra,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.494,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,Magpul AFG 斜角握把,tacz:grip_magpul_afg,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.505,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.38,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,P-2 战术垂直握把,tacz:grip_osovets_black,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.131,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,RK-0 垂直握把,tacz:grip_rk0,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.132,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,RK-1 斜握把,tacz:grip_rk1_b25u,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.133,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,RK-6 轻型阻手,tacz:grip_rk6,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.132,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,SE-5 斜握把,tacz:grip_se_5,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.375,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,TD 骷髅斜握把,tacz:grip_td,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.131,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,TROY 模块化斜角握把,tacz:grip_troy,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.353,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,名驹 军用制式握把,tacz:grip_vertical_military,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.131,原挂点包围盒相交，需看实物轮廓
+CSG-19B 冲锋枪,rebel:csg19b,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.483,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,刀锋47握把,gucci_attachments:grip_anchorage,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.618,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,戴摩硬握把,gucci_attachments:grip_angled3,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.221,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,水平两脚架,gucci_attachments:grip_bipod1,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.069,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,弗基泰克死神56前握把,gucci_attachments:grip_bojin1,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.618,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,CQR 握把,gucci_attachments:grip_cqr,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.555,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,相位3型 握把,gucci_attachments:grip_phase,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.505,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,TD 握把,gucci_attachments:grip_td,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.083,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,CAG Gangster 握把,suffuse:grip_flashlight,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.446,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,CAG Gangster 握把,suffuse:grip_flashlight,手枪式紧凑镭射,suffuse:laser_pistol,0.53,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,CAG Gangster 握把,suffuse:grip_flashlight,NGAL 激光指示器,tacz:laser_ngal,0.314,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,TD 快拆握把 沙色款,suffuse:grip_td,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.218,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,TD 快拆握把 黑色款,suffuse:grip_td_black,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.224,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.233,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,TD 快拆握把 绿色款,suffuse:grip_td_green,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.218,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,手枪式紧凑镭射,suffuse:pistollaser,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.522,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,SI 三角斜角握把,tacz:grip_cobra,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.576,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,Magpul AFG 斜角握把,tacz:grip_magpul_afg,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.476,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.487,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,TROY 模块化斜角握把,tacz:grip_troy,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.562,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.709,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.665,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.652,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,手枪式紧凑镭射,suffuse:laser_pistol,0.558,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,米利泰克 小型激光指示器,tacz:laser_compact,0.335,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,低姿战术激光指示器,tacz:laser_lopro,0.603,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,NGAL 激光指示器,tacz:laser_ngal,0.574,原挂点包围盒相交，需看实物轮廓
+AR57 ULT 卡宾步枪,suffuse:ar57,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,夜槌 便携式激光指示器,tacz:laser_nightstick,0.482,原挂点包围盒相交，需看实物轮廓
+ASH12 突击步枪,suffuse:ash12,CQR 握把,gucci_attachments:grip_cqr,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.175,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,DBAL-A2 战术镭射,suffuse:sight_dbala2,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.081,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,DBAL-A2 战术镭射,suffuse:sight_dbala2,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.19,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,刀锋47握把,gucci_attachments:grip_anchorage,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.435,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,戴摩硬握把,gucci_attachments:grip_angled3,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.128,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,基石两脚架,gucci_attachments:grip_bipod2,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.074,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,基石两脚架,gucci_attachments:grip_bipod2,NGAL 激光指示器,tacz:laser_ngal,0.072,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,弗基泰克死神56前握把,gucci_attachments:grip_bojin1,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.435,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,CQR 握把,gucci_attachments:grip_cqr,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.328,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,相位3型 握把,gucci_attachments:grip_phase,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.181,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.691,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 沙色款,suffuse:grip_td,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.184,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 沙色款,suffuse:grip_td,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.277,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 沙色款,suffuse:grip_td,手枪式紧凑镭射,suffuse:laser_pistol,0.197,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 沙色款,suffuse:grip_td,低姿战术激光指示器,tacz:laser_lopro,0.28,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 沙色款,suffuse:grip_td,NGAL 激光指示器,tacz:laser_ngal,0.225,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 黑色款,suffuse:grip_td_black,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.18,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 黑色款,suffuse:grip_td_black,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.271,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 黑色款,suffuse:grip_td_black,手枪式紧凑镭射,suffuse:laser_pistol,0.193,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 黑色款,suffuse:grip_td_black,低姿战术激光指示器,tacz:laser_lopro,0.288,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 黑色款,suffuse:grip_td_black,NGAL 激光指示器,tacz:laser_ngal,0.222,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.178,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.272,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,手枪式紧凑镭射,suffuse:laser_pistol,0.192,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,低姿战术激光指示器,tacz:laser_lopro,0.287,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,NGAL 激光指示器,tacz:laser_ngal,0.22,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 绿色款,suffuse:grip_td_green,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.169,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 绿色款,suffuse:grip_td_green,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.272,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 绿色款,suffuse:grip_td_green,手枪式紧凑镭射,suffuse:laser_pistol,0.182,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 绿色款,suffuse:grip_td_green,低姿战术激光指示器,tacz:laser_lopro,0.276,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TD 快拆握把 绿色款,suffuse:grip_td_green,NGAL 激光指示器,tacz:laser_ngal,0.211,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,手枪式紧凑镭射,suffuse:pistollaser,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.43,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,SI 三角斜角握把,tacz:grip_cobra,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.316,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,Magpul AFG 斜角握把,tacz:grip_magpul_afg,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.348,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.218,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,TROY 模块化斜角握把,tacz:grip_troy,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.286,原挂点包围盒相交，需看实物轮廓
+KAC PDW 个人防卫武器,suffuse:kacpdw,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.431,原挂点包围盒相交，需看实物轮廓
+Noveske N4 突击步枪,suffuse:n4,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.178,原挂点包围盒相交，需看实物轮廓
+QBZ-191 突击步枪,suffuse:qbz191,DBAL-A2 战术镭射,suffuse:sight_dbala2,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.079,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,DBAL-A2 战术镭射,suffuse:sight_dbala2,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,1.283,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.478,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.58,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,手枪式紧凑镭射,suffuse:laser_pistol,1.003,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,米利泰克 小型激光指示器,tacz:laser_compact,0.877,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,低姿战术激光指示器,tacz:laser_lopro,0.557,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,NGAL 激光指示器,tacz:laser_ngal,0.615,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,夜槌 便携式激光指示器,tacz:laser_nightstick,1.2,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.31,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.394,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,手枪式紧凑镭射,suffuse:laser_pistol,0.582,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,米利泰克 小型激光指示器,tacz:laser_compact,0.507,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,低姿战术激光指示器,tacz:laser_lopro,0.379,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,NGAL 激光指示器,tacz:laser_ngal,0.391,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,夜槌 便携式激光指示器,tacz:laser_nightstick,0.627,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.369,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.42,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,手枪式紧凑镭射,suffuse:laser_pistol,0.608,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,米利泰克 小型激光指示器,tacz:laser_compact,0.546,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,低姿战术激光指示器,tacz:laser_lopro,0.307,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,NGAL 激光指示器,tacz:laser_ngal,0.478,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,夜槌 便携式激光指示器,tacz:laser_nightstick,0.29,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.563,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.648,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,手枪式紧凑镭射,suffuse:laser_pistol,1.056,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,米利泰克 小型激光指示器,tacz:laser_compact,0.93,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,低姿战术激光指示器,tacz:laser_lopro,0.688,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,NGAL 激光指示器,tacz:laser_ngal,0.691,原挂点包围盒相交，需看实物轮廓
+RM277 突击步枪,suffuse:rm277,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,夜槌 便携式激光指示器,tacz:laser_nightstick,1.238,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,刀锋47握把,gucci_attachments:grip_anchorage,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.593,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,戴摩硬握把,gucci_attachments:grip_angled3,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.156,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,弗基泰克死神56前握把,gucci_attachments:grip_bojin1,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.593,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,CQR 握把,gucci_attachments:grip_cqr,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.481,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,相位3型 握把,gucci_attachments:grip_phase,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.25,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.712,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 沙色款,suffuse:grip_td,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.413,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 沙色款,suffuse:grip_td,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.118,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 沙色款,suffuse:grip_td,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.233,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 沙色款,suffuse:grip_td,低姿战术激光指示器,tacz:laser_lopro,0.235,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 沙色款,suffuse:grip_td,NGAL 激光指示器,tacz:laser_ngal,0.185,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 黑色款,suffuse:grip_td_black,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.419,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 黑色款,suffuse:grip_td_black,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.126,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 黑色款,suffuse:grip_td_black,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.23,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 黑色款,suffuse:grip_td_black,低姿战术激光指示器,tacz:laser_lopro,0.242,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 黑色款,suffuse:grip_td_black,NGAL 激光指示器,tacz:laser_ngal,0.178,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.42,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.125,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.228,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,低姿战术激光指示器,tacz:laser_lopro,0.24,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,NGAL 激光指示器,tacz:laser_ngal,0.179,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 绿色款,suffuse:grip_td_green,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.424,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 绿色款,suffuse:grip_td_green,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.113,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 绿色款,suffuse:grip_td_green,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.218,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 绿色款,suffuse:grip_td_green,低姿战术激光指示器,tacz:laser_lopro,0.225,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TD 快拆握把 绿色款,suffuse:grip_td_green,NGAL 激光指示器,tacz:laser_ngal,0.187,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,手枪式紧凑镭射,suffuse:pistollaser,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.553,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,SI 三角斜角握把,tacz:grip_cobra,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.468,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,Magpul AFG 斜角握把,tacz:grip_magpul_afg,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.5,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.27,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,TROY 模块化斜角握把,tacz:grip_troy,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.332,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,suffuse:ump45,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.584,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,DBAL-A2 战术镭射,suffuse:sight_dbala2,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.783,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.453,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.624,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,手枪式紧凑镭射,suffuse:laser_pistol,0.777,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,米利泰克 小型激光指示器,tacz:laser_compact,0.559,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,低姿战术激光指示器,tacz:laser_lopro,0.578,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,NGAL 激光指示器,tacz:laser_ngal,0.594,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,夜槌 便携式激光指示器,tacz:laser_nightstick,0.976,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.331,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.382,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,手枪式紧凑镭射,suffuse:laser_pistol,0.561,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,米利泰克 小型激光指示器,tacz:laser_compact,0.402,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,低姿战术激光指示器,tacz:laser_lopro,0.322,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,NGAL 激光指示器,tacz:laser_ngal,0.386,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,夜槌 便携式激光指示器,tacz:laser_nightstick,0.481,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.39,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.319,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,手枪式紧凑镭射,suffuse:laser_pistol,0.522,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,米利泰克 小型激光指示器,tacz:laser_compact,0.119,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,低姿战术激光指示器,tacz:laser_lopro,0.296,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,NGAL 激光指示器,tacz:laser_ngal,0.408,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,夜槌 便携式激光指示器,tacz:laser_nightstick,0.295,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.584,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.732,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,手枪式紧凑镭射,suffuse:laser_pistol,1.077,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,米利泰克 小型激光指示器,tacz:laser_compact,0.951,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,低姿战术激光指示器,tacz:laser_lopro,0.709,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,NGAL 激光指示器,tacz:laser_ngal,0.712,原挂点包围盒相交，需看实物轮廓
+SIG XM7 突击步枪,suffuse:xm7,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,夜槌 便携式激光指示器,tacz:laser_nightstick,1.249,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,NVK-NXT 2x 复合瞄具,bf1:scope_nvk_nxt,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.376,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,NVK-NXT 2x 复合瞄具,bf1:scope_nvk_nxt,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.262,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,融合全息准镜,bf1:sight_fusion_holo,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.16,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,Nydar M47 反射式瞄具,bf1:sight_nydar,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.439,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,Nydar M47 反射式瞄具,bf1:sight_nydar,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.25,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,K8 增高 全息准镜,bf1:sight_okp8,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.218,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,RAF 反射式瞄具,bf1:sight_reflector,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.322,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,RAF 反射式瞄具,bf1:sight_reflector,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.096,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,RAF 反射式瞄具,bf1:sight_reflector,NGAL 激光指示器,tacz:laser_ngal,0.185,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,Aimpoint CompM4 红点瞄准镜,suffuse:scope_compm4,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.207,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,SIG TANGO 1-6 速瞄具,suffuse:scope_sig_tango_msr_1_6,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.341,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,SIG TANGO 1-6 速瞄具,suffuse:scope_sig_tango_msr_1_6,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.146,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,EKP-8-18 反射式瞄具,suffuse:sight_cobra_ekp_818,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.182,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,AUG 原厂机瞄,tacz:oem_sight_aug,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.316,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,AUG 原厂机瞄,tacz:oem_sight_aug,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.202,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,TA31 2x 先进战斗光学瞄具,tacz:scope_acog_ta31,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.34,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,旋涡 AMG 10 组合式光学瞄具,tacz:scope_amg_10,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.147,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,旋涡 AMG 10 组合式光学瞄具,tacz:scope_amg_10,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.104,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,AUG 内置瞄具,tacz:scope_aug_default,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.287,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,C79 重型光学瞄具,tacz:scope_c79,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.415,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,C79 重型光学瞄具,tacz:scope_c79,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.237,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,埃尔坎 4x 光学瞄具,tacz:scope_elcan_4x,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.148,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,HAMR 3x 组合式光学瞄具,tacz:scope_hamr,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.207,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,HAMR 3x 组合式光学瞄具,tacz:scope_hamr,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.147,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,LPVO 1-6倍瞄具,tacz:scope_lpvo_1_6,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.341,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,QMK-152 3x 白光瞄准镜,tacz:scope_qmk152,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.177,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,REAP-IR 2-4x 热成像瞄具,tacz:scope_reap_ir,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.148,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,巫毒 1-6x 组合式精确瞄具,tacz:scope_vudu,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.29,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,XM157 4-8x 火控瞄具,tacz:scope_xm157,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.242,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,XM157 4-8x 火控瞄具,tacz:scope_xm157,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.219,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,1P87 反射式瞄具,tacz:sight_1p87,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.267,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,EOTECH 552全息瞄具,tacz:sight_552,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.199,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,EOTECH 552全息瞄具,tacz:sight_552,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.143,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,EOTECH 552全息瞄具,tacz:sight_552,NGAL 激光指示器,tacz:laser_ngal,0.12,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,ACRO P-1 增高 反射式瞄具,tacz:sight_acro_rifle,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.135,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,APM4s 红点反射式瞄具,tacz:sight_apm4s,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.26,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,Coyote 红点瞄准镜,tacz:sight_coyote,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.173,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,DeltaPoint 增高 反射式瞄具,tacz:sight_deltapoint_rifle,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.135,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,EXP3全息瞄具,tacz:sight_exp3,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.224,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,FastFire 增高 射式瞄具,tacz:sight_fastfire_rifle,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.135,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,OKP-7 反射式瞄具,tacz:sight_okp7,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.243,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,OKP-7 反射式瞄具,tacz:sight_okp7,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.145,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,PK06 增高 反射式瞄具,tacz:sight_pk06_rifle,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.135,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,SRS-02 反射式瞄具,tacz:sight_srs_02,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.26,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,T2封闭式红点瞄具,tacz:sight_t2,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.166,原挂点包围盒相交，需看实物轮廓
+AUG 突击步枪,tacz:aug,UH-1 智能数显瞄具,tacz:sight_uh1,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.198,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,NVK-NXT 2x 复合瞄具,bf1:scope_nvk_nxt,幻象 手枪消音器,tacz:muzzle_silencer_mirage,0.256,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,NVK-NXT 2x 复合瞄具,bf1:scope_nvk_nxt,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.311,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,NVK-NXT 2x 复合瞄具,bf1:scope_nvk_nxt,幽灵 手枪消音器,tacz:muzzle_silencer_wraith,0.298,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,DBAL-A2 战术镭射,suffuse:sight_dbala2,幻象 手枪消音器,tacz:muzzle_silencer_mirage,0.676,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,DBAL-A2 战术镭射,suffuse:sight_dbala2,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.499,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,DBAL-A2 战术镭射,suffuse:sight_dbala2,幽灵 手枪消音器,tacz:muzzle_silencer_wraith,0.721,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,幻象 手枪消音器,tacz:muzzle_silencer_mirage,0.286,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.194,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,Mark 4 ER/T 8x 光学瞄具,tacz:scope_mk4ert,幽灵 手枪消音器,tacz:muzzle_silencer_wraith,0.48,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,幻象 手枪消音器,tacz:muzzle_silencer_mirage,0.138,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.21,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,斥候 4-10x 光学瞄具,tacz:scope_standard_8x,幽灵 手枪消音器,tacz:muzzle_silencer_wraith,0.075,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,幻象 手枪消音器,tacz:muzzle_silencer_mirage,0.376,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,"PO-2 ""白面鸮"" 手枪消音器",tacz:muzzle_silencer_ptilopsis,0.23,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,幽灵 手枪消音器,tacz:muzzle_silencer_wraith,0.445,原挂点包围盒相交，需看实物轮廓
+.50 沙漠之鹰,tacz:deagle,XM157 4-8x 火控瞄具,tacz:scope_xm157,幽灵 手枪消音器,tacz:muzzle_silencer_wraith,0.189,原挂点包围盒相交，需看实物轮廓
+.357 黄金沙漠之鹰,tacz:deagle_golden,DBAL-A2 战术镭射,suffuse:sight_dbala2,.357 黄金沙漠之鹰加长枪管,tacz:deagle_golden_long_barrel,0.522,原挂点包围盒相交，需看实物轮廓
+.357 黄金沙漠之鹰,tacz:deagle_golden,DBAL-A2 战术镭射,suffuse:sight_dbala2,幽影 S1 消音器,tacz:muzzle_silencer_phantom_s1,1.051,原挂点包围盒相交，需看实物轮廓
+.357 黄金沙漠之鹰,tacz:deagle_golden,竞技者 4x 光学瞄具,tacz:scope_contender,幽影 S1 消音器,tacz:muzzle_silencer_phantom_s1,0.2,原挂点包围盒相交，需看实物轮廓
+.357 黄金沙漠之鹰,tacz:deagle_golden,EOTECH 552全息瞄具,tacz:sight_552,幽影 S1 消音器,tacz:muzzle_silencer_phantom_s1,0.344,原挂点包围盒相交，需看实物轮廓
+FN FAL 战斗步枪,tacz:fn_fal,TD 快拆握把 沙色款,suffuse:grip_td,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.105,原挂点包围盒相交，需看实物轮廓
+FN FAL 战斗步枪,tacz:fn_fal,TD 快拆握把 黑色款,suffuse:grip_td_black,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.108,原挂点包围盒相交，需看实物轮廓
+FN FAL 战斗步枪,tacz:fn_fal,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.106,原挂点包围盒相交，需看实物轮廓
+FN FAL 战斗步枪,tacz:fn_fal,TD 快拆握把 绿色款,suffuse:grip_td_green,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.091,原挂点包围盒相交，需看实物轮廓
+HK-416A5 突击步枪,tacz:hk416d,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.29,原挂点包围盒相交，需看实物轮廓
+HK-416A5 突击步枪,tacz:hk416d,TD 快拆握把 黑色款,suffuse:grip_td_black,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.071,原挂点包围盒相交，需看实物轮廓
+HK-416A5 突击步枪,tacz:hk416d,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.07,原挂点包围盒相交，需看实物轮廓
+G3 战斗步枪,tacz:hk_g3,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.069,原挂点包围盒相交，需看实物轮廓
+MP5A5 冲锋枪,tacz:hk_mp5a5,CQR 握把,gucci_attachments:grip_cqr,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.081,原挂点包围盒相交，需看实物轮廓
+MP5A5 冲锋枪,tacz:hk_mp5a5,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.665,原挂点包围盒相交，需看实物轮廓
+MP5A5 冲锋枪,tacz:hk_mp5a5,手枪式紧凑镭射,suffuse:pistollaser,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.131,原挂点包围盒相交，需看实物轮廓
+MP5A5 冲锋枪,tacz:hk_mp5a5,TROY 模块化斜角握把,tacz:grip_troy,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.238,原挂点包围盒相交，需看实物轮廓
+M4A1 卡宾枪,tacz:m4a1,DBAL-A2 战术镭射,suffuse:sight_dbala2,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.13,原挂点包围盒相交，需看实物轮廓
+M4A1 卡宾枪,tacz:m4a1,TD 快拆握把 沙色款,suffuse:grip_td,低姿战术激光指示器,tacz:laser_lopro,0.068,原挂点包围盒相交，需看实物轮廓
+M4A1 卡宾枪,tacz:m4a1,TD 快拆握把 沙色款,suffuse:grip_td,NGAL 激光指示器,tacz:laser_ngal,0.204,原挂点包围盒相交，需看实物轮廓
+M4A1 卡宾枪,tacz:m4a1,TD 快拆握把 黑色款,suffuse:grip_td_black,低姿战术激光指示器,tacz:laser_lopro,0.071,原挂点包围盒相交，需看实物轮廓
+M4A1 卡宾枪,tacz:m4a1,TD 快拆握把 黑色款,suffuse:grip_td_black,NGAL 激光指示器,tacz:laser_ngal,0.207,原挂点包围盒相交，需看实物轮廓
+M4A1 卡宾枪,tacz:m4a1,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,低姿战术激光指示器,tacz:laser_lopro,0.069,原挂点包围盒相交，需看实物轮廓
+M4A1 卡宾枪,tacz:m4a1,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,NGAL 激光指示器,tacz:laser_ngal,0.205,原挂点包围盒相交，需看实物轮廓
+M4A1 卡宾枪,tacz:m4a1,TD 快拆握把 绿色款,suffuse:grip_td_green,NGAL 激光指示器,tacz:laser_ngal,0.19,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,Nydar M47 反射式瞄具,bf1:sight_nydar,手枪式紧凑镭射,suffuse:laser_pistol,0.086,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,K8 增高 全息准镜,bf1:sight_okp8,夜槌 便携式激光指示器,tacz:laser_nightstick,0.075,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,RAF 反射式瞄具,bf1:sight_reflector,夜槌 便携式激光指示器,tacz:laser_nightstick,0.105,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,SIG TANGO 1-6 速瞄具,suffuse:scope_sig_tango_msr_1_6,手枪式紧凑镭射,suffuse:laser_pistol,0.193,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,SIG TANGO 1-6 速瞄具,suffuse:scope_sig_tango_msr_1_6,夜槌 便携式激光指示器,tacz:laser_nightstick,0.095,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,TA31 2x 先进战斗光学瞄具,tacz:scope_acog_ta31,夜槌 便携式激光指示器,tacz:laser_nightstick,0.114,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,C79 重型光学瞄具,tacz:scope_c79,手枪式紧凑镭射,suffuse:laser_pistol,0.21,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,C79 重型光学瞄具,tacz:scope_c79,夜槌 便携式激光指示器,tacz:laser_nightstick,0.143,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,LPVO 1-6倍瞄具,tacz:scope_lpvo_1_6,夜槌 便携式激光指示器,tacz:laser_nightstick,0.142,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,XM157 4-8x 火控瞄具,tacz:scope_xm157,手枪式紧凑镭射,suffuse:laser_pistol,0.07,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,EXP3全息瞄具,tacz:sight_exp3,手枪式紧凑镭射,suffuse:laser_pistol,0.14,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,EXP3全息瞄具,tacz:sight_exp3,夜槌 便携式激光指示器,tacz:laser_nightstick,0.128,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,OKP-7 反射式瞄具,tacz:sight_okp7,手枪式紧凑镭射,suffuse:laser_pistol,0.068,原挂点包围盒相交，需看实物轮廓
+P90 冲锋枪,tacz:p90,SRS-02 反射式瞄具,tacz:sight_srs_02,夜槌 便携式激光指示器,tacz:laser_nightstick,0.067,原挂点包围盒相交，需看实物轮廓
+191式 突击步枪,tacz:qbz_191,DBAL-A2 战术镭射,suffuse:sight_dbala2,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.25,原挂点包围盒相交，需看实物轮廓
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,NVK-NXT 2x 复合瞄具,bf1:scope_nvk_nxt,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.071,原挂点包围盒相交，需看实物轮廓
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,NVK-NXT 2x 复合瞄具,bf1:scope_nvk_nxt,NGAL 激光指示器,tacz:laser_ngal,0.205,原挂点包围盒相交，需看实物轮廓
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,Nydar M47 反射式瞄具,bf1:sight_nydar,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.164,原挂点包围盒相交，需看实物轮廓
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,K8 增高 全息准镜,bf1:sight_okp8,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.103,原挂点包围盒相交，需看实物轮廓
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,SIG TANGO 1-6 速瞄具,suffuse:scope_sig_tango_msr_1_6,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.158,原挂点包围盒相交，需看实物轮廓
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,DBAL-A2 战术镭射,suffuse:sight_dbala2,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.177,原挂点包围盒相交，需看实物轮廓
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,DBAL-A2 战术镭射,suffuse:sight_dbala2,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.269,原挂点包围盒相交，需看实物轮廓
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,DBAL-A2 战术镭射,suffuse:sight_dbala2,低姿战术激光指示器,tacz:laser_lopro,0.306,原挂点包围盒相交，需看实物轮廓
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,DBAL-A2 战术镭射,suffuse:sight_dbala2,NGAL 激光指示器,tacz:laser_ngal,0.418,原挂点包围盒相交，需看实物轮廓
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,C79 重型光学瞄具,tacz:scope_c79,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.14,原挂点包围盒相交，需看实物轮廓
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,LPVO 1-6倍瞄具,tacz:scope_lpvo_1_6,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.182,原挂点包围盒相交，需看实物轮廓
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,巫毒 1-6x 组合式精确瞄具,tacz:scope_vudu,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.12,原挂点包围盒相交，需看实物轮廓
+"95式 ""长弓"" 突击步枪",tacz:qbz_95,XM157 4-8x 火控瞄具,tacz:scope_xm157,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.101,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,基石两脚架,gucci_attachments:grip_bipod2,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.148,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 沙色款,suffuse:grip_td,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.307,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 沙色款,suffuse:grip_td,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.197,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 沙色款,suffuse:grip_td,手枪式紧凑镭射,suffuse:laser_pistol,0.195,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 沙色款,suffuse:grip_td,低姿战术激光指示器,tacz:laser_lopro,0.236,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 沙色款,suffuse:grip_td,NGAL 激光指示器,tacz:laser_ngal,0.321,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 黑色款,suffuse:grip_td_black,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.315,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 黑色款,suffuse:grip_td_black,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.203,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 黑色款,suffuse:grip_td_black,手枪式紧凑镭射,suffuse:laser_pistol,0.192,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 黑色款,suffuse:grip_td_black,低姿战术激光指示器,tacz:laser_lopro,0.242,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 黑色款,suffuse:grip_td_black,NGAL 激光指示器,tacz:laser_ngal,0.323,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.314,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.21,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,手枪式紧凑镭射,suffuse:laser_pistol,0.19,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,低姿战术激光指示器,tacz:laser_lopro,0.243,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,NGAL 激光指示器,tacz:laser_ngal,0.332,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 绿色款,suffuse:grip_td_green,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.303,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 绿色款,suffuse:grip_td_green,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.189,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 绿色款,suffuse:grip_td_green,手枪式紧凑镭射,suffuse:laser_pistol,0.18,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 绿色款,suffuse:grip_td_green,低姿战术激光指示器,tacz:laser_lopro,0.228,原挂点包围盒相交，需看实物轮廓
+SCAR-H 战斗步枪,tacz:scar_h,TD 快拆握把 绿色款,suffuse:grip_td_green,NGAL 激光指示器,tacz:laser_ngal,0.314,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,基石两脚架,gucci_attachments:grip_bipod2,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.148,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 沙色款,suffuse:grip_td,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.307,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 沙色款,suffuse:grip_td,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.197,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 沙色款,suffuse:grip_td,手枪式紧凑镭射,suffuse:laser_pistol,0.195,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 沙色款,suffuse:grip_td,低姿战术激光指示器,tacz:laser_lopro,0.236,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 沙色款,suffuse:grip_td,NGAL 激光指示器,tacz:laser_ngal,0.321,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 黑色款,suffuse:grip_td_black,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.315,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 黑色款,suffuse:grip_td_black,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.203,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 黑色款,suffuse:grip_td_black,手枪式紧凑镭射,suffuse:laser_pistol,0.192,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 黑色款,suffuse:grip_td_black,低姿战术激光指示器,tacz:laser_lopro,0.242,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 黑色款,suffuse:grip_td_black,NGAL 激光指示器,tacz:laser_ngal,0.323,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.314,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.21,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,手枪式紧凑镭射,suffuse:laser_pistol,0.19,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,低姿战术激光指示器,tacz:laser_lopro,0.243,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,NGAL 激光指示器,tacz:laser_ngal,0.332,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 绿色款,suffuse:grip_td_green,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.303,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 绿色款,suffuse:grip_td_green,DBAL-A2 战术镭射,suffuse:laser_dbala2,0.189,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 绿色款,suffuse:grip_td_green,手枪式紧凑镭射,suffuse:laser_pistol,0.18,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 绿色款,suffuse:grip_td_green,低姿战术激光指示器,tacz:laser_lopro,0.228,原挂点包围盒相交，需看实物轮廓
+SCAR-L 突击步枪,tacz:scar_l,TD 快拆握把 绿色款,suffuse:grip_td_green,NGAL 激光指示器,tacz:laser_ngal,0.314,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,刀锋47握把,gucci_attachments:grip_anchorage,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.719,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,戴摩硬握把,gucci_attachments:grip_angled3,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.157,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,弗基泰克死神56前握把,gucci_attachments:grip_bojin1,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.719,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,CQR 握把,gucci_attachments:grip_cqr,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.606,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,相位3型 握把,gucci_attachments:grip_phase,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.25,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.697,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,TD 快拆握把 沙色款,suffuse:grip_td,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.165,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,TD 快拆握把 黑色款,suffuse:grip_td_black,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.169,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.181,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,TD 快拆握把 绿色款,suffuse:grip_td_green,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.154,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,手枪式紧凑镭射,suffuse:pistollaser,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.553,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,SI 三角斜角握把,tacz:grip_cobra,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.656,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,Magpul AFG 斜角握把,tacz:grip_magpul_afg,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.626,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.3,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,TROY 模块化斜角握把,tacz:grip_troy,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.504,原挂点包围盒相交，需看实物轮廓
+UMP45 冲锋枪,tacz:ump45,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.433,原挂点包围盒相交，需看实物轮廓
+维克托 冲锋枪,tacz:vector45,科沃斯2代 消焰器,gucci_attachments:muzzle_fr_coors2,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,0.181,原挂点包围盒相交，需看实物轮廓
+维克托 冲锋枪,tacz:vector45,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,P-2 战术垂直握把,tacz:grip_osovets_black,0.612,原挂点包围盒相交，需看实物轮廓
+维克托 冲锋枪,tacz:vector45,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,RK-0 垂直握把,tacz:grip_rk0,0.425,原挂点包围盒相交，需看实物轮廓
+维克托 冲锋枪,tacz:vector45,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,RK-1 斜握把,tacz:grip_rk1_b25u,0.658,原挂点包围盒相交，需看实物轮廓
+维克托 冲锋枪,tacz:vector45,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,RK-6 轻型阻手,tacz:grip_rk6,0.425,原挂点包围盒相交，需看实物轮廓
+维克托 冲锋枪,tacz:vector45,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,TD 骷髅斜握把,tacz:grip_td,0.305,原挂点包围盒相交，需看实物轮廓
+维克托 冲锋枪,tacz:vector45,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,名驹 军用制式握把,tacz:grip_vertical_military,0.235,原挂点包围盒相交，需看实物轮廓
+维克托 冲锋枪,tacz:vector45,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,0.584,原挂点包围盒相交，需看实物轮廓
+维克托 冲锋枪,tacz:vector45,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,塔伦 SG2 前握把,tacz:grip_vertical_talon,0.484,原挂点包围盒相交，需看实物轮廓
+维克托 冲锋枪,tacz:vector45,艾克兰GS-X 消音器,gucci_attachments:muzzle_s_gsx,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,0.181,原挂点包围盒相交，需看实物轮廓
+维克托 冲锋枪,tacz:vector45,幽影 S1 消音器,tacz:muzzle_silencer_phantom_s1,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,0.117,原挂点包围盒相交，需看实物轮廓
+维克托 冲锋枪,tacz:vector45,乌萨斯制式消音器,tacz:muzzle_silencer_ursus,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,0.227,原挂点包围盒相交，需看实物轮廓
+MCX Spear lt 突击步枪,tacz:mcx_spear_lt,CAG Gangster 握把,suffuse:grip_flashlight,Muzzle s fd197,gucci_attachments:muzzle_s_fd197,0.598,原挂点包围盒相交，需看实物轮廓
+MCX Spear lt 突击步枪,tacz:mcx_spear_lt,TD 快拆握把 沙色款,suffuse:grip_td,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.188,原挂点包围盒相交，需看实物轮廓
+MCX Spear lt 突击步枪,tacz:mcx_spear_lt,TD 快拆握把 黑色款,suffuse:grip_td_black,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.196,原挂点包围盒相交，需看实物轮廓
+MCX Spear lt 突击步枪,tacz:mcx_spear_lt,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.195,原挂点包围盒相交，需看实物轮廓
+MCX Spear lt 突击步枪,tacz:mcx_spear_lt,TD 快拆握把 绿色款,suffuse:grip_td_green,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.184,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,刀锋47握把,gucci_attachments:grip_anchorage,M9 刺刀,tacz:bayonet_m9,0.957,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,戴摩硬握把,gucci_attachments:grip_angled3,M9 刺刀,tacz:bayonet_m9,0.696,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,弗基泰克死神56前握把,gucci_attachments:grip_bojin1,M9 刺刀,tacz:bayonet_m9,0.957,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,CQR 握把,gucci_attachments:grip_cqr,M9 刺刀,tacz:bayonet_m9,1.058,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,相位3型 握把,gucci_attachments:grip_phase,M9 刺刀,tacz:bayonet_m9,1.08,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,CAG Gangster 握把,suffuse:grip_flashlight,M9 刺刀,tacz:bayonet_m9,0.599,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,TD 快拆握把 沙色款,suffuse:grip_td,M9 刺刀,tacz:bayonet_m9,0.352,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,TD 快拆握把 沙色款,suffuse:grip_td,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.158,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,TD 快拆握把 黑色款,suffuse:grip_td_black,M9 刺刀,tacz:bayonet_m9,0.356,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,TD 快拆握把 黑色款,suffuse:grip_td_black,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.166,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,M9 刺刀,tacz:bayonet_m9,0.368,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,TD 快拆握把 灰蓝色款,suffuse:grip_td_blue_grey,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.165,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,TD 快拆握把 绿色款,suffuse:grip_td_green,M9 刺刀,tacz:bayonet_m9,0.341,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,TD 快拆握把 绿色款,suffuse:grip_td_green,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.153,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,手枪式紧凑镭射,suffuse:pistollaser,M9 刺刀,tacz:bayonet_m9,0.933,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,SI 三角斜角握把,tacz:grip_cobra,M9 刺刀,tacz:bayonet_m9,0.959,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,Magpul AFG 斜角握把,tacz:grip_magpul_afg,M9 刺刀,tacz:bayonet_m9,0.937,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,塔伦 AFG2 斜角握把,tacz:grip_magpul_afg_2,M9 刺刀,tacz:bayonet_m9,0.795,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,TROY 模块化斜角握把,tacz:grip_troy,M9 刺刀,tacz:bayonet_m9,0.92,原挂点包围盒相交，需看实物轮廓
+MK18 特种作战步枪,tacz:mk18,科赫 游骑兵重型握把,tacz:grip_vertical_ranger,M9 刺刀,tacz:bayonet_m9,1.016,原挂点包围盒相交，需看实物轮廓
+MRAD 狙击步枪,tacz:mrad,Mark 5 HD 5-25x 组合式光学瞄具,tacz:scope_mk5hd,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.205,原挂点包围盒相交，需看实物轮廓
+MRAD 狙击步枪,tacz:mrad,脉冲星 XL50 6-10x 热成像瞄具,tacz:scope_xl50,AN/PEQ-2 战术镭射,suffuse:laser_an_peq_2a,0.227,原挂点包围盒相交，需看实物轮廓
+URGI 突击步枪,tacz:urgi,CAG Gangster 握把,suffuse:grip_flashlight,M9 刺刀,tacz:bayonet_m9,0.643,原挂点包围盒相交，需看实物轮廓
+URGI 突击步枪,tacz:urgi,TROY 模块化斜角握把,tacz:grip_troy,M9 刺刀,tacz:bayonet_m9,0.435,原挂点包围盒相交，需看实物轮廓

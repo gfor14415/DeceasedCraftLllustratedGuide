@@ -30,10 +30,11 @@ try {
   // production env vars are provided by the platform
 }
 
-const endpoint = process.env.RUSTFS_ENDPOINT;
-const bucket = process.env.RUSTFS_BUCKET ?? 'wzsj-media';
-const accessKeyId = process.env.RUSTFS_ACCESS_KEY;
-const secretAccessKey = process.env.RUSTFS_SECRET_KEY;
+const endpoint = process.env.S3_ENDPOINT ?? process.env.RUSTFS_ENDPOINT;
+const bucket = process.env.S3_BUCKET ?? process.env.RUSTFS_BUCKET ?? 'wzsj-media';
+const accessKeyId = process.env.S3_ACCESS_KEY ?? process.env.RUSTFS_ACCESS_KEY;
+const secretAccessKey = process.env.S3_SECRET_KEY ?? process.env.RUSTFS_SECRET_KEY;
+const region = process.env.S3_REGION ?? 'us-east-1';
 
 if (!endpoint || !accessKeyId || !secretAccessKey) {
   console.error('Missing RUSTFS_ENDPOINT / RUSTFS_ACCESS_KEY / RUSTFS_SECRET_KEY（本地放 .env）');
@@ -46,7 +47,7 @@ const MANIFEST_ONLY = process.argv.includes('--manifest-only');
 
 const s3 = new S3Client({
   endpoint,
-  region: 'us-east-1',
+  region,
   forcePathStyle: true,
   credentials: { accessKeyId, secretAccessKey },
 });

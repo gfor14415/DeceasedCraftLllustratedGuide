@@ -1,52 +1,48 @@
-﻿载具ID,名称,处理,并入基础车型
-belroftmotors:adventure,棕色探险者厢式车,已补入主列表,belroftmotors:adventure
-belroftmotors:adventure_ambulance,探险者救护车（橙色）,并入变体/同级模型,belroftmotors:adventure
-belroftmotors:adventure_police,探险者警车（白色）,并入变体/同级模型,belroftmotors:adventure
-belroftmotors:boat_trailer,M89船艇拖车,已补入主列表,belroftmotors:boat_trailer
-belroftmotors:bullfrog,橙色牛蛙肌肉车,已补入主列表,belroftmotors:bullfrog
-belroftmotors:citadel,棕色堡垒牵引车,已补入主列表,belroftmotors:citadel
-belroftmotors:conquest_police,征服者警用皮卡（白色）,并入变体/同级模型,belroftmotors:conquest_black
-belroftmotors:corallum_police,珊瑚号警用船艇（橙色）,并入变体/同级模型,belroftmotors:corallum_black
-belroftmotors:emperor_fire_chief,帝皇消防指挥车,并入变体/同级模型,belroftmotors:emperor_black
-belroftmotors:emperor_police,帝皇警用轿车（白色）,并入变体/同级模型,belroftmotors:emperor_black
-belroftmotors:fisker_type_b,棕色菲斯克小艇（B型）,已补入主列表,belroftmotors:fisker_type_b
-belroftmotors:keeper_fire_chief,卫士消防指挥车,并入变体/同级模型,belroftmotors:keeper_black
-belroftmotors:keeper_police,卫士警用越野车（绿色）,并入变体/同级模型,belroftmotors:keeper_black
-belroftmotors:nugget,棕色金粒三轮车,已补入主列表,belroftmotors:nugget
-belroftmotors:nugget_police,金粒警用三轮车（绿色）,并入变体/同级模型,belroftmotors:nugget
-belroftmotors:trailer_cars,M271汽车运输半挂车,已补入主列表,belroftmotors:trailer_cars
-belroftmotors:trailer_dry_van,棕色厢式货运半挂车,已补入主列表,belroftmotors:trailer_dry_van
-belroftmotors:trailer_tanker,棕色罐式半挂车,已补入主列表,belroftmotors:trailer_tanker
-belroftmotors:trailer_trucks,M271-1卡车运输半挂车,已补入主列表,belroftmotors:trailer_trucks
-mtsofficialpack:comanche,红色科曼奇,已补入主列表,mtsofficialpack:comanche
-mtsofficialpack:e500,红色日食500,已补入主列表,mtsofficialpack:e500
-mtsofficialpack:mc172,橡木塞斯纳172,已补入主列表,mtsofficialpack:mc172
-mtsofficialpack:merc230,棕色梅赛德斯,已补入主列表,mtsofficialpack:merc230
-mtsofficialpack:quad,橙色四轮全地形车,已补入主列表,mtsofficialpack:quad
-qmp_n:2s17_2,2S17 2,已补入主列表,qmp_n:2s17_2
-qmp_n:bmd1p,Bmd1P,已补入主列表,qmp_n:bmd1p
-qmp_n:brdm2_1,Brdm2 1,并入变体/同级模型,qmp_s:brdm2
-qmp_n:brdm2_2,Brdm2 2,并入变体/同级模型,qmp_s:brdm2
-qmp_n:bredly1,M2A3布雷德利2000年型，配备布雷德利反应装甲 [绿色],已补入主列表,qmp_n:bredly1
-qmp_n:gaz_tiger_m,Gaz Tiger M,已补入主列表,qmp_n:gaz_tiger_m
-qmp_n:gaz_tiger_m1,Gaz Tiger M1,并入变体/同级模型,qmp_n:gaz_tiger_m
-qmp_n:humvee4_1,HMMWV M1114 1994年型，配备M2勃朗宁重机枪 [绿色],并入变体/同级模型,qmp_n:humvee4
-qmp_n:humvee4_2,HMMWV M1114 1994年型，配备DSHK重机枪 [绿色],并入变体/同级模型,qmp_n:humvee4
-qmp_n:humvee4_3,HMMWV M1114 1994年型，配备MK-19榴弹发射器 [绿色],并入变体/同级模型,qmp_n:humvee4
-qmp_n:humvee_1,HMMWV M1167A1 1985年型，配备M2勃朗宁重机枪 [绿色],并入变体/同级模型,qmp_n:humvee
-qmp_n:humvee_2,HMMWV M1167A1 1985年型，配备DSHK重机枪 [绿色],并入变体/同级模型,qmp_n:humvee
-qmp_n:humvee_3,HMMWV M1167A1 1985年型，配备MK-19榴弹发射器 [绿色],并入变体/同级模型,qmp_n:humvee
-qmp_n:leopard2a5,豹2A5 1995年型 [绿色],已补入主列表,qmp_n:leopard2a5
-qmp_n:leopard2a6,豹2A6 2000年型 [绿色],已补入主列表,qmp_n:leopard2a6
-qmp_n:leopard2a7,豹2A7V 2019年型 [绿色],已补入主列表,qmp_n:leopard2a7
-qmp_n:leopard2a7hu,豹2A7HU 2018年型 [绿色],已补入主列表,qmp_n:leopard2a7hu
-qmp_n:m60tts,M60A3 1978年型，配备坦克热成像瞄准镜 [绿色],已补入主列表,qmp_n:m60tts
-qmp_n:maxxpro,万国MaxxPro 2007年型 [绿色],已补入主列表,qmp_n:maxxpro
-qmp_n:maxxpro_dshk,万国MaxxPro 2007年型，配备DSHK重机枪 [绿色],并入变体/同级模型,qmp_n:maxxpro
-qmp_n:maxxpro_m2,万国MaxxPro 2007年型，配备M2勃朗宁重机枪 [绿色],并入变体/同级模型,qmp_n:maxxpro
-qmp_n:maxxpro_mk19,万国MaxxPro 2007年型，配备MK-19榴弹发射器 [绿色],并入变体/同级模型,qmp_n:maxxpro
-qmp_n:sprutb_base,Sprutb Base,已补入主列表,qmp_n:sprutb_base
-qmp_n:ural4320,Ural4320,已补入主列表,qmp_n:ural4320
-qmp_n:varta2,Varta2,已补入主列表,qmp_n:varta2
-qmp_n:varta2_dshk,Varta2 Dshk,并入变体/同级模型,qmp_n:varta2
-qmp_n:varta2_m2,Varta2 M2,并入变体/同级模型,qmp_n:varta2
+﻿载具ID,名称,处理,基础车型
+belroftmotors:brotchen_black,圆面包轿车,更新通用配方,belroftmotors:brotchen_black
+belroftmotors:conquest_black,征服者皮卡,更新通用配方,belroftmotors:conquest_black
+belroftmotors:emperor_black,帝皇轿车,更新通用配方,belroftmotors:emperor_black
+belroftmotors:fisker_type_a_black,菲斯克小艇,更新通用配方,belroftmotors:fisker_type_a_black
+belroftmotors:harpy_black,哈比卡车,更新通用配方,belroftmotors:harpy_black
+belroftmotors:horizon_black,地平线轿车,更新通用配方,belroftmotors:horizon_black
+belroftmotors:keeper_black,卫士越野车,更新通用配方,belroftmotors:keeper_black
+belroftmotors:starfish_black,海星号船艇,更新通用配方,belroftmotors:starfish_black
+mtsofficialpack:firetruck,消防车,更新通用配方,mtsofficialpack:firetruck
+mtsofficialpack:fordmustang69_black,福特野马,更新通用配方,mtsofficialpack:fordmustang69_black
+mtsofficialpack:ft17_blue,雷诺FT,更新通用配方,mtsofficialpack:ft17_blue
+mtsofficialpack:gmcbrig_black,GMC 准将,更新通用配方,mtsofficialpack:gmcbrig_black
+mtsofficialpack:scout_black,侦察兵,更新通用配方,mtsofficialpack:scout_black
+oamp:cagouille_black,卡古耶,更新通用配方,oamp:cagouille_black
+oamp:camaro_black,科迈罗,更新通用配方,oamp:camaro_black
+oamp:escargot_black,埃斯卡戈,更新通用配方,oamp:escargot_black
+oamp:highwayman_blue,公路劫匪,更新通用配方,oamp:highwayman_blue
+oamp:luxorama_black,华览号,更新通用配方,oamp:luxorama_black
+oamp:luxorama_taxi,华览号出租车,更新通用配方,oamp:luxorama_taxi
+oamp:stationmerc_beige,旅行车,更新通用配方,oamp:stationmerc_beige
+oamp:vwbus_red,大众巴适,更新通用配方,oamp:vwbus_red
+belroftmotors:adventure,探险者厢式车,更新通用配方,belroftmotors:adventure
+belroftmotors:bullfrog,牛蛙肌肉车,更新通用配方,belroftmotors:bullfrog
+belroftmotors:citadel,堡垒牵引车,更新通用配方,belroftmotors:citadel
+belroftmotors:fisker_type_b,菲斯克小艇（B型）,更新通用配方,belroftmotors:fisker_type_b
+belroftmotors:trailer_cars,M271 汽车运输半挂车,更新通用配方,belroftmotors:trailer_cars
+belroftmotors:trailer_dry_van,厢式货运半挂车,更新通用配方,belroftmotors:trailer_dry_van
+belroftmotors:trailer_tanker,罐式半挂车,更新通用配方,belroftmotors:trailer_tanker
+belroftmotors:trailer_trucks,M271-1 卡车运输半挂车,更新通用配方,belroftmotors:trailer_trucks
+mtsofficialpack:merc230,梅赛德斯,更新通用配方,mtsofficialpack:merc230
+mtsofficialcombatpack:apc_mtlb,MT-LB 装甲输送车,新增载具定义,mtsofficialcombatpack:apc_mtlb
+mtsofficialcombatpack:ifv_bmp2,BMP-2M 步兵战车,新增载具定义,mtsofficialcombatpack:ifv_bmp2
+mtsofficialcombatpack:ifv_bmp3,BMP-3 步兵战车,新增载具定义,mtsofficialcombatpack:ifv_bmp3
+mtsofficialcombatpack:ifv_bradley,M2 布雷德利步兵战车,新增载具定义,mtsofficialcombatpack:ifv_bradley
+mtsofficialcombatpack:imv_tigr_m,虎式 TIGR-M,新增载具定义,mtsofficialcombatpack:imv_tigr_m
+mtsofficialcombatpack:imv_varta,VARTA 装甲车,新增载具定义,mtsofficialcombatpack:imv_varta
+mtsofficialcombatpack:spaag_2s38,2S38 自行高炮,新增载具定义,mtsofficialcombatpack:spaag_2s38
+mtsofficialcombatpack:tank_leo2a7,豹 2A7V 主战坦克,新增载具定义,mtsofficialcombatpack:tank_leo2a7
+mtsofficialcombatpack:tank_t72,T-72B3 主战坦克,新增载具定义,mtsofficialcombatpack:tank_t72
+mtsofficialcombatpack:truck_ural,乌拉尔卡车,新增载具定义,mtsofficialcombatpack:truck_ural
+oamp:crocodile,Crocodile,新增载具定义,oamp:crocodile
+oamp:ikarus,Ikarus,新增载具定义,oamp:ikarus
+belroftmotors:cosmos,Cosmos,新增配方索引,belroftmotors:cosmos
+belroftmotors:galore,Galore,新增配方索引,belroftmotors:galore
+belroftmotors:paragon,Paragon,新增配方索引,belroftmotors:paragon
+belroftmotors:sunset,Sunset,新增配方索引,belroftmotors:sunset
+belroftmotors:voyager,Voyager,新增配方索引,belroftmotors:voyager

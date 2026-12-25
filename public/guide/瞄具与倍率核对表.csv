@@ -1,0 +1,87 @@
+﻿编号,瞄具,档位,倍率,模型视场角,瞄准方式,视点 X,视点 Y,视点 Z,游戏贴图
+bf1:marksman_scope,PPCo 2.5-4x 光学瞄具,1,2.5,40,division,0,-0.01562,5.625,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/marksman_scope.png
+bf1:marksman_scope,PPCo 2.5-4x 光学瞄具,2,4.0,40,division,0,-0.01562,5.625,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/marksman_scope.png
+bf1:scope_nvk_nxt,NVK-NXT 2x 复合瞄具,1,2.5,25,division_2,0,1.5,12.25,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/scope_nvk_nxt.png
+bf1:scope_nvk_nxt,NVK-NXT 2x 复合瞄具,2,1.25,40,division,0,3.0375,6.25,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/scope_nvk_nxt.png
+bf1:sight_fusion_holo,融合全息准镜,1,1.33,62,division,0,1.025,7.5,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/sight_fusion_holo.png
+bf1:sight_nydar,Nydar M47 反射式瞄具,1,1.33,45,division,0,1.25,6,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/sight_nydar.png
+bf1:sight_okp8,K8 增高 全息准镜,1,1.5,55,division,0,1.3688,7,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/sight_okp8.png
+bf1:sight_reflector,RAF 反射式瞄具,1,1.5,40,division,0,3.1,7.5,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/sight_reflector.png
+bf1:sniper_scope,PPCo 6-10x 光学瞄具,1,6.0,30,division,0,-0.01562,9,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/sniper_scope.png
+bf1:sniper_scope,PPCo 6-10x 光学瞄具,2,10.0,30,division,0,-0.01562,9,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/sniper_scope.png
+gucci_attachments:scope_bojin1,JAK无框瞄具,1,1.33,70.0,division,0,1.375,7.25,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/scope_bojin1.png
+gucci_attachments:scope_karrina,"""卡瑞娜"" 速瞄",1,1.25,70.0,division,0,1.85,6.4,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/scope_karrina.png
+gucci_attachments:scope_karrina,"""卡瑞娜"" 速瞄",2,3,70.0,division,0,1.85,6.4,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/scope_karrina.png
+gucci_attachments:sight_hco,HCO 全息瞄准镜,1,1.33,70.0,division,0,2,6.5,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/sight_hco.png
+gucci_attachments:sight_olight_red_dot,傲雷 红点瞄准镜,1,1.25,70.0,division,0,0.9375,7,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/sight_olight_red_dot.png
+rebel:scope_70s,70s 坦克炮镜,1,2,40,division,0,1.8125,6.25,overrides/tacz/rebel_default_gun/assets/rebel/textures/attachment/uv/scope_70s.png
+rebel:scope_70s,70s 坦克炮镜,2,3.5,40,division,0,1.8125,6.25,overrides/tacz/rebel_default_gun/assets/rebel/textures/attachment/uv/scope_70s.png
+suffuse:scope_compm4,Aimpoint CompM4 红点瞄准镜,1,1.5,60.0,division,0,1.91809,6.65386,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/scope_compm4.png
+suffuse:scope_ks23m,PU 短型光学瞄具,1,3.5,50.0,division,0,1.17813,6.425,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/scope_ks23m.png
+suffuse:scope_pf98a,PF-98A 固定式瞄具,1,6,35,division,0,1.07613,9.4625,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/scope_pf98a.png
+suffuse:scope_qlu11s,QLU-11 光电瞄具,1,1.33,40,division,0,0.85113,10.2,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/scope_qlu11s.png
+suffuse:scope_qlu11s,QLU-11 光电瞄具,2,6,40,division,0,0.85113,10.2,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/scope_qlu11s.png
+suffuse:scope_sig_tango_msr_1_6,SIG TANGO 1-6 速瞄具,1,1.33,50.0,division,0,1.80313,6.2,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/scope_sig_tango_msr_1_6.png
+suffuse:scope_sig_tango_msr_1_6,SIG TANGO 1-6 速瞄具,2,6,50.0,division,0,1.80313,6.2,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/scope_sig_tango_msr_1_6.png
+suffuse:sight_cobra_ekp_818,EKP-8-18 反射式瞄具,1,1.5,55.0,division,-0.01201,1.8062,10.1366,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/sight_cobra_ekp_818.png
+suffuse:sight_dbala2,DBAL-A2 战术镭射,1,1.2,75.0,激光,-2.84339,2.6002,9.75,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/sight_dbala2.png
+tacz:scope_1873_6x,老式 春田神射手瞄具,1,6,33.0,division,2,10.875,10,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_1873_6x.png
+tacz:scope_98k,毛瑟 4x 光学瞄具,1,4.25,30,division,0,1.78125,10,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_98k.png
+tacz:scope_acog_ta31,TA31 2x 先进战斗光学瞄具,1,2.5,30.0,division,0,1.825,10,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_acog_ta31.png
+tacz:scope_aug_default,AUG 内置瞄具,1,4.25,35.0,division,0,1.4375,9.25,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_aug_default.png
+tacz:scope_contender,竞技者 4x 光学瞄具,1,4.25,36,division,0,1.375,12,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_contender.png
+tacz:scope_elcan_4x,埃尔坎 4x 光学瞄具,1,4.25,35.0,division,0,1.78125,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_elcan_4x.png
+tacz:scope_elcan_4x,埃尔坎 4x 光学瞄具,2,1.25,55.0,division,0,1.78125,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_elcan_4x.png
+tacz:scope_hamr,HAMR 3x 组合式光学瞄具,1,3.25,40.0,division_2,0,1.9375,9,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_hamr.png
+tacz:scope_hamr,HAMR 3x 组合式光学瞄具,2,1.25,60.0,division,0,3.5625,8,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_hamr.png
+tacz:scope_lpvo_1_6,LPVO 1-6倍瞄具,1,6.25,30.0,division,0,1.8125,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_lpvo_1_6.png
+tacz:scope_lpvo_1_6,LPVO 1-6倍瞄具,2,3.25,45.0,division,0,1.8125,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_lpvo_1_6.png
+tacz:scope_lpvo_1_6,LPVO 1-6倍瞄具,3,1.25,60.0,division,0,1.8125,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_lpvo_1_6.png
+tacz:scope_mk5hd,Mark 5 HD 5-25x 组合式光学瞄具,1,5,27.0,division_2,0,2.0625,14,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_mk5hd.png
+tacz:scope_mk5hd,Mark 5 HD 5-25x 组合式光学瞄具,2,25,10.0,division_2,0,2.0625,14,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_mk5hd.png
+tacz:scope_mk5hd,Mark 5 HD 5-25x 组合式光学瞄具,3,1.25,60.0,division,0,5.21875,8,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_mk5hd.png
+tacz:scope_qmk152,QMK-152 3x 白光瞄准镜,1,3.25,50,division,0,1.82308,7.875,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_qmk152.png
+tacz:scope_retro_2x,"3x 光学瞄具""复古""",1,3.25,45.0,division,0,1.0625,8.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_retro_2x.png
+tacz:scope_standard_8x,斥候 4-10x 光学瞄具,1,4.5,40.0,division,0,1.875,11,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_scout.png
+tacz:scope_standard_8x,斥候 4-10x 光学瞄具,2,10,25.0,division,0,1.875,11,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_scout.png
+tacz:scope_vudu,巫毒 1-6x 组合式精确瞄具,1,6.5,30.0,division_2,0,1.875,11,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_vudu.png
+tacz:scope_vudu,巫毒 1-6x 组合式精确瞄具,2,1.35,60.0,division,-1.71056,0.83556,11,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_vudu.png
+tacz:sight_552,EOTECH 552全息瞄具,1,1.5,35.0,division,0,1.747,13,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_552.png
+tacz:sight_acro_pistol,ACRO P-1 反射式瞄具,1,1.25,45.0,division,0,0.8125,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_acro_pistol.png
+tacz:sight_acro_rifle,ACRO P-1 增高 反射式瞄具,1,2,45.0,division,0,1.5625,11,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_acro_rifle.png
+tacz:sight_coyote,Coyote 红点瞄准镜,1,1.5,40.0,division,0,1.68,11.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_coyote.png
+tacz:sight_deltapoint_pistol,DeltaPoint 反射式瞄具,1,1.25,45.0,division,0,0.78915,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_deltapoint_pistol.png
+tacz:sight_deltapoint_rifle,DeltaPoint 增高 反射式瞄具,1,1.5,45.0,division,0,1.72665,11,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_deltapoint_rifle.png
+tacz:sight_exp3,EXP3全息瞄具,1,1.5,35.0,division,0,2.1375,13,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_exp3.png
+tacz:sight_fastfire_pistol,FastFire 反射式瞄具,1,1.25,45.0,division,0,0.8281,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_fastfire_pistol.png
+tacz:sight_fastfire_rifle,FastFire 增高 射式瞄具,1,1.5,45.0,division,0,1.78123,11,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_fastfire_rifle.png
+tacz:sight_okp7,OKP-7 反射式瞄具,1,1.5,45.0,division,0.125,0.9688,10,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_okp7.png
+tacz:sight_p90,Sight p90,1,1.35,45.0,division,0,1.05875,12,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_p90.png
+tacz:sight_pk06_pistol,PK06 反射式瞄具,1,1.5,45.0,division,0,0.9005,10,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_pk06_pistol.png
+tacz:sight_pk06_rifle,PK06 增高 反射式瞄具,1,1.5,45.0,division,0,1.9005,11,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_pk06_rifle.png
+tacz:sight_rmr_dot,RMR迷你红点瞄具,1,1.25,45.0,division,0,0.75,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_rmr_dot.png
+tacz:sight_sro_dot,SRO 微型红点瞄具,1,1.25,45.0,division,0,1,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_sro_dot.png
+tacz:sight_srs_02,SRS-02 反射式瞄具,1,1.5,40.0,division,0,1.6875,16.625,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_srs_02.png
+tacz:sight_t1,T1封闭式红点瞄具,1,1.5,35.0,division,0,0.93438,20,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_t1.png
+tacz:sight_t2,T2封闭式红点瞄具,1,1.5,35.0,division,0,2.16875,12,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_t2.png
+tacz:sight_uh1,UH-1 智能数显瞄具,1,1.75,35.0,division,0,2.225,12.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_uh1.png
+tacz:oem_sight_1,原厂战术机瞄,1,1.33,40.0,实体照门,0,1.65433,9.75,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/uv/m4a1.png
+tacz:oem_sight_2,原厂格斗机瞄,1,1.33,40.0,实体照门,0,1.65433,9.75,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/uv/m4a1.png
+tacz:oem_sight_aug,AUG 原厂机瞄,1,1.33,40.0,实体照门,0,1.1875,9,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/oem_sight_aug.png
+tacz:oem_sight_hk,原厂HK机瞄,1,1.33,40.0,实体照门,0,1.31009,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/oem_sight_hk.png
+tacz:scope_1866_4x,老式 温彻斯特神射手瞄具,1,3.25,33.0,division,1.75,11.375,13.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_1866_4x.png
+tacz:scope_amg_10,旋涡 AMG 10 组合式光学瞄具,1,7.25,25.0,division_2,0,1.90646,9.85072,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_amg_10.png
+tacz:scope_amg_10,旋涡 AMG 10 组合式光学瞄具,2,4.25,40.0,division_2,0,1.90646,9.85072,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_amg_10.png
+tacz:scope_amg_10,旋涡 AMG 10 组合式光学瞄具,3,1.25,60.0,division,0,4.12474,8,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_amg_10.png
+tacz:scope_c79,C79 重型光学瞄具,1,3.75,36.0,division,0,2.46875,11.25,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_c79.png
+tacz:scope_mk4ert,Mark 4 ER/T 8x 光学瞄具,1,8,25.0,division,0,1.75,8.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_mk4ert.png
+tacz:scope_pso_1,PSO-1 光学瞄具,1,8.25,13.0,division,0.2923,0.4173,11,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_pso_1.png
+tacz:scope_reap_ir,REAP-IR 2-4x 热成像瞄具,1,2.5,30,division,0,1.8125,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_reap_ir.png
+tacz:scope_reap_ir,REAP-IR 2-4x 热成像瞄具,2,4,30,division,0,1.8125,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_reap_ir.png
+tacz:scope_xl50,脉冲星 XL50 6-10x 热成像瞄具,1,6,20,division,0,1.75,10,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_xl50.png
+tacz:scope_xl50,脉冲星 XL50 6-10x 热成像瞄具,2,10,20,division,0,1.75,10,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_xl50.png
+tacz:scope_xm157,XM157 4-8x 火控瞄具,1,4.25,45.0,division,0,1.7359,9.25,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_xm157.png
+tacz:scope_xm157,XM157 4-8x 火控瞄具,2,8.25,25.0,division,0,1.7359,9.25,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_xm157.png
+tacz:sight_1p87,1P87 反射式瞄具,1,1.5,40,division,0,2.3,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_1p87.png
+tacz:sight_apm4s,APM4s 红点反射式瞄具,1,2,38.0,division,0,1.25,10.5,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_apm4s.png
+tacz:sight_infitac_fmp13,FMP13 微型热成像瞄具,1,1.25,45.0,division,0,1.075,11,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_infitac_fmp13.png

@@ -1,0 +1,213 @@
+﻿条目,图鉴名,模型或骨架,贴图来源,姿势或说明,基础渲染倍率
+zombie_extreme:boomer,爆炸者,assets/zombie_extreme/geo/fatinfected.geo.json#idle,assets/zombie_extreme/textures/entities/fatinfected.png,idle,1
+zombie_extreme:parasite,寄生虫,overrides/kubejs/assets/zombie_extreme/geo/parasite.geo.json#idle,assets/zombie_extreme/textures/entities/parasite.png,idle,1
+zombie_extreme:inflated,膨肿怪,assets/zombie_extreme/geo/inflated.geo.json#idle,assets/zombie_extreme/textures/entities/inflated.png,idle,1
+zombie_extreme:infected_hazmat,被感染的防化员,overrides/kubejs/assets/zombie_extreme/geo/infectedhazmat.geo.json#idle,assets/zombie_extreme/textures/entities/infectedhazmat.png,idle,1
+undead_revamp2:sucker,吸蚀怪,LAP 0.7 / assets/undead_revamp2/geo/sucker.geo.json#flying,LAP 0.7 / assets/undead_revamp2/textures/entities/thesucker.png,flying,1
+undead_revamp2:thepregnant,孕胎者,LAP 0.7 / assets/undead_revamp2/geo/pregnant.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/thepregnant.png,idle,1.25
+undead_revamp2:deadclogger,腐豕尸体,LAP 0.7 / assets/undead_revamp2/geo/clogger.geo.json#ded,LAP 0.7 / assets/undead_revamp2/textures/entities/deadclogger.png,ded,2
+undead_revamp2:clogger,腐豕,LAP 0.7 / assets/undead_revamp2/geo/clogger.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/theclogger.png,idle,1.9
+undead_revamp2:thelurker,伏从魔,LAP 0.7 / assets/undead_revamp2/geo/lurker.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/lurker_tezture.png + LAP 0.7 / assets/undead_revamp2/textures/entities/lurker_glowss.png,idle,1
+undead_revamp2:theskeeper,养蛊人,LAP 0.7 / assets/undead_revamp2/geo/skeeper.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/theskeeper.png,idle,1
+undead_revamp2:thesomnolence,瞌睡蝇,LAP 0.7 / assets/undead_revamp2/geo/tsetse.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/somnotest.png + LAP 0.7 / assets/undead_revamp2/textures/entities/somnolest_glow.png,idle,0.25
+necroanimalict:zlama,僵尸羊驼,Modelzlama,assets/necroanimalict/textures/entities/zlama.png,静态展示,1
+necroanimalict:zat,僵尸猫,Modelzat,assets/necroanimalict/textures/entities/zat.png,静态展示,1
+necroanimalict:zorse,僵尸马,Modelzorse,assets/necroanimalict/textures/entities/zorse.png,静态展示,1
+necroanimalict:zolphin,僵尸海豚,Modelzolphin,assets/necroanimalict/textures/entities/zolphin.png,静态展示,1
+necroanimalict:zolf,僵尸狼,Modelzolf,assets/necroanimalict/textures/entities/zolf.png,静态展示,1
+spore:griefer,侵袭者,GrieferModel,assets/spore/textures/entity/griefer.png + assets/spore/textures/entity/eyes/griefer.png,静态展示,1
+spore:inf_human,菌染人类,InfectedModel,assets/spore/textures/entity/infected.png + assets/spore/textures/entity/eyes/infected.png,静态展示,1
+spore:inf_husk,菌染尸壳,InfectedHuskModel,assets/spore/textures/entity/inf_husk.png + assets/spore/textures/entity/eyes/inf_husk.png,静态展示,1
+spore:inf_wanderer,菌染流浪商人,InfectedWandererModel,assets/spore/textures/entity/inf_wanderer.png + assets/spore/textures/entity/eyes/in_villager.png,静态展示,1
+spore:braiomil,舔舐者,BraionmilModel,assets/spore/textures/entity/baio.png + assets/spore/textures/entity/eyes/baio.png,静态展示,1
+spore:inf_villager,菌染村民,InfectedVillagerModel,assets/spore/textures/entity/villager/in_villager.png + assets/spore/textures/entity/eyes/in_villager.png,静态展示,1
+spore:inf_pillager,菌染掠夺者,InfectedPillagerModel,assets/spore/textures/entity/inf_pillager.png + assets/spore/textures/entity/eyes/inf_pillager.png,静态展示,1
+spore:spitter,喷吐者,SpitterModel,assets/spore/textures/entity/spitter.png + assets/spore/textures/entity/eyes/spitter.png,静态展示,1
+spore:leaper,激跃者,LeaperModel,assets/spore/textures/entity/leaper.png + assets/spore/textures/entity/eyes/leaper.png,静态展示,1
+spore:slasher,杀戮者,SlasherModel,assets/spore/textures/entity/slasher.png + assets/spore/textures/entity/eyes/slasher.png,静态展示,1
+spore:inf_evoker,菌染唤魔者,InfectedEvokerModel,assets/spore/textures/entity/inf_evoker.png + assets/spore/textures/entity/eyes/inf_evoker.png,静态展示,1
+spore:inf_hazmat,菌染研究员,InfectedHazmatModel,assets/spore/textures/entity/inf_hazmat.png + assets/spore/textures/entity/inf_hazmat_coat.png,静态展示,1
+spore:howler,咆哮者,HowlerModel,assets/spore/textures/entity/howler.png + assets/spore/textures/entity/eyes/howler.png,静态展示,1
+spore:stalker,追迹者,StalkerModel,assets/spore/textures/entity/stalker/stalker.png + assets/spore/textures/entity/eyes/stalker.png,静态展示,1
+spore:brute,蛮兽,BruteModel,assets/spore/textures/entity/brute.png + assets/spore/textures/entity/eyes/brute.png,静态展示,1
+spore:busser,邪灵,BusserModel,assets/spore/textures/entity/busser.png + assets/spore/textures/entity/eyes/busser.png,静态展示,1
+spore:volatile,巫猎饕,VolatileModel,assets/spore/textures/entity/volatile.png + assets/spore/textures/entity/eyes/volatile.png,静态展示,1
+spore:inf_drowned,菌染溺尸,InfectedDrownModel,assets/spore/textures/entity/inf_drowned.png + assets/spore/textures/entity/eyes/inf_drowned.png,静态展示,1
+spore:inf_player,菌染冒险家,InfectedPlayerModel,assets/spore/textures/entity/player/inf_player_steve.png,感染玩家 · Steve 皮肤,1
+spore:scamper,窜扰者,ScamperModel,assets/spore/textures/entity/scamper.png,静态展示,1
+spore:mound,菌囊,MoundModel,assets/spore/textures/entity/mound.png,静态展示,1
+spore:thorn,荆刺者,ThornModel,assets/spore/textures/entity/vervathorn.png + assets/spore/textures/entity/eyes/vervathorn.png,静态展示,1
+spore:umarmed,拥孢体,UmarmerModel,assets/spore/textures/entity/umarmer.png,静态展示,1
+spore:proto,雏型蜂巢思维,ProtoRedesign,assets/spore/textures/entity/proto_remade.png,静态展示,1
+spore:licker,凝袭魔之舌,LickerModel,assets/spore/textures/entity/gazen.png,静态展示,1
+spore:plagued,疫病者,PlaguedModel,assets/spore/textures/entity/plagued.png + assets/spore/textures/entity/eyes/plagued.png,静态展示,1
+spore:lacerator,撕裂者,LaceratorModel,assets/spore/textures/entity/lacerator.png + assets/spore/textures/entity/eyes/lacerator.png,静态展示,1
+spore:braurei,酿毒体,BraureiModel,assets/spore/textures/entity/brewery.png,静态展示,1
+spore:verva,保育体,verwahrungModel,assets/spore/textures/entity/verwahrung.png,静态展示,1
+spore:delusioner,妄念体,DelusionerModel,assets/spore/textures/entity/delusioner.png,静态展示,1
+spore:gastgaber,菌主,GastgeberModel,assets/spore/textures/entity/gast.png,静态展示,1
+spore:jagd,潜猎兽,JagdhundModel,assets/spore/textures/entity/jagdhund.png + assets/spore/textures/entity/eyes/jagdhund.png,静态展示,1
+spore:bloater,深潜者,BloaterModel,assets/spore/textures/entity/bloater.png + assets/spore/textures/entity/eyes/bloater.png,静态展示,1
+spore:biobloob,菌染憎恶,BiobloobModel,assets/spore/textures/entity/biobloob.png + assets/spore/textures/entity/eyes/biobloob.png,静态展示,1
+spore:scavenger,食腐鹫,ScavengerModel,assets/spore/textures/entity/scavenger.png + assets/spore/textures/entity/eyes/scavenger.png,静态展示,1
+spore:nuclea,纳克拉维,NuckelaveModel,assets/spore/textures/entity/nuckelave.png + assets/spore/textures/entity/eyes/nuckelave.png,静态展示,1
+spore:hevoker,邪菌术士,HevokerModel,assets/spore/textures/entity/hyper_evoker.png + assets/spore/textures/entity/eyes/hyper_evoker.png,静态展示,1
+spore:hvindicator,铁斧投手,hVindicatorModel,assets/spore/textures/entity/hindicator.png + assets/spore/textures/entity/eyes/hindicator.png,静态展示,1
+spore:inebriater,酗酒者,InebriaterModel,assets/spore/textures/entity/inebriater.png + assets/spore/textures/entity/eyes/inebriater.png,静态展示,1
+spore:saugling,畸尾婴,SauglingModel,assets/spore/textures/entity/saugling.png + assets/spore/textures/entity/eyes/saugling.png,静态展示,1
+spore:hohlfresser,噬袭魔,hohlfresserHeadModel + HohlfresserSeg1Model + HohlfresserSeg2Model + HohlfresserSeg3Model + hohlfresserTailModel,assets/spore/textures/entity/hohl_head.png + assets/spore/textures/entity/eyes/hohl_head.png + assets/spore/textures/entity/hohl/hohl_seg1.png + assets/spore/textures/entity/hohl/hohl_seg2.png + assets/spore/textures/entity/hohl/hohl_seg3.png,头、身节与尾部组合展示,1
+spore:mephitic,恶涎者,MephiticModel,assets/spore/textures/entity/mephitic.png + assets/spore/textures/entity/eyes/mephitic.png,静态展示,1
+spore:chemist,药剂师,ChemistModel,assets/spore/textures/entity/chemist.png,静态展示,1
+spore:naiad,塞壬,NaiadModel,assets/spore/textures/entity/naiad.png + assets/spore/textures/entity/eyes/naiad.png,静态展示,1
+spore:vanguard,先兆者,VanguardModel,assets/spore/textures/entity/vanguard.png + assets/spore/textures/entity/eyes/vanguard.png,静态展示,1
+spore:bairn,菌染幼体,BairnModel,assets/spore/textures/entity/bairn/bairn_human.png,静态展示,1
+spore:grober,金刚兽,GroberfubModel,assets/spore/textures/entity/grober.png + assets/spore/textures/entity/eyes/grober.png,静态展示,1
+spore:gargoyle,石像鬼,gargoyleModel,assets/spore/textures/entity/gargoyle.png + assets/spore/textures/entity/eyes/gargoyle.png,静态展示,1
+spore:inf_diseased_villager,菌染僵尸村民,InfectedZombieVillager,assets/spore/textures/entity/z_villager/inf_zombie_villager.png + assets/spore/textures/entity/eyes/inf_zombie_villager.png,静态展示,1
+spore:arena_tendril,竞技场触须,ArenaTendrilModel,assets/spore/textures/entity/raid_tendril.png + assets/spore/textures/entity/eyes/raid_tendril.png,静态展示,1
+deaceased:bugger,浮游虫,assets/deaceased/geo/bugger.geo.json#idle,assets/deaceased/textures/entities/bugger.png,idle,1
+deaceased:theface,巨脸怪（巨面）,assets/deaceased/geo/delicate.geo.json#idle,assets/deaceased/textures/entities/theface.png,idle,1
+deaceased:guardian,守卫者,assets/deaceased/geo/guardian.geo.json#idle,assets/deaceased/textures/entities/guardian.png,idle,1
+deaceased:reeler,卷轮怪,Modelreeler,assets/deaceased/textures/entities/reeler.png,静态展示,1
+deaceased:flayedman,剥皮怪,assets/deaceased/geo/centipedesections_head_main.geo.json#idle + assets/deaceased/geo/centipedesections_head.geo.json#idle,assets/deaceased/textures/entities/centipedehead_main.png + assets/deaceased/textures/entities/centipedesection.png,头、身节与尾部组合展示,1
+hordes:ZombiePlayer,僵尸玩家,ZombiePlayerModel,assets/minecraft/textures/entity/player/wide/steve.png + overrides/kubejs/assets/hordes/textures/entity/layer/zombie_player_outer_layer.png,玩家皮肤随机 · 以 Steve 为例,1
+deaceased:boulder,巨石怪,assets/deaceased/geo/stone_throw.geo.json#idle,assets/deaceased/textures/entities/boulder.png,idle,1
+spore:inf_contruct,菌染构造体,InfestedContructModel,assets/spore/textures/entity/broken_construct.png + assets/spore/textures/entity/eyes/broken_construct.png,静态展示,1
+spore:gorgon,戈尔贡,gorgonModel,assets/spore/textures/entity/gorgon.png + assets/spore/textures/entity/eyes/gorgon.png,静态展示,1
+spore:conductor,指挥者,ConductorModel,assets/spore/textures/entity/conductor.png + assets/spore/textures/entity/eyes/conductor.png,静态展示,1
+spore:reaper,收割者,ReaperModel,assets/spore/textures/entity/reaper.png + assets/spore/textures/entity/eyes/reaper.png,静态展示,1
+spore:hivetumor,巢瘤,HivetumorModel,assets/spore/textures/entity/hivetumor.png,静态展示,1
+spore:hollen,霍伦,HollenhundModel,assets/spore/textures/entity/hollenhund.png + assets/spore/textures/entity/eyes/hollenhund.png,静态展示,1
+spore:verfall,腐败者,FungalDragonBodyModel + DragonNeckPieceElectricModel + DragonNeckPieceElectricMidModel + ElectricalDragonHeadModel + DragonNeckPieceSonicModel + DragonNeckPieceSonicMidModel + SonicDragonHeadModel + DragonNeckPieceTarModel + DragonNeckPieceTarMidModel + TarDragonHead + DragonTailPieceStartModel + DragonTailPieceTransitionModel + DragonTailPieceMid1Model + DragonTailPieceMid2Model + DragonTailPieceEndModel,assets/spore/textures/entity/dragon/verfalldrache.png + assets/spore/textures/entity/eyes/verfalldrache.png + assets/spore/textures/entity/dragon/verfa_elec_seg_start.png + assets/spore/textures/entity/dragon/verfa_elec_head.png + assets/spore/textures/entity/dragon/eyes/elec_dragon_eyes.png + assets/spore/textures/entity/dragon/verfa_sonic_seg.png + assets/spore/textures/entity/dragon/sonic_dragon_head.png + assets/spore/textures/entity/dragon/eyes/sonic_dragon_eyes.png + assets/spore/textures/entity/dragon/verfa_tar_seg.png + assets/spore/textures/entity/dragon/tar_dragon_head.png + assets/spore/textures/entity/dragon/eyes/tar_dragon_eyes.png + assets/spore/textures/entity/dragon/verfa_tail_seg.png,三首与尾部按游戏分段模型摆放,1
+spore:leviathan,利维坦,LeviathanModel + LeviathanMiddleSegment + LeviathanTailModel + FinPart1Model + FinPart2Model + FinPart3Model + FinPart4Model + Seg1 + Seg2 + Seg3 + Seg4 + Seg5 + Seg6 + FootSegLevi,assets/spore/textures/entity/leviathan.png + assets/spore/textures/entity/eyes/leviathan.png + assets/spore/textures/entity/leviathan_tail.png + assets/spore/textures/entity/kraken/levi1.png + assets/spore/textures/entity/kraken/kraken_t1.png,分段模型,1
+spore:howitzer,菌械重炮,HowitzerModel,assets/spore/textures/entity/howitzer.png + assets/spore/textures/entity/eyes/howitzer_eyes.png,静态展示,1
+spore:kraken,沉渊魔,GrakensenkerModel + Seg1 + Seg2 + Seg3 + Seg4 + Seg5 + Seg6 + Seg7 + Seg8 + Seg9 + Seg10 + FootSeg + HandSeg1 + HandSeg2,assets/spore/textures/entity/graken.png + assets/spore/textures/entity/eyes/graken.png + assets/spore/textures/entity/kraken/kraken_t1.png + assets/spore/textures/entity/kraken/hand.png,分段模型,1
+spore:hindenburg,菌械空堡,HindieModel,assets/spore/textures/entity/hindie.png + assets/spore/textures/entity/eyes/hindie.png,静态展示,1
+spore:gazenbreacher,凝袭魔,GazenbrecherModel,assets/spore/textures/entity/gazen.png + assets/spore/textures/entity/eyes/gazen.png,静态展示,1
+spore:stahl,钢戮魔,StahlmorderModel,assets/spore/textures/entity/stalh.png + assets/spore/textures/entity/eyes/stalh.png,静态展示,1
+spore:sieger,强袭魔,SiegerModel + SiegerTailModel,assets/spore/textures/entity/sieger.png + assets/spore/textures/entity/eyes/sieger.png,静态展示,1
+spore:ogre,食人魔,OgreModel,assets/spore/textures/entity/ogre.png + assets/spore/textures/entity/eyes/ogre.png,静态展示,1
+spore:howit_arm,howit_arm,RightArmModel,assets/spore/textures/entity/howitzer.png,静态展示,1
+spore:inquisitor,审判者,InquisitorModel,assets/spore/textures/entity/inquisitor.png + assets/spore/textures/entity/eyes/inquisitor.png,静态展示,1
+spore:brot,长舌魔,BrotkatzeModel,assets/spore/textures/entity/brotkatze.png + assets/spore/textures/entity/eyes/brotkatze.png,静态展示,1
+spore:wendigo,林中鹿菌,WendigoModel,assets/spore/textures/entity/wendigo.png + assets/spore/textures/entity/eyes/wendigo.png,静态展示,1
+spore:usurper,僭主体,UsurperModel,assets/spore/textures/entity/usurper.png,静态展示,1
+zombie_extreme:rat_king,鼠王,assets/zombie_extreme/geo/ratking.geo.json#idle,assets/zombie_extreme/textures/entities/ratking.png,idle,1
+spore:vigil,哨戒体,VigilModel,assets/spore/textures/entity/vigil.png,静态展示,1.2
+spore:reconstructor,灾厄重构体,ReconstructedMindModel,assets/spore/textures/item/recon_mind.png,静态展示,1
+deaceased:flayedmanhead,剥皮怪,assets/deaceased/geo/centipedesections_head_main.geo.json#idle,assets/deaceased/textures/entities/centipedehead_main.png,idle,1
+spore:protector,守护者,ProtectorModel,assets/spore/textures/entity/protector.png + assets/spore/textures/entity/eyes/protector.png,静态展示,1
+naturalist:elephant,elephant,assets/naturalist/geo/entity/elephant.geo.json,assets/naturalist/textures/entity/elephant.png,静态展示,1
+deaceased:flayedmansections,flayedmansections,assets/deaceased/geo/centipedesections_head.geo.json#idle,assets/deaceased/textures/entities/centipedesection.png,idle,1
+deaceased:flayedmantail,flayedmantail,assets/deaceased/geo/centipedesections_head.geo.json#idle,assets/deaceased/textures/entities/centipedesection.png,idle,1
+spore:knight,菌骑士,KnightModel,assets/spore/textures/entity/knight.png + assets/spore/textures/entity/eyes/knight.png,静态展示,1
+naturalist:bear,bear,assets/naturalist/geo/entity/bear.geo.json,assets/naturalist/textures/entity/bear/bear.png,静态展示,1
+naturalist:rhino,rhino,assets/naturalist/geo/entity/rhino.geo.json,assets/naturalist/textures/entity/rhino.png,静态展示,0.9
+undead_revamp2:lechery,嗜欲者,LAP 0.7 / assets/undead_revamp2/geo/lechery.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/the_lechery.png + LAP 0.7 / assets/undead_revamp2/textures/entities/lechery_glow.png,idle,1
+necroanimalict:boneman,Bone Man,Modelboneman,assets/necroanimalict/textures/entities/boneman_st0.png,静态展示,1
+zombie_extreme:fetus,胎儿,overrides/kubejs/assets/zombie_extreme/geo/fetus.geo.json#idle,assets/zombie_extreme/textures/entities/fetus.png,idle,1
+zombie_extreme:infected_juggernaut,被感染的重装兵,overrides/kubejs/assets/zombie_extreme/geo/juggernautinfected.geo.json#idle,assets/zombie_extreme/textures/entities/juggernautinfected.png,idle,1
+naturalist:lion,lion,assets/naturalist/geo/entity/lion.geo.json,assets/naturalist/textures/entity/lion/lion.png,静态展示,1
+zombie_extreme:divided,开膛尸,overrides/kubejs/assets/zombie_extreme/geo/divided.geo.json#idle,assets/zombie_extreme/textures/entities/divided.png,idle,1
+zombie_extreme:goon,暴徒,overrides/kubejs/assets/zombie_extreme/geo/goon.geo.json#idle,assets/zombie_extreme/textures/entities/goon.png,idle,1
+zombie_extreme:revived,复生者,overrides/kubejs/assets/zombie_extreme/geo/revived.geo.json#idle,assets/zombie_extreme/textures/entities/revived.png,idle,1
+undead_revamp2:thespectre,幽灵体,LAP 0.7 / assets/undead_revamp2/geo/spectreg.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/spectre.png + LAP 0.7 / assets/undead_revamp2/textures/entities/spectreandstrongeronetooglow.png,idle,1
+naturalist:alligator,alligator,assets/naturalist/geo/entity/alligator.geo.json,assets/naturalist/textures/entity/alligator/alligator.png,静态展示,1
+zombie_extreme:explosive_infected,爆炸感染者,assets/zombie_extreme/geo/explosive_infected.geo.json#idle,assets/zombie_extreme/textures/entities/explosive_infected.png,idle,1
+deaceased:visage_pod,visage_pod,Modelpods,assets/deaceased/textures/entities/pods.png,静态展示,1
+undead_revamp2:therabidus,狂疫者,LAP 0.7 / assets/undead_revamp2/geo/therabidus.geo.json#animation.model.idle,LAP 0.7 / assets/undead_revamp2/textures/entities/the_rabid.png,animation.model.idle,1
+undead_revamp2:the_moonflower,月光花,LAP 0.7 / assets/undead_revamp2/geo/moonflower.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/themoonflower.png + LAP 0.7 / assets/undead_revamp2/textures/entities/moonflwoerglows.png,idle,0.95
+undead_revamp2:thespitter,喷吐者,LAP 0.7 / assets/undead_revamp2/geo/spitter.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/spitter.png,idle,1
+deaceased:tougueentity,tougueentity,Modeltougue,assets/deaceased/textures/entities/tougue.png,舌头部件 · 游戏实体本身透明,1.35
+naturalist:boar,boar,assets/naturalist/geo/entity/boar.geo.json,assets/naturalist/textures/entity/boar.png,静态展示,1
+undead_revamp2:theordure,烟秽,LAP 0.7 / assets/undead_revamp2/geo/ordure.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/ordure.png + LAP 0.7 / assets/undead_revamp2/textures/entities/glowingordour.png,idle,1.5
+minecraft:cave_spider,cave_spider,SpiderModel,assets/minecraft/textures/entity/spider/cave_spider.png + assets/minecraft/textures/entity/spider_eyes.png,静态展示,0.7
+hordes:drowned_player,drowned_player,ZombiePlayerModel,assets/minecraft/textures/entity/player/wide/steve.png + overrides/kubejs/assets/hordes/textures/entity/layer/drowned_player_outer_layer.png,玩家皮肤随机 · 以 Steve 为例,1
+hordes:husk_player,husk_player,ZombiePlayerModel,assets/minecraft/textures/entity/player/wide/steve.png + overrides/kubejs/assets/hordes/textures/entity/layer/husk_player_outer_layer.png,玩家皮肤随机 · 以 Steve 为例,1
+hordes:zombie_player,zombie_player,ZombiePlayerModel,assets/minecraft/textures/entity/player/wide/steve.png + overrides/kubejs/assets/hordes/textures/entity/layer/zombie_player_outer_layer.png,玩家皮肤随机 · 以 Steve 为例,1
+minecraft:drowned,溺尸,ZombieModel + DrownedOuterLayer,assets/minecraft/textures/entity/zombie/drowned.png + assets/minecraft/textures/entity/zombie/drowned_outer_layer.png,静态展示,1
+minecraft:husk,尸壳,ZombieModel,assets/minecraft/textures/entity/zombie/husk.png,静态展示,1
+undead_revamp2:thebidy,疱伏尸,LAP 0.7 / assets/undead_revamp2/geo/bidy.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/bidy.png,idle,1.2
+npc:bandit,强盗,Alex,assets/deceasedcraft/textures/entity/npc/raider_t2f.png,角色皮肤 · 多种外观之一,1
+npc:plunderer,悍匪,Steve,assets/apocalypsenow/textures/entities/saqueador5.png,角色皮肤 · 多种外观之一,1
+npc:raider,劫匪,Steve,assets/apocalypsenow/textures/entities/saqueador3.png,角色皮肤 · 多种外观之一,1
+npc:rogue,流氓,Alex,assets/deceasedcraft/textures/entity/npc/raider_t1f.png,静态展示,1
+npc:soldier,士兵,Steve,assets/deceasedcraft/textures/entity/soldiers/soldier_a_injured.png,角色皮肤 · 多种外观之一,1
+npc:blake,布莱克,Steve,assets/deceasedcraft/textures/entity/blake.png,静态展示,1
+npc:charlie,查理,Steve,assets/deceasedcraft/textures/entity/charlie.png,静态展示,1
+npc:dr.alto,奥尔托博士,Steve,assets/deceasedcraft/textures/entity/dr_alto.png,静态展示,1
+npc:dr.tyberghein,泰伯格海因医生,Steve,assets/deceasedcraft/textures/entity/mcjty.png,静态展示,1
+npc:emilycarter,艾米丽·卡特,Alex,assets/deceasedcraft/textures/entity/emily_carter.png,静态展示,1
+npc:ford,福特,Steve,assets/deceasedcraft/textures/entity/rustyford.png,静态展示,1
+npc:grampsbartley,巴特利爷爷,Steve,assets/deceasedcraft/textures/entity/grampsbartley.png,静态展示,1
+npc:jackson,杰克逊,Steve,assets/deceasedcraft/textures/entity/hardcoreb01.png,静态展示,1
+npc:johnmaroon,约翰·马龙,Steve,assets/deceasedcraft/textures/entity/johnmaroon.png,静态展示,1
+npc:mr.chuck,查克先生,Steve,assets/deceasedcraft/textures/entity/corosus.png,静态展示,1
+npc:piko,林皮可,Steve,assets/deceasedcraft/textures/entity/piko_hayashi.png,静态展示,1
+npc:ruunit,RU单位,Steve,assets/simpleenemymod/textures/entity/ru_unit/ru_unit_default.png,静态展示,1
+npc:usunit,US单位,Steve,assets/simpleenemymod/textures/entity/us_unit/us_unit_default.png,静态展示,1
+npc:pmcunit,PMC单位,Steve,assets/simpleenemymod/textures/entity/pmc_unit/pmc_unit_default.png,静态展示,1
+npc:jacksonsoldier,杰克逊的士兵,Steve,assets/deceasedcraft/textures/entity/soldiers/soldier_b_injured.png,角色皮肤 · 多种外观之一,1
+npc:professor,教授,Steve,assets/deceasedcraft/textures/entity/theharbinger69.png,静态展示,1
+zombie_extreme:crawler,爬行尸,assets/zombie_extreme/geo/crawler.geo.json#idle,assets/zombie_extreme/textures/entities/crawler.png,idle,1
+zombie_extreme:zero_patient,零号病人,overrides/kubejs/assets/zombie_extreme/geo/zeropatient.geo.json#idle,assets/zombie_extreme/textures/entities/zeropatient.png,idle,1
+zombie_extreme:infected_police,被感染的警察,overrides/kubejs/assets/zombie_extreme/geo/infectedpolice.geo.json#idle,assets/zombie_extreme/textures/entities/infected_police.png,idle,1
+zombie_extreme:infected_military,感染军人,overrides/kubejs/assets/zombie_extreme/geo/infectedmilitary.geo.json#idle,assets/zombie_extreme/textures/entities/infectedmilitary.png,idle,1
+zombie_extreme:demolisher,粉碎者,assets/zombie_extreme/geo/demolisher.geo.json#idle,assets/zombie_extreme/textures/entities/demolisher.png,idle,1
+zombie_extreme:clicker,循声者,assets/zombie_extreme/geo/clicker.geo.json#idle,assets/zombie_extreme/textures/entities/clicker.png,idle,1
+zombie_extreme:night_hunter,夜猎者,assets/zombie_extreme/geo/nighthunter.geo.json#idle,assets/zombie_extreme/textures/entities/nighthunter.png,idle,1
+undead_revamp2:bomber,脓爆尸,LAP 0.7 / assets/undead_revamp2/geo/bomber.geo.json#animation.thebomber.idle,LAP 0.7 / assets/undead_revamp2/textures/entities/thebomber.png,animation.thebomber.idle,0.95
+undead_revamp2:slaveman,幽灵体,Royal,LAP 0.7 / assets/undead_revamp2/textures/entities/theroyal.png + LAP 0.7 / assets/undead_revamp2/textures/entities/royalglows.png,静态展示,1
+undead_revamp2:thehunter,循猎魔,LAP 0.7 / assets/undead_revamp2/geo/thehunter.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/thehunter.png + LAP 0.7 / assets/undead_revamp2/textures/entities/thehunterglows.png,idle,1
+undead_revamp2:thesmoker,喘鸣体,LAP 0.7 / assets/undead_revamp2/geo/the_plague.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/thewheezer.png,idle,1
+undead_revamp2:theswarmer,养蜂人,LAP 0.7 / assets/undead_revamp2/geo/swarmer.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/swarmer.png,idle,1
+undead_revamp2:thegliter,流光花,LAP 0.7 / assets/undead_revamp2/geo/gliter.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/theglitter.png + LAP 0.7 / assets/undead_revamp2/textures/entities/gliterglow.png,idle,1.1
+undead_revamp2:theheavy,沉重斗尸,LAP 0.7 / assets/undead_revamp2/geo/grappler.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/heavy.png + LAP 0.7 / assets/undead_revamp2/textures/entities/heavyglow.png,idle,1.45
+undead_revamp2:therod,撞针体,LAP 0.7 / assets/undead_revamp2/geo/the_rod.geo.json#idle,LAP 0.7 / assets/undead_revamp2/textures/entities/therod.png + LAP 0.7 / assets/undead_revamp2/textures/entities/therodsglow.png,idle,1
+undead_revamp2:bigsucker,巨吸蚀怪,LAP 0.7 / assets/undead_revamp2/geo/suckerboss.geo.json#flying,LAP 0.7 / assets/undead_revamp2/textures/entities/suckerbig.png + LAP 0.7 / assets/undead_revamp2/textures/entities/bigsuckerglow.png,flying,2.5
+necroanimalict:zig,僵尸猪,Modelpig,assets/necroanimalict/textures/entities/rottenpig.png,静态展示,1
+necroanimalict:zow,僵尸牛,Modelzow,assets/necroanimalict/textures/entities/zow.png,静态展示,1
+necroanimalict:zheep,僵尸绵羊,Modelzheep,assets/necroanimalict/textures/entities/zheepfurless.png,静态展示,1
+necroanimalict:zhick,僵尸鸡,Modelzhick,assets/necroanimalict/textures/entities/zhick.png,静态展示,1
+necroanimalict:zear,僵尸熊,Modelzear,assets/necroanimalict/textures/entities/zear.png,静态展示,1
+necroanimalict:scarred_zear,血痕僵尸熊,Modelzear,assets/necroanimalict/textures/entities/cadaver_zear.png,静态展示,1.1
+necroanimalict:zoat,僵尸山羊,Modelzoat,assets/necroanimalict/textures/entities/zoat.png,静态展示,1
+spore:specter,幽灵,SpecterModel,assets/spore/textures/entity/specter.png + assets/spore/textures/entity/eyes/specter.png,静态展示,1
+deaceased:thedigger,掘地怪,assets/deaceased/geo/digger.geo.json#idle,assets/deaceased/textures/entities/digger.png,idle,1
+deaceased:great_visage,狰狞巨脸（巨面）,ModelVisage,assets/deaceased/textures/entities/great_visage.png,静态展示,1
+minecraft:zombie,僵尸,ZombieModel,assets/minecraft/textures/entity/zombie/zombie.png,静态展示,1
+minecraft:spider,蜘蛛,SpiderModel,assets/minecraft/textures/entity/spider/spider.png + assets/minecraft/textures/entity/spider_eyes.png,静态展示,1
+zombie_extreme:faceless,无面者,assets/zombie_extreme/geo/faceless.geo.json#idle,assets/zombie_extreme/textures/entities/faceless.png,idle,1
+zombie_extreme:ram,撞击者,overrides/kubejs/assets/zombie_extreme/geo/ram.geo.json#idle,assets/zombie_extreme/textures/entities/ram.png,idle,1
+minecraft:baby_zombie,小僵尸,BabyZombieModel,assets/minecraft/textures/entity/zombie/zombie.png,静态展示,1
+zombie_extreme:crawler,爬行尸,另保留实拍,./images/monsters/exposures/爬行尸.webp,游戏内实拍 · Exposure
+zombie_extreme:zero_patient,零号病人,另保留实拍,./images/monsters/exposures/零号病人.webp,游戏内实拍 · Exposure
+zombie_extreme:infected_police,被感染的警察,另保留实拍,./images/monsters/exposures/被感染的警察.webp,游戏内实拍 · Exposure
+zombie_extreme:infected_military,感染军人,另保留实拍,./images/monsters/exposures/感染军人.webp,游戏内实拍 · Exposure
+zombie_extreme:demolisher,粉碎者,另保留实拍,./images/monsters/exposures/粉碎者.webp,游戏内实拍 · Exposure
+zombie_extreme:clicker,循声者,另保留实拍,./images/monsters/exposures/循声者.webp,游戏内实拍 · Exposure
+zombie_extreme:night_hunter,夜猎者,另保留实拍,./images/monsters/exposures/夜猎者.webp,游戏内实拍 · Exposure
+undead_revamp2:bomber,脓爆尸,另保留实拍,./images/monsters/exposures/脓爆尸.webp,游戏内实拍 · Exposure
+undead_revamp2:slaveman,幽灵体,另保留实拍,./images/monsters/exposures/皇族英灵.webp,游戏内实拍 · Exposure
+undead_revamp2:thehunter,循猎魔,另保留实拍,./images/monsters/exposures/循猎魔.webp,游戏内实拍 · Exposure
+undead_revamp2:thesmoker,喘鸣体,另保留实拍,./images/monsters/exposures/喘鸣体.webp,游戏内实拍 · Exposure
+undead_revamp2:theswarmer,养蜂人,另保留实拍,./images/monsters/exposures/养蜂人.webp,游戏内实拍 · Exposure
+undead_revamp2:thegliter,流光花,另保留实拍,./images/monsters/exposures/流光花.webp,游戏内实拍 · Exposure
+undead_revamp2:theheavy,沉重斗尸,另保留实拍,./images/monsters/exposures/沉重斗尸.webp,游戏内实拍 · Exposure
+undead_revamp2:therod,撞针体,另保留实拍,./images/monsters/exposures/撞针体.webp,游戏内实拍 · Exposure
+undead_revamp2:bigsucker,巨吸蚀怪,另保留实拍,./images/monsters/exposures/巨吸蚀怪.webp,游戏内实拍 · Exposure
+necroanimalict:zig,僵尸猪,另保留实拍,./images/monsters/exposures/僵尸猪.webp,游戏内实拍 · Exposure
+necroanimalict:zow,僵尸牛,另保留实拍,./images/monsters/exposures/僵尸牛.webp,游戏内实拍 · Exposure
+necroanimalict:zheep,僵尸绵羊,另保留实拍,./images/monsters/exposures/僵尸绵羊.webp,游戏内实拍 · Exposure
+necroanimalict:zhick,僵尸鸡,另保留实拍,./images/monsters/exposures/僵尸鸡.webp,游戏内实拍 · Exposure
+necroanimalict:zear,僵尸熊,另保留实拍,./images/monsters/exposures/僵尸熊.webp,游戏内实拍 · Exposure
+necroanimalict:scarred_zear,血痕僵尸熊,另保留实拍,./images/monsters/exposures/血痕僵尸熊.webp,游戏内实拍 · Exposure
+necroanimalict:zoat,僵尸山羊,另保留实拍,./images/monsters/exposures/僵尸山羊.webp,游戏内实拍 · Exposure
+spore:specter,幽灵,另保留实拍,./images/monsters/exposures/幽灵.webp,游戏内实拍 · Exposure
+deaceased:thedigger,掘地怪,另保留实拍,./images/monsters/exposures/掘地怪.webp,游戏内实拍 · Exposure
+deaceased:great_visage,狰狞巨脸（巨面）,另保留实拍,./images/monsters/exposures/狰狞巨脸_巨面_.webp,游戏内实拍 · Exposure
+minecraft:zombie,僵尸,另保留实拍,./images/monsters/exposures/僵尸.webp,游戏内实拍 · Exposure
+minecraft:spider,蜘蛛,另保留实拍,./images/monsters/exposures/蜘蛛.webp,游戏内实拍 · Exposure
+zombie_extreme:faceless,无面者,另保留实拍,./images/monsters/exposures/无面者.webp,游戏内实拍 · Exposure
+zombie_extreme:ram,撞击者,另保留实拍,./images/monsters/exposures/撞击者.webp,游戏内实拍 · Exposure
+minecraft:baby_zombie,小僵尸,另保留实拍,./images/monsters/exposures/小僵尸.webp,游戏内实拍 · Exposure

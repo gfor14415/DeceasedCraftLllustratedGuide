@@ -1,0 +1,161 @@
+﻿实体,移动方式,常速动作,追击动作,漫游目标倍率,追击目标倍率,来源
+zombie_extreme:crawler,crawl,assets/zombie_extreme/animations/crawler.animation.json#walk,assets/zombie_extreme/animations/crawler.animation.json#sprint,0.9,1.2,CrawlerEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.9
+zombie_extreme:zero_patient,crawl,assets/zombie_extreme/animations/zeropatient.animation.json#walk,同一片段按速度调整,1.0,1.2,ZeroPatientEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+zombie_extreme:boomer,walk,assets/zombie_extreme/animations/fatinfected.animation.json#walk,同一片段按速度调整,1.0,1.2,BoomerEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+zombie_extreme:infected_police,walk,assets/zombie_extreme/animations/infectedpolice.animation.json#walk,同一片段按速度调整,1.0,1.2,InfectedPoliceEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+zombie_extreme:infected_military,walk,assets/zombie_extreme/animations/infectedmilitary.animation.json#walk,同一片段按速度调整,1.0,1.2,InfectedMilitaryEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+zombie_extreme:parasite,crawl,assets/zombie_extreme/animations/parasite.animation.json#walk,同一片段按速度调整,1.0,1.2,ParasiteEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+zombie_extreme:demolisher,crawl,assets/zombie_extreme/animations/demolisher.animation.json#walk,assets/zombie_extreme/animations/demolisher.animation.json#sprint,1.0,1.2,DemolisherEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+zombie_extreme:clicker,walk,assets/zombie_extreme/animations/clicker.animation.json#walk,同一片段按速度调整,1.0,1.2,ClickerEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+zombie_extreme:inflated,walk,assets/zombie_extreme/animations/inflated.animation.json#walk,同一片段按速度调整,1.0,1.2,InflatedEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+zombie_extreme:night_hunter,crawl,assets/zombie_extreme/animations/nighthunter.animation.json#walk,同一片段按速度调整,1.0,1.2,NightHunterEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+zombie_extreme:infected_hazmat,walk,assets/zombie_extreme/animations/infectedhazmat.animation.json#walk,同一片段按速度调整,1.0,1.2,InfectedHazmatEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+undead_revamp2:bomber,walk,assets/undead_revamp2/animations/bomber.animation.json#walk,assets/undead_revamp2/animations/bomber.animation.json#sprint,0.8,1.2,BomberEntity$1 / MeleeAttackGoal ×1.2，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×0.8
+undead_revamp2:slaveman,walk,骨骼演绎,骨骼演绎,,1.2,SlavemanEntity$1 / MeleeAttackGoal ×1.2
+undead_revamp2:sucker,fly,assets/undead_revamp2/animations/sucker.animation.json#flying,同一片段按速度调整,0.8,,SuckerEntity$4 / RandomStrollGoal ×0.8
+undead_revamp2:thehunter,walk,assets/undead_revamp2/animations/thehunter.animation.json#walk,assets/undead_revamp2/animations/thehunter.animation.json#fly,0.8,1.2,ThehunterEntity$4 / MeleeAttackGoal ×1.2，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×0.8
+undead_revamp2:thepregnant,walk,assets/undead_revamp2/animations/pregnant.animation.json#walk,同一片段按速度调整,0.8,1.2,ThepregnantEntity$1 / MeleeAttackGoal ×1.2，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×0.8
+undead_revamp2:thesmoker,walk,assets/undead_revamp2/animations/the_plague.animation.json#walk,同一片段按速度调整,0.8,1.2,ThesmokerEntity$1 / MeleeAttackGoal ×1.2，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×0.8
+undead_revamp2:theswarmer,walk,骨骼演绎,骨骼演绎,0.8,1.2,TheswarmerEntity$1 / MeleeAttackGoal ×1.2，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×0.8
+undead_revamp2:thegliter,walk,assets/undead_revamp2/animations/gliter.animation.json#walk,assets/undead_revamp2/animations/gliter.animation.json#run,0.8,1.2,ThegliterEntity$2 / MeleeAttackGoal ×1.2，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×0.8
+undead_revamp2:theheavy,walk,assets/undead_revamp2/animations/grappler.animation.json#walk,assets/undead_revamp2/animations/grappler.animation.json#run,1.0,,RandomStrollGoal / RandomStrollGoal ×1.0
+undead_revamp2:deadclogger,still,固定实体,固定实体,,,
+undead_revamp2:clogger,crawl,assets/undead_revamp2/animations/clogger.animation.json#run,同一片段按速度调整,0.8,,RandomStrollGoal / RandomStrollGoal ×0.8
+undead_revamp2:therod,fly,assets/undead_revamp2/animations/the_rod.animation.json#walk,同一片段按速度调整,0.8,1.2,TherodEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.8
+undead_revamp2:thelurker,crawl,assets/undead_revamp2/animations/lurker.animation.json#run,同一片段按速度调整,,1.2,ThelurkerEntity$1 / MeleeAttackGoal ×1.2
+undead_revamp2:theskeeper,walk,骨骼演绎,骨骼演绎,0.8,1.2,TheskeeperEntity$1 / MeleeAttackGoal ×1.2，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×0.8
+undead_revamp2:bigsucker,fly,assets/undead_revamp2/animations/suckerboss.animation.json#flying,同一片段按速度调整,0.8,,BigsuckerEntity$1 / RandomStrollGoal ×0.8
+undead_revamp2:thesomnolence,fly,骨骼演绎,骨骼演绎,0.8,1.5,ThesomnolenceEntity$2 / RandomStrollGoal ×0.8，ThesomnolenceEntity$3 / MeleeAttackGoal ×1.5
+necroanimalict:zig,crawl,骨骼演绎,骨骼演绎,0.8,1.2,ZigEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.8
+necroanimalict:zow,crawl,zowAnimation.walk,同一片段按速度调整,0.8,1.8,ZowEntity$1 / MeleeAttackGoal ×1.8，RandomStrollGoal / RandomStrollGoal ×0.8
+necroanimalict:zheep,crawl,骨骼演绎,骨骼演绎,0.8,1.2,ZheepEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.8
+necroanimalict:zhick,walk,zhickAnimation.run,zhickAnimation.runat,0.8,1.2,ZhickEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.8
+necroanimalict:zear,crawl,zearAnimation.walk,zearAnimation.run,0.8,1.2,ZearEntity$1 / MeleeAttackGoal ×1.2，ZearEntity$2 / RandomStrollGoal ×0.8
+necroanimalict:scarred_zear,crawl,zearAnimation.walk,zearAnimation.run,0.8,1.2,ScarredZearEntity$1 / MeleeAttackGoal ×1.2，ScarredZearEntity$2 / RandomStrollGoal ×0.8
+necroanimalict:zlama,walk,zlamaAnimation.walk,同一片段按速度调整,0.8,1.2,ZlamaEntity$1 / MeleeAttackGoal ×1.2，ZlamaEntity$2 / RandomStrollGoal ×0.8
+necroanimalict:zat,walk,zatAnimation.walk,同一片段按速度调整,0.8,1.2,ZatEntity$1 / MeleeAttackGoal ×1.2，ZatEntity$4 / RandomStrollGoal ×0.8
+necroanimalict:zorse,crawl,zorseAnimation.walk,zorseAnimation.run2,0.8,1.2,ZorseEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.8
+necroanimalict:zoat,crawl,zoatAnimation.walk,zoatAnimation.run,0.8,1.8,ZoatEntity$1 / MeleeAttackGoal ×1.8，RandomStrollGoal / RandomStrollGoal ×0.8
+necroanimalict:zolphin,swim,zolphinAnimation.swimming,同一片段按速度调整,1.0,1.2,ZolphinEntity$2 / MeleeAttackGoal ×1.2，RandomSwimmingGoal / RandomSwimmingGoal ×1.0
+necroanimalict:zolf,crawl,zolfAnimation.run,同一片段按速度调整,0.8,1.2,ZolfEntity$1 / MeleeAttackGoal ×1.2，ZolfEntity$4 / RandomStrollGoal ×0.8
+spore:griefer,walk,骨骼演绎,骨骼演绎,1.0,1.5,Griefer$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×1.0
+spore:inf_human,walk,骨骼演绎,骨骼演绎,0.8,1.5,InfectedHuman$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:inf_husk,walk,骨骼演绎,骨骼演绎,0.8,1.5,InfectedHusk$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:inf_wanderer,walk,骨骼演绎,骨骼演绎,0.8,1.5,InfectedWanderingTrader$2 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:braiomil,walk,骨骼演绎,骨骼演绎,0.8,1.5,Braionmil$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:inf_villager,walk,骨骼演绎,骨骼演绎,0.8,1.5,InfectedVillager$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:inf_pillager,walk,骨骼演绎,骨骼演绎,,1.4,InfectedPillager$1 / CustomMeleeAttackGoal ×1.4
+spore:spitter,walk,骨骼演绎,骨骼演绎,0.8,1.1,Spitter$1 / RangedAttackGoal ×1.1，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:leaper,walk,骨骼演绎,骨骼演绎,0.8,1.5,Leaper$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:slasher,walk,骨骼演绎,骨骼演绎,0.8,1.2,AOEMeleeAttackGoal / AOEMeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:inf_evoker,walk,骨骼演绎,骨骼演绎,0.8,1.4,InfectedEvoker$1 / CustomMeleeAttackGoal ×1.4，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:inf_hazmat,walk,骨骼演绎,骨骼演绎,0.8,1.5,InfectedHazmat$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:howler,walk,骨骼演绎,骨骼演绎,,,
+spore:stalker,walk,骨骼演绎,骨骼演绎,0.8,1.5,Stalker$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:brute,walk,骨骼演绎,骨骼演绎,0.8,1.3,Brute$1 / RangedAttackGoal ×1.3，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:busser,fly,骨骼演绎,骨骼演绎,,,
+spore:volatile,walk,骨骼演绎,骨骼演绎,0.8,1.5,Volatile$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:inf_drowned,walk,骨骼演绎,骨骼演绎,0.8,1.5,RandomStrollGoal / RandomStrollGoal ×0.8，InfectedDrowned$1 / CustomMeleeAttackGoal ×1.5
+spore:inf_player,walk,骨骼演绎,骨骼演绎,,,
+spore:scamper,walk,骨骼演绎,骨骼演绎,0.8,1.2,CustomMeleeAttackGoal / CustomMeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:mound,still,固定实体,固定实体,,,
+spore:thorn,roll,骨骼演绎,骨骼演绎,,,
+spore:umarmed,walk,骨骼演绎,骨骼演绎,,,
+spore:proto,still,固定实体,固定实体,,,
+spore:specter,fly,骨骼演绎,骨骼演绎,1.0,1.2,Specter$2 / CustomMeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+spore:licker,still,固定实体,固定实体,,,
+spore:plagued,walk,骨骼演绎,骨骼演绎,,,
+spore:lacerator,walk,骨骼演绎,骨骼演绎,,,
+spore:braurei,walk,骨骼演绎,骨骼演绎,,,
+spore:verva,walk,骨骼演绎,骨骼演绎,,,
+spore:delusioner,walk,骨骼演绎,骨骼演绎,,,
+spore:gastgaber,walk,骨骼演绎,骨骼演绎,,,
+spore:jagd,crawl,骨骼演绎,骨骼演绎,0.8,1.5,Jagdhund$2 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:bloater,walk,骨骼演绎,骨骼演绎,0.8,1.3,Bloater$1 / CustomMeleeAttackGoal ×1.3，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:biobloob,walk,骨骼演绎,骨骼演绎,,,
+spore:scavenger,fly,ScavengerAnimations.FLIGHT,同一片段按速度调整,1.0,1.5,Scavenger$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×1.0
+spore:nuclea,walk,NuckelaveAnimation.WALK,同一片段按速度调整,,,
+spore:hevoker,walk,骨骼演绎,骨骼演绎,,,
+spore:hvindicator,walk,骨骼演绎,骨骼演绎,,,
+spore:inebriater,walk,骨骼演绎,骨骼演绎,0.8,1.2,Inebriator$1 / CustomMeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:saugling,walk,骨骼演绎,骨骼演绎,0.8,1.5,Saugling$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:hohlfresser,crawl,骨骼演绎,骨骼演绎,,,
+spore:mephitic,walk,骨骼演绎,骨骼演绎,0.8,1.0,Mephetic$1 / CustomMeleeAttackGoal ×1.0，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:chemist,walk,骨骼演绎,骨骼演绎,0.8,1.5,Chemist$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:naiad,swim,骨骼演绎,骨骼演绎,,,
+spore:vanguard,walk,骨骼演绎,骨骼演绎,0.8,1.0,Vanguard$1 / CustomMeleeAttackGoal ×1.0，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:bairn,walk,骨骼演绎,骨骼演绎,0.8,1.5,Bairn$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:grober,walk,骨骼演绎,骨骼演绎,,,
+spore:gargoyle,fly,骨骼演绎,骨骼演绎,,1.5,Gargoyl$3 / CustomMeleeAttackGoal ×1.5
+spore:inf_diseased_villager,walk,骨骼演绎,骨骼演绎,,,
+spore:arena_tendril,still,固定实体,固定实体,,,
+deaceased:bugger,fly,骨骼演绎,骨骼演绎,0.8,,BuggerEntity$1 / RandomStrollGoal ×0.8
+deaceased:theface,fly,骨骼演绎,骨骼演绎,0.8,1.2,ThefaceEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.8
+deaceased:thedigger,walk,骨骼演绎,骨骼演绎,,1.2,ThediggerEntity$1 / MeleeAttackGoal ×1.2
+deaceased:guardian,walk,骨骼演绎,骨骼演绎,0.8,1.2,GuardianEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.8
+deaceased:reeler,walk,reelerAnimation.walk,同一片段按速度调整,0.8,1.2,ReelerEntity$2 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.8
+deaceased:great_visage,fly,骨骼演绎,骨骼演绎,,,
+deaceased:flayedman,crawl,骨骼演绎,骨骼演绎,1.0,1.2,FlayedmanheadEntity$1 / MeleeAttackGoal ×1.2，FlayedmanheadEntity$3 / RandomStrollGoal ×1.0
+hordes:ZombiePlayer,walk,骨骼演绎,骨骼演绎,1,1,Zombie.addBehaviourGoals
+deaceased:boulder,roll,骨骼演绎,骨骼演绎,,,
+spore:inf_contruct,walk,骨骼演绎,骨骼演绎,1.0,1.2,InfestedConstruct$1 / AOEMeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+minecraft:zombie,walk,骨骼演绎,骨骼演绎,1,1,Zombie.addBehaviourGoals
+minecraft:spider,crawl,骨骼演绎,骨骼演绎,0.8,1,Spider.registerGoals
+zombie_extreme:faceless,walk,assets/zombie_extreme/animations/faceless.animation.json#walk,同一片段按速度调整,0.9,1.2,FacelessEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.9
+zombie_extreme:ram,crawl,assets/zombie_extreme/animations/ram.animation.json#walk,同一片段按速度调整,1.0,1.2,RamEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+minecraft:baby_zombie,walk,骨骼演绎,骨骼演绎,1,1,Zombie.addBehaviourGoals
+spore:gorgon,walk,骨骼演绎,骨骼演绎,,,
+spore:conductor,walk,骨骼演绎,骨骼演绎,0.8,1.2,Conductor$1 / CustomMeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:reaper,walk,骨骼演绎,骨骼演绎,0.8,1.25,AOEMeleeAttackGoal / AOEMeleeAttackGoal ×1.25，RandomStrollGoal / RandomStrollGoal ×0.8
+spore:hivetumor,still,固定实体,固定实体,,,
+spore:hollen,crawl,骨骼演绎,骨骼演绎,,,
+spore:verfall,fly,骨骼演绎,骨骼演绎,,1.0,Verfalldrachen$1 / AOEMeleeAttackGoal ×1.0
+spore:leviathan,swim,骨骼演绎,骨骼演绎,1.0,1.5,Leviathan$1 / AOEMeleeAttackGoal ×1.5，RandomSwimmingGoal / RandomSwimmingGoal ×1.0
+spore:howitzer,walk,骨骼演绎,骨骼演绎,1.2,1.0,Howitzer$2 / AOEMeleeAttackGoal ×1.0，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×1.2
+spore:kraken,swim,骨骼演绎,骨骼演绎,1.2,1.5,Grakensenker$1 / AOEMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×1.2
+spore:hindenburg,fly,骨骼演绎,骨骼演绎,0.5,1.0,AOEMeleeAttackGoal / AOEMeleeAttackGoal ×1.0，FlyingWanderAround / FlyingWanderAround ×0.5
+spore:gazenbreacher,walk,骨骼演绎,骨骼演绎,1.2,1.5,Gazenbrecher$2 / AOEMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×1.2
+spore:stahl,walk,骨骼演绎,骨骼演绎,1.2,1.5,Stahlmorder$1 / Stahlmorder$StahlMeleeAttackGoal ×1.5，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×1.2
+spore:sieger,crawl,骨骼演绎,骨骼演绎,1.2,1.5,Sieger$2 / AOEMeleeAttackGoal ×1.5，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×1.2
+spore:ogre,walk,骨骼演绎,骨骼演绎,,,
+spore:howit_arm,still,固定实体,固定实体,,,
+spore:inquisitor,walk,骨骼演绎,骨骼演绎,,,
+spore:brot,walk,骨骼演绎,骨骼演绎,,,
+spore:wendigo,walk,WendigoAnimations.CRAWL,同一片段按速度调整,,,
+spore:usurper,walk,骨骼演绎,骨骼演绎,,,
+zombie_extreme:rat_king,walk,assets/zombie_extreme/animations/ratking.animation.json#walk,assets/zombie_extreme/animations/ratking.animation.json#sprint,1.0,1.2,RatKingEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+spore:vigil,still,固定实体,固定实体,,,
+spore:reconstructor,still,固定实体,固定实体,,,
+deaceased:flayedmanhead,crawl,骨骼演绎,骨骼演绎,1.0,1.2,FlayedmanheadEntity$1 / MeleeAttackGoal ×1.2，FlayedmanheadEntity$3 / RandomStrollGoal ×1.0
+spore:protector,walk,骨骼演绎,骨骼演绎,,,
+naturalist:elephant,crawl,assets/naturalist/animations/elephant.rp_anim.json#walk,assets/naturalist/animations/elephant.rp_anim.json#run,0.8,1.2,Elephant$ElephantMeleeAttackGoal / MeleeAttackGoal ×1.2，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×0.8
+deaceased:flayedmansections,still,固定实体,固定实体,,,
+deaceased:flayedmantail,still,固定实体,固定实体,,,
+spore:knight,walk,骨骼演绎,骨骼演绎,0.8,1.5,Knight$1 / CustomMeleeAttackGoal ×1.5，RandomStrollGoal / RandomStrollGoal ×0.8
+naturalist:bear,crawl,assets/naturalist/animations/bear.rp_anim.json#walk,assets/naturalist/animations/bear.rp_anim.json#run,1.0,1.25,Bear$BearMeleeAttackGoal / MeleeAttackGoal ×1.25，RandomStrollGoal / RandomStrollGoal ×1.0
+naturalist:rhino,crawl,assets/naturalist/animations/rhino.rp_anim.json#walk,assets/naturalist/animations/rhino.rp_anim.json#run,1.0,1.2,Rhino$RhinoMeleeAttackGoal / MeleeAttackGoal ×1.2，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×1.0
+undead_revamp2:lechery,walk,assets/undead_revamp2/animations/lechery.animation.json#run,同一片段按速度调整,0.8,1.2,LecheryEntity$1 / MeleeAttackGoal ×1.2，LecheryEntity$4 / RandomStrollGoal ×0.8
+necroanimalict:boneman,walk,bonemanAnimation.walk,bonemanAnimation.run,0.8,1.2,BonemanEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×0.8
+zombie_extreme:fetus,walk,assets/zombie_extreme/animations/fetus.animation.json#walk,同一片段按速度调整,1.0,1.2,FetusEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+zombie_extreme:infected_juggernaut,walk,assets/zombie_extreme/animations/juggernautinfected.animation.json#walk,同一片段按速度调整,1.0,1.2,InfectedJuggernautEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+naturalist:lion,crawl,assets/naturalist/animations/lion.rp_anim.json#walk,assets/naturalist/animations/lion.rp_anim.json#run,0.6,1.6,MeleeAttackGoal / MeleeAttackGoal ×1.6，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×0.6
+zombie_extreme:divided,walk,assets/zombie_extreme/animations/divided.animation.json#walk,同一片段按速度调整,1.0,1.2,DividedEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+zombie_extreme:goon,walk,assets/zombie_extreme/animations/goon.animation.json#walk,同一片段按速度调整,1.0,1.2,GoonEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+zombie_extreme:revived,walk,assets/zombie_extreme/animations/revived.animation.json#walk,同一片段按速度调整,1.0,1.2,RevivedEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+undead_revamp2:thespectre,walk,assets/undead_revamp2/animations/spectreg.animation.json#walk,assets/undead_revamp2/animations/spectreg.animation.json#sprint,0.8,1.2,ThespectreEntity$1 / MeleeAttackGoal ×1.2，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×0.8
+naturalist:alligator,crawl,assets/naturalist/animations/alligator.rp_anim.json#walk,同一片段按速度调整,1.0,1.2,CloseMeleeAttackGoal / CloseMeleeAttackGoal ×1.2，RandomSwimmingGoal / RandomSwimmingGoal ×1.0
+zombie_extreme:explosive_infected,walk,assets/zombie_extreme/animations/explosive_infected.animation.json#walk,assets/zombie_extreme/animations/explosive_infected.animation.json#sprint,1.0,1.2,ExplosiveInfectedEntity$1 / MeleeAttackGoal ×1.2，RandomStrollGoal / RandomStrollGoal ×1.0
+deaceased:visage_pod,still,固定实体,固定实体,,,
+undead_revamp2:therabidus,crawl,assets/undead_revamp2/animations/therabidus.animation.json#swim,同一片段按速度调整,1.0,1.2,TherabidusEntity$2 / MeleeAttackGoal ×1.2，RandomSwimmingGoal / RandomSwimmingGoal ×1.0
+undead_revamp2:the_moonflower,fly,assets/undead_revamp2/animations/moonflower.animation.json#walk,assets/undead_revamp2/animations/moonflower.animation.json#run,0.8,1.3,TheMoonflowerEntity$2 / MeleeAttackGoal ×1.3，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×0.8
+undead_revamp2:thespitter,walk,assets/undead_revamp2/animations/spitter.animation.json#walk,同一片段按速度调整,0.8,1.2,ThespitterEntity$1 / MeleeAttackGoal ×1.2，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×0.8
+deaceased:tougueentity,still,固定实体,固定实体,,1.2,TougueentityEntity$1 / MeleeAttackGoal ×1.2
+naturalist:boar,crawl,assets/naturalist/animations/boar.rp_anim.json#walk,assets/naturalist/animations/boar.rp_anim.json#run,1.0,1.2,Boar$BoarMeleeAttackGoal / MeleeAttackGoal ×1.2，WaterAvoidingRandomStrollGoal / WaterAvoidingRandomStrollGoal ×1.0
+undead_revamp2:theordure,walk,骨骼演绎,骨骼演绎,,1.2,TheordureEntity$1 / MeleeAttackGoal ×1.2
+minecraft:cave_spider,crawl,骨骼演绎,骨骼演绎,0.8,1,Spider.registerGoals
+hordes:drowned_player,walk,骨骼演绎,骨骼演绎,1,1,Zombie.addBehaviourGoals
+hordes:husk_player,walk,骨骼演绎,骨骼演绎,1,1,Zombie.addBehaviourGoals
+hordes:zombie_player,walk,骨骼演绎,骨骼演绎,1,1,Zombie.addBehaviourGoals
+minecraft:drowned,walk,骨骼演绎,骨骼演绎,1,1,Zombie.addBehaviourGoals
+minecraft:husk,walk,骨骼演绎,骨骼演绎,1,1,Zombie.addBehaviourGoals
+undead_revamp2:thebidy,crawl,assets/undead_revamp2/animations/bidy.animation.json#walk,同一片段按速度调整,0.8,1.2,ThebidyEntity$1 / MeleeAttackGoal ×1.2，ThebidyEntity$2 / RandomStrollGoal ×0.8

@@ -1,0 +1,19 @@
+{
+  // 可选方案：如果站点部署在 Workers（静态资源）而不是 Pages。
+  // Pages 项目用不到这个文件。
+  //
+  // 使用方式（Workers Builds）：
+  //   构建命令   npm run build && npm run build:pages
+  //   部署命令   npx wrangler deploy
+  //   输出目录   dist/pages（wrangler 以本文件的 assets.directory 为准）
+  //
+  // 注意：Workers 免费版每天 10 万请求（静态资源请求也计入），
+  // 一次页面浏览约 20 个请求 → 约 5000 次/天；Pages 免费版请求不限。
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "wzsj-site",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "./dist/pages",
+    "not_found_handling": "single-page-application"
+  }
+}

@@ -3,16 +3,31 @@
 <head>
     <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=5">
-  <meta name="theme-color" content="#f5f7fb">
-  <meta name="description" content="亡者世界（DeceasedCraft）离线攻略图鉴：建筑战利品、怪物与 NPC、套装/枪械/饰品、载具、防御工事、剧情与原声音乐。">
+  <meta name="theme-color" content="#0d110f">
+  <meta name="description" content="亡者世界（DeceasedCraft）离线攻略图鉴：建筑战利品、怪物与 NPC、套装/枪械/饰品、载具、安防与防御工事、剧情与原声音乐。">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="亡者图鉴">
   <title>亡者世界 · 生存图鉴</title>
-  <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.webp">
+  <script>
+    if (/^https?:$/.test(location.protocol)) {
+      const manifest = document.createElement("link");
+      manifest.rel = "manifest";
+      manifest.href = "./manifest.webmanifest";
+      document.head.appendChild(manifest);
+    }
+  </script>
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
   <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./css/app.css?v=20261024d">
+
+  <link rel="preload" as="image" href="./images/guides/bg_home.webp?v=20261030a" fetchpriority="high">
+  <link rel="stylesheet" href="./css/blocks.css">
+  <link rel="stylesheet" href="./css/app.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <script src="./js/config.js"></script>
+  <link rel="stylesheet" href="./css/art.css">
+  <link rel="stylesheet" href="./css/interaction.css">
+  <link rel="stylesheet" href="./css/guide.css">
 </head>
 <body>
   <div class="app">
@@ -26,6 +41,7 @@
   <script src="./data/loot.js"></script>
   <script src="./data/textures.js"></script>
   <script src="./data/guides.js"></script>
+  <script src="./data/craft.js"></script>
   <script src="./data/gunsmith.js"></script>
   <script src="./js/seed.js"></script>
   <script src="./js/music.js"></script>
@@ -35,7 +51,18 @@
   <script src="./data/monsters-difficulty.js"></script>
   <script src="./data/monster-spawn-tiers.js"></script>
   <script src="./data/horde-buildings.js"></script>
-  <script src="./js/app.js?v=20261024d"></script>
+  <script src="./data/beta-art.js"></script>
+  <script src="./js/art.js"></script>
+  <script src="./js/machine-book.js"></script>
+  <script src="./data/garage.js"></script>
+  <script src="./data/vehicle-build.js"></script>
+  <script src="./data/specimen-index.js"></script>
+  <script src="./data/lab-audio.js"></script>
+  <script src="./data/lab-strikes.js"></script>
+  <script src="./js/fauna.js"></script>
+  <script src="./js/armory.js"></script>
+  <script src="./js/app.js"></script>
   <script src="./js/community-media.js"></script>
+
 </body>
 </html>

@@ -1,0 +1,487 @@
+﻿套装,款式,部件,物品 ID,工作站,原料数量,摆放方式（由上到下）,配方 ID,说明
+无政府主义者,基础,Guy Fawkes 面具,apocalypsenow:anarchy_helmet,工作台,线 ×2、布 ×3、皮革帽子 ×1,"线 | 布 | 线
+布 | 皮革帽子 | 布",deceasedcraft:anarchy_helmet_recipe,保留原装备附魔。
+无政府主义者,基础,无政府主义胸甲,apocalypsenow:anarchy_chestplate,工作台,布 ×5、线 ×2、皮革外套 ×1,"布 | 空 | 布
+线 | 皮革外套 | 线
+布 | 布 | 布",deceasedcraft:anarchy_chestplate_recipe,保留原装备附魔。
+无政府主义者,基础,无政府主义护腿,apocalypsenow:anarchy_leggings,工作台,线 ×2、布 ×5、皮革裤子 ×1,"线 | 布 | 线
+布 | 皮革裤子 | 布
+布 | 空 | 布",deceasedcraft:anarchy_leggings_recipe,保留原装备附魔。
+无政府主义者,基础,无政府主义靴子,apocalypsenow:anarchy_boots,工作台,布 ×2、皮革靴子 ×1、线 ×2,"布 | 皮革靴子 | 布
+线 | 空 | 线",deceasedcraft:anarchy_boots_recipe,保留原装备附魔。
+格斗家,红色,红色格斗头盔,apocalypsenow:red_fighting_helmet,工作台,线 ×2、红色染料 ×1、布 ×2、皮革帽子 ×1,"线 | 红色染料 | 线
+布 | 皮革帽子 | 布",deceasedcraft:red_fighting_helmet_recipe,保留原装备附魔。
+格斗家,红色,红色格斗护胸,apocalypsenow:red_fighting_chestplate,工作台,布 ×4、线 ×2、皮革外套 ×1、红色染料 ×1,"布 | 空 | 布
+线 | 皮革外套 | 线
+布 | 红色染料 | 布",deceasedcraft:red_fighting_chestplate_recipe,保留原装备附魔。
+格斗家,红色,红色格斗护腿,apocalypsenow:red_fighting_leggings,工作台,线 ×2、红色染料 ×1、布 ×4、皮革裤子 ×1,"线 | 红色染料 | 线
+布 | 皮革裤子 | 布
+布 | 空 | 布",deceasedcraft:red_fighting_leggings_recipe,保留原装备附魔。
+格斗家,蓝色,蓝色格斗头盔,apocalypsenow:blue_fighting_helmet,工作台,线 ×2、蓝色染料 ×1、布 ×2、皮革帽子 ×1,"线 | 蓝色染料 | 线
+布 | 皮革帽子 | 布",deceasedcraft:blue_fighting_helmet_recipe,保留原装备附魔。
+格斗家,蓝色,蓝色格斗护胸,apocalypsenow:blue_fighting_chestplate,工作台,布 ×4、线 ×2、皮革外套 ×1、蓝色染料 ×1,"布 | 空 | 布
+线 | 皮革外套 | 线
+布 | 蓝色染料 | 布",deceasedcraft:blue_fighting_chestplate_recipe,保留原装备附魔。
+格斗家,蓝色,蓝色格斗护腿,apocalypsenow:blue_fighting_leggings,工作台,线 ×2、蓝色染料 ×1、布 ×4、皮革裤子 ×1,"线 | 蓝色染料 | 线
+布 | 皮革裤子 | 布
+布 | 空 | 布",deceasedcraft:blue_fighting_leggings_recipe,保留原装备附魔。
+护林员,基础,护林员帽,apocalypsenow:forestguard_helmet,工作台,线 ×2、皮革 ×1、布 ×2、皮革帽子 ×1,"线 | 皮革 | 线
+布 | 皮革帽子 | 布",deceasedcraft:forestguard_helmet_recipe,保留原装备附魔。
+护林员,基础,护林员制服,apocalypsenow:forestguard_chestplate,工作台,布 ×4、线 ×2、皮革外套 ×1、皮革 ×1,"布 | 空 | 布
+线 | 皮革外套 | 线
+布 | 皮革 | 布",deceasedcraft:forestguard_chestplate_recipe,保留原装备附魔。
+护林员,基础,护林员护腿,apocalypsenow:forestguard_leggings,工作台,线 ×2、皮革 ×1、布 ×4、皮革裤子 ×1,"线 | 皮革 | 线
+布 | 皮革裤子 | 布
+布 | 空 | 布",deceasedcraft:forestguard_leggings_recipe,保留原装备附魔。
+护林员,基础,护林员靴子,apocalypsenow:forestguard_boots,工作台,布 ×1、皮革靴子 ×1、皮革 ×1、线 ×2,"布 | 皮革靴子 | 皮革
+线 | 空 | 线",deceasedcraft:forestguard_boots_recipe,保留原装备附魔。
+狩猎,基础,狗皮狩猎帽,apocalypsenow:hunting_helmet,工作台,线 ×2、白色染料 ×1、布 ×2、皮革帽子 ×1,"线 | 白色染料 | 线
+布 | 皮革帽子 | 布",deceasedcraft:hunting_helmet_recipe,保留原装备附魔。
+狩猎,基础,狩猎背心,apocalypsenow:hunting_chestplate,工作台,布 ×4、线 ×2、皮革外套 ×1、白色染料 ×1,"布 | 空 | 布
+线 | 皮革外套 | 线
+布 | 白色染料 | 布",deceasedcraft:hunting_chestplate_recipe,保留原装备附魔。
+护士,基础,护士胸甲,apocalypsenow:nurse_chestplate,工作台,羊毛 ×5、线 ×2、皮革外套 ×1,"羊毛 | 空 | 羊毛
+线 | 皮革外套 | 线
+羊毛 | 羊毛 | 羊毛",deceasedcraft:nurse_chestplate_recipe,保留原装备附魔。
+护士,基础,护士护腿,apocalypsenow:nurse_leggings,工作台,线 ×2、羊毛 ×5、皮革裤子 ×1,"线 | 羊毛 | 线
+羊毛 | 皮革裤子 | 羊毛
+羊毛 | 空 | 羊毛",deceasedcraft:nurse_leggings_recipe,保留原装备附魔。
+护士,基础,护士靴子,apocalypsenow:nurse_boots,工作台,羊毛 ×2、皮革靴子 ×1、线 ×2,"羊毛 | 皮革靴子 | 羊毛
+线 | 空 | 线",deceasedcraft:nurse_boots_recipe,保留原装备附魔。
+吉利服,草地,吉利服头盔,apocalypsenow:ghilliesuit_helmet,工作台,线 ×2、树叶 ×3、皮革帽子 ×1,"线 | 树叶 | 线
+树叶 | 皮革帽子 | 树叶",deceasedcraft:ghilliesuit_helmet_recipe,保留原装备附魔。
+吉利服,草地,吉利服胸甲,apocalypsenow:ghilliesuit_chestplate,工作台,树叶 ×5、线 ×2、皮革外套 ×1,"树叶 | 空 | 树叶
+线 | 皮革外套 | 线
+树叶 | 树叶 | 树叶",deceasedcraft:ghilliesuit_chestplate_recipe,保留原装备附魔。
+吉利服,草地,吉利服护腿,apocalypsenow:ghilliesuit_leggings,工作台,线 ×2、树叶 ×5、皮革裤子 ×1,"线 | 树叶 | 线
+树叶 | 皮革裤子 | 树叶
+树叶 | 空 | 树叶",deceasedcraft:ghilliesuit_leggings_recipe,保留原装备附魔。
+吉利服,草地,吉利服靴子,apocalypsenow:ghilliesuit_boots,工作台,树叶 ×2、皮革靴子 ×1、线 ×2,"树叶 | 皮革靴子 | 树叶
+线 | 空 | 线",deceasedcraft:ghilliesuit_boots_recipe,保留原装备附魔。
+吉利服,沙地,沙地吉利服头盔,apocalypsenow:desertghillie_helmet,工作台,线 ×2、沙子 ×3、皮革帽子 ×1,"线 | 沙子 | 线
+沙子 | 皮革帽子 | 沙子",deceasedcraft:desertghillie_helmet_recipe,保留原装备附魔。
+吉利服,沙地,沙地吉利服胸甲,apocalypsenow:desertghillie_chestplate,工作台,沙子 ×5、线 ×2、皮革外套 ×1,"沙子 | 空 | 沙子
+线 | 皮革外套 | 线
+沙子 | 沙子 | 沙子",deceasedcraft:desertghillie_chestplate_recipe,保留原装备附魔。
+吉利服,沙地,沙地吉利服护腿,apocalypsenow:desertghillie_leggings,工作台,线 ×2、沙子 ×5、皮革裤子 ×1,"线 | 沙子 | 线
+沙子 | 皮革裤子 | 沙子
+沙子 | 空 | 沙子",deceasedcraft:desertghillie_leggings_recipe,保留原装备附魔。
+吉利服,沙地,沙地吉利服靴子,apocalypsenow:desertghillie_boots,工作台,沙子 ×2、皮革靴子 ×1、线 ×2,"沙子 | 皮革靴子 | 沙子
+线 | 空 | 线",deceasedcraft:desertghillie_boots_recipe,保留原装备附魔。
+吉利服,雪地,雪地吉利服头盔,apocalypsenow:snowghillie_helmet,工作台,线 ×2、雪块 ×3、皮革帽子 ×1,"线 | 雪块 | 线
+雪块 | 皮革帽子 | 雪块",deceasedcraft:snowghillie_helmet_recipe,保留原装备附魔。
+吉利服,雪地,雪地吉利服胸甲,apocalypsenow:snowghillie_chestplate,工作台,雪块 ×5、线 ×2、皮革外套 ×1,"雪块 | 空 | 雪块
+线 | 皮革外套 | 线
+雪块 | 雪块 | 雪块",deceasedcraft:snowghillie_chestplate_recipe,保留原装备附魔。
+吉利服,雪地,雪地吉利服护腿,apocalypsenow:snowghillie_leggings,工作台,线 ×2、雪块 ×5、皮革裤子 ×1,"线 | 雪块 | 线
+雪块 | 皮革裤子 | 雪块
+雪块 | 空 | 雪块",deceasedcraft:snowghillie_leggings_recipe,保留原装备附魔。
+吉利服,雪地,雪地吉利服靴子,apocalypsenow:snowghillie_boots,工作台,雪块 ×2、皮革靴子 ×1、线 ×2,"雪块 | 皮革靴子 | 雪块
+线 | 空 | 线",deceasedcraft:snowghillie_boots_recipe,保留原装备附魔。
+金属套装,铁甲,铁头盔,minecraft:iron_helmet,工作台,线 ×2、铁板 ×3、皮革帽子 ×1,"线 | 铁板 | 线
+铁板 | 皮革帽子 | 铁板",deceasedcraft:iron_helmet_recipe,保留原装备附魔。
+金属套装,铁甲,铁胸甲,minecraft:iron_chestplate,工作台,铁板 ×5、线 ×2、皮革外套 ×1,"铁板 | 空 | 铁板
+线 | 皮革外套 | 线
+铁板 | 铁板 | 铁板",deceasedcraft:iron_chestplate_recipe,保留原装备附魔。
+金属套装,铁甲,铁护腿,minecraft:iron_leggings,工作台,线 ×2、铁板 ×5、皮革裤子 ×1,"线 | 铁板 | 线
+铁板 | 皮革裤子 | 铁板
+铁板 | 空 | 铁板",deceasedcraft:iron_leggings_recipe,保留原装备附魔。
+金属套装,铁甲,铁靴子,minecraft:iron_boots,工作台,铁板 ×2、皮革靴子 ×1、线 ×2,"铁板 | 皮革靴子 | 铁板
+线 | 空 | 线",deceasedcraft:iron_boots_recipe,保留原装备附魔。
+金属套装,铜甲,铜头盔,create_sa:copper_helmet,工作台,线 ×2、铜板 ×3、皮革帽子 ×1,"线 | 铜板 | 线
+铜板 | 皮革帽子 | 铜板",deceasedcraft:copper_helmet_recipe,保留原装备附魔。
+金属套装,铜甲,铜胸甲,create_sa:copper_chestplate,工作台,铜板 ×5、线 ×2、皮革外套 ×1,"铜板 | 空 | 铜板
+线 | 皮革外套 | 线
+铜板 | 铜板 | 铜板",deceasedcraft:copper_chestplate_recipe,保留原装备附魔。
+金属套装,铜甲,铜护腿,create_sa:copper_leggings,工作台,线 ×2、铜板 ×5、皮革裤子 ×1,"线 | 铜板 | 线
+铜板 | 皮革裤子 | 铜板
+铜板 | 空 | 铜板",deceasedcraft:copper_leggings_recipe,保留原装备附魔。
+金属套装,铜甲,铜靴子,create_sa:copper_boots,工作台,铜板 ×2、皮革靴子 ×1、线 ×2,"铜板 | 皮革靴子 | 铜板
+线 | 空 | 线",deceasedcraft:copper_boots_recipe,保留原装备附魔。
+金属套装,锌甲,锌头盔,create_sa:zinc_helmet,工作台,线 ×2、锌板 ×3、皮革帽子 ×1,"线 | 锌板 | 线
+锌板 | 皮革帽子 | 锌板",deceasedcraft:zinc_helmet_recipe,保留原装备附魔。
+金属套装,锌甲,锌胸甲,create_sa:zinc_chestplate,工作台,锌板 ×5、线 ×2、皮革外套 ×1,"锌板 | 空 | 锌板
+线 | 皮革外套 | 线
+锌板 | 锌板 | 锌板",deceasedcraft:zinc_chestplate_recipe,保留原装备附魔。
+金属套装,锌甲,锌护腿,create_sa:zinc_leggings,工作台,线 ×2、锌板 ×5、皮革裤子 ×1,"线 | 锌板 | 线
+锌板 | 皮革裤子 | 锌板
+锌板 | 空 | 锌板",deceasedcraft:zinc_leggings_recipe,保留原装备附魔。
+金属套装,锌甲,锌靴子,create_sa:zinc_boots,工作台,锌板 ×2、皮革靴子 ×1、线 ×2,"锌板 | 皮革靴子 | 锌板
+线 | 空 | 线",deceasedcraft:zinc_boots_recipe,保留原装备附魔。
+陆军上将,基础,鸭舌帽,apocalypsenow:army_helmet,工作台,铁丝 ×2、绿色染料 ×1、锌板 ×2、锁链头盔 ×1,"铁丝 | 绿色染料 | 铁丝
+锌板 | 锁链头盔 | 锌板",deceasedcraft:army_helmet_recipe,保留原装备附魔。
+陆军上将,基础,上将胸甲,apocalypsenow:army_chestplate,工作台,锌板 ×4、铁丝 ×2、锁链胸甲 ×1、绿色染料 ×1,"锌板 | 空 | 锌板
+铁丝 | 锁链胸甲 | 铁丝
+锌板 | 绿色染料 | 锌板",deceasedcraft:army_chestplate_recipe,保留原装备附魔。
+陆军上将,基础,上将护腿,apocalypsenow:army_leggings,工作台,铁丝 ×2、绿色染料 ×1、锌板 ×4、锁链护腿 ×1,"铁丝 | 绿色染料 | 铁丝
+锌板 | 锁链护腿 | 锌板
+锌板 | 空 | 锌板",deceasedcraft:army_leggings_recipe,保留原装备附魔。
+陆军上将,基础,上将靴子,apocalypsenow:army_boots,工作台,锌板 ×1、锁链靴子 ×1、绿色染料 ×1、铁丝 ×2,"锌板 | 锁链靴子 | 绿色染料
+铁丝 | 空 | 铁丝",deceasedcraft:army_boots_recipe,保留原装备附魔。
+建筑工人,基础,工程头盔,apocalypsenow:construction_helmet,工作台,铁丝 ×2、布 ×3、锁链头盔 ×1,"铁丝 | 布 | 铁丝
+布 | 锁链头盔 | 布",deceasedcraft:construction_helmet_recipe,保留原装备附魔。
+建筑工人,基础,高反光背心,apocalypsenow:construction_chestplate,工作台,布 ×5、铁丝 ×2、锁链胸甲 ×1,"布 | 空 | 布
+铁丝 | 锁链胸甲 | 铁丝
+布 | 布 | 布",deceasedcraft:construction_chestplate_recipe,保留原装备附魔。
+建筑工人,基础,牛仔裤,apocalypsenow:construction_leggings,工作台,铁丝 ×2、布 ×5、锁链护腿 ×1,"铁丝 | 布 | 铁丝
+布 | 锁链护腿 | 布
+布 | 空 | 布",deceasedcraft:construction_leggings_recipe,保留原装备附魔。
+建筑工人,基础,靴子,apocalypsenow:construction_boots,工作台,布 ×2、锁链靴子 ×1、铁丝 ×2,"布 | 锁链靴子 | 布
+铁丝 | 空 | 铁丝",deceasedcraft:construction_boots_recipe,保留原装备附魔。
+消防员,基础,消防员头盔,apocalypsenow:fire_figther_helmet,工作台,铁丝 ×2、草秆 ×3、锁链头盔 ×1,"铁丝 | 草秆 | 铁丝
+草秆 | 锁链头盔 | 草秆",deceasedcraft:fire_figther_helmet_recipe,保留原装备附魔。
+消防员,基础,消防员制服,apocalypsenow:fire_figther_chestplate,工作台,草秆 ×5、铁丝 ×2、锁链胸甲 ×1,"草秆 | 空 | 草秆
+铁丝 | 锁链胸甲 | 铁丝
+草秆 | 草秆 | 草秆",deceasedcraft:fire_figther_chestplate_recipe,保留原装备附魔。
+消防员,基础,消防员护腿,apocalypsenow:fire_figther_leggings,工作台,铁丝 ×2、草秆 ×5、锁链护腿 ×1,"铁丝 | 草秆 | 铁丝
+草秆 | 锁链护腿 | 草秆
+草秆 | 空 | 草秆",deceasedcraft:fire_figther_leggings_recipe,保留原装备附魔。
+消防员,基础,消防员靴子,apocalypsenow:fire_figther_boots,工作台,草秆 ×2、锁链靴子 ×1、铁丝 ×2,"草秆 | 锁链靴子 | 草秆
+铁丝 | 空 | 铁丝",deceasedcraft:fire_figther_boots_recipe,保留原装备附魔。
+橄榄球,黑色,黑色橄榄球头盔,apocalypsenow:black_football_armor_helmet,工作台,铁丝 ×2、黑色染料 ×1、锌板 ×2、锁链头盔 ×1,"铁丝 | 黑色染料 | 铁丝
+锌板 | 锁链头盔 | 锌板",deceasedcraft:black_football_armor_helmet_recipe,保留原装备附魔。
+橄榄球,黑色,黑色橄榄球胸甲,apocalypsenow:black_football_armor_chestplate,工作台,锌板 ×4、铁丝 ×2、锁链胸甲 ×1、黑色染料 ×1,"锌板 | 空 | 锌板
+铁丝 | 锁链胸甲 | 铁丝
+锌板 | 黑色染料 | 锌板",deceasedcraft:black_football_armor_chestplate_recipe,保留原装备附魔。
+橄榄球,黑色,黑色橄榄球护腿,apocalypsenow:black_football_armor_leggings,工作台,铁丝 ×2、黑色染料 ×1、锌板 ×4、锁链护腿 ×1,"铁丝 | 黑色染料 | 铁丝
+锌板 | 锁链护腿 | 锌板
+锌板 | 空 | 锌板",deceasedcraft:black_football_armor_leggings_recipe,保留原装备附魔。
+橄榄球,黑色,黑色橄榄球靴子,apocalypsenow:black_football_armor_boots,工作台,锌板 ×1、锁链靴子 ×1、黑色染料 ×1、铁丝 ×2,"锌板 | 锁链靴子 | 黑色染料
+铁丝 | 空 | 铁丝",deceasedcraft:black_football_armor_boots_recipe,保留原装备附魔。
+橄榄球,蓝色,蓝色橄榄球头盔,apocalypsenow:blue_football_armor_helmet,工作台,铁丝 ×2、蓝色染料 ×1、锌板 ×2、锁链头盔 ×1,"铁丝 | 蓝色染料 | 铁丝
+锌板 | 锁链头盔 | 锌板",deceasedcraft:blue_football_armor_helmet_recipe,保留原装备附魔。
+橄榄球,蓝色,蓝色橄榄球胸甲,apocalypsenow:blue_football_armor_chestplate,工作台,锌板 ×4、铁丝 ×2、锁链胸甲 ×1、蓝色染料 ×1,"锌板 | 空 | 锌板
+铁丝 | 锁链胸甲 | 铁丝
+锌板 | 蓝色染料 | 锌板",deceasedcraft:blue_football_armor_chestplate_recipe,保留原装备附魔。
+橄榄球,蓝色,蓝色橄榄球护腿,apocalypsenow:blue_football_armor_leggings,工作台,铁丝 ×2、蓝色染料 ×1、锌板 ×4、锁链护腿 ×1,"铁丝 | 蓝色染料 | 铁丝
+锌板 | 锁链护腿 | 锌板
+锌板 | 空 | 锌板",deceasedcraft:blue_football_armor_leggings_recipe,保留原装备附魔。
+橄榄球,蓝色,蓝色橄榄球靴子,apocalypsenow:blue_football_armor_boots,工作台,锌板 ×1、锁链靴子 ×1、蓝色染料 ×1、铁丝 ×2,"锌板 | 锁链靴子 | 蓝色染料
+铁丝 | 空 | 铁丝",deceasedcraft:blue_football_armor_boots_recipe,保留原装备附魔。
+橄榄球,黄色,黄色橄榄球头盔,apocalypsenow:yellow_football_armor_helmet,工作台,铁丝 ×2、黄色染料 ×1、锌板 ×2、锁链头盔 ×1,"铁丝 | 黄色染料 | 铁丝
+锌板 | 锁链头盔 | 锌板",deceasedcraft:yellow_football_armor_helmet_recipe,保留原装备附魔。
+橄榄球,黄色,黄色橄榄球胸甲,apocalypsenow:yellow_football_armor_chestplate,工作台,锌板 ×4、铁丝 ×2、锁链胸甲 ×1、黄色染料 ×1,"锌板 | 空 | 锌板
+铁丝 | 锁链胸甲 | 铁丝
+锌板 | 黄色染料 | 锌板",deceasedcraft:yellow_football_armor_chestplate_recipe,保留原装备附魔。
+橄榄球,黄色,黄色橄榄球护腿,apocalypsenow:yellow_football_armor_leggings,工作台,铁丝 ×2、黄色染料 ×1、锌板 ×4、锁链护腿 ×1,"铁丝 | 黄色染料 | 铁丝
+锌板 | 锁链护腿 | 锌板
+锌板 | 空 | 锌板",deceasedcraft:yellow_football_armor_leggings_recipe,保留原装备附魔。
+橄榄球,黄色,黄色橄榄球靴子,apocalypsenow:yellow_football_armor_boots,工作台,锌板 ×1、锁链靴子 ×1、黄色染料 ×1、铁丝 ×2,"锌板 | 锁链靴子 | 黄色染料
+铁丝 | 空 | 铁丝",deceasedcraft:yellow_football_armor_boots_recipe,保留原装备附魔。
+橄榄球,红色,红色橄榄球头盔,apocalypsenow:red_football_armor_helmet,工作台,铁丝 ×2、红色染料 ×1、锌板 ×2、锁链头盔 ×1,"铁丝 | 红色染料 | 铁丝
+锌板 | 锁链头盔 | 锌板",deceasedcraft:red_football_armor_helmet_recipe,保留原装备附魔。
+橄榄球,红色,红色橄榄球胸甲,apocalypsenow:red_football_armor_chestplate,工作台,锌板 ×4、铁丝 ×2、锁链胸甲 ×1、红色染料 ×1,"锌板 | 空 | 锌板
+铁丝 | 锁链胸甲 | 铁丝
+锌板 | 红色染料 | 锌板",deceasedcraft:red_football_armor_chestplate_recipe,保留原装备附魔。
+橄榄球,红色,红色橄榄球护腿,apocalypsenow:red_football_armor_leggings,工作台,铁丝 ×2、红色染料 ×1、锌板 ×4、锁链护腿 ×1,"铁丝 | 红色染料 | 铁丝
+锌板 | 锁链护腿 | 锌板
+锌板 | 空 | 锌板",deceasedcraft:red_football_armor_leggings_recipe,保留原装备附魔。
+橄榄球,红色,红色橄榄球靴子,apocalypsenow:red_football_armor_boots,工作台,锌板 ×1、锁链靴子 ×1、红色染料 ×1、铁丝 ×2,"锌板 | 锁链靴子 | 红色染料
+铁丝 | 空 | 铁丝",deceasedcraft:red_football_armor_boots_recipe,保留原装备附魔。
+警官,基础,警察头盔,apocalypsenow:police_helmet,工作台,铁丝 ×2、蓝色染料 ×1、锌板 ×2、锁链头盔 ×1,"铁丝 | 蓝色染料 | 铁丝
+锌板 | 锁链头盔 | 锌板",deceasedcraft:police_helmet_recipe,保留原装备附魔。
+警官,基础,警察胸甲,apocalypsenow:police_chestplate,工作台,锌板 ×4、铁丝 ×2、锁链胸甲 ×1、蓝色染料 ×1,"锌板 | 空 | 锌板
+铁丝 | 锁链胸甲 | 铁丝
+锌板 | 蓝色染料 | 锌板",deceasedcraft:police_chestplate_recipe,保留原装备附魔。
+警官,基础,警察护腿,apocalypsenow:police_leggings,工作台,铁丝 ×2、蓝色染料 ×1、锌板 ×4、锁链护腿 ×1,"铁丝 | 蓝色染料 | 铁丝
+锌板 | 锁链护腿 | 锌板
+锌板 | 空 | 锌板",deceasedcraft:police_leggings_recipe,保留原装备附魔。
+警官,基础,警察靴子,apocalypsenow:police_boots,工作台,锌板 ×1、锁链靴子 ×1、蓝色染料 ×1、铁丝 ×2,"锌板 | 锁链靴子 | 蓝色染料
+铁丝 | 空 | 铁丝",deceasedcraft:police_boots_recipe,保留原装备附魔。
+加拿大皇家警官,基础,加拿大皇家警官帽,apocalypsenow:royal_canada_police_officer_helmet,工作台,铁丝 ×2、红色染料 ×1、铜板 ×2、锁链头盔 ×1,"铁丝 | 红色染料 | 铁丝
+铜板 | 锁链头盔 | 铜板",deceasedcraft:royal_canada_police_officer_helmet_recipe,保留原装备附魔。
+加拿大皇家警官,基础,加拿大皇家警官制服,apocalypsenow:royal_canada_police_officer_chestplate,工作台,铜板 ×4、铁丝 ×2、锁链胸甲 ×1、红色染料 ×1,"铜板 | 空 | 铜板
+铁丝 | 锁链胸甲 | 铁丝
+铜板 | 红色染料 | 铜板",deceasedcraft:royal_canada_police_officer_chestplate_recipe,保留原装备附魔。
+加拿大皇家警官,基础,加拿大皇家警官护腿,apocalypsenow:royal_canada_police_officer_leggings,工作台,铁丝 ×2、红色染料 ×1、铜板 ×4、锁链护腿 ×1,"铁丝 | 红色染料 | 铁丝
+铜板 | 锁链护腿 | 铜板
+铜板 | 空 | 铜板",deceasedcraft:royal_canada_police_officer_leggings_recipe,保留原装备附魔。
+加拿大皇家警官,基础,加拿大皇家警官靴子,apocalypsenow:royal_canada_police_officer_boots,工作台,铜板 ×1、锁链靴子 ×1、红色染料 ×1、铁丝 ×2,"铜板 | 锁链靴子 | 红色染料
+铁丝 | 空 | 铁丝",deceasedcraft:royal_canada_police_officer_boots_recipe,保留原装备附魔。
+安山喷气背包,基础,安山喷气背包,create_sa:andesite_jetpack_chestplate,动力合成器,安山合金 ×6、安山合金块 ×2、中级盔甲组件 ×2、钢胸甲 ×1、钢丝 ×2、热力引擎 ×1,"安山合金 | 安山合金 | 空 | 安山合金 | 安山合金
+安山合金块 | 中级盔甲组件 | 钢胸甲 | 中级盔甲组件 | 安山合金块
+安山合金 | 钢丝 | 热力引擎 | 钢丝 | 安山合金",deceasedcraft:andesite_jetpack_chestplate_recipe,
+国家军队,陆军,陆军头盔,apocalypsenow:us_army_helmet,动力合成器,坚韧布料 ×2、绿色染料 ×1、铁板 ×2、钢头盔 ×1,"坚韧布料 | 绿色染料 | 坚韧布料
+铁板 | 钢头盔 | 铁板",deceasedcraft:us_army_helmet_recipe,
+国家军队,陆军,陆军胸甲,apocalypsenow:us_army_chestplate,动力合成器,铁板 ×4、坚韧布料 ×2、钢胸甲 ×1、绿色染料 ×1,"铁板 | 空 | 铁板
+坚韧布料 | 钢胸甲 | 坚韧布料
+铁板 | 绿色染料 | 铁板",deceasedcraft:us_army_chestplate_recipe,
+国家军队,陆军,陆军护腿,apocalypsenow:us_army_leggings,动力合成器,坚韧布料 ×2、绿色染料 ×1、铁板 ×4、钢护腿 ×1,"坚韧布料 | 绿色染料 | 坚韧布料
+铁板 | 钢护腿 | 铁板
+铁板 | 空 | 铁板",deceasedcraft:us_army_leggings_recipe,
+国家军队,陆军,陆军靴子,apocalypsenow:us_army_boots,动力合成器,铁板 ×1、钢靴子 ×1、绿色染料 ×1、坚韧布料 ×2,"铁板 | 钢靴子 | 绿色染料
+坚韧布料 | 空 | 坚韧布料",deceasedcraft:us_army_boots_recipe,
+国家军队,加拿大,加拿大陆军头盔,apocalypsenow:canadian_army_helmet,动力合成器,坚韧布料 ×2、加拿大标签 ×1、铁板 ×2、钢头盔 ×1,"坚韧布料 | 加拿大标签 | 坚韧布料
+铁板 | 钢头盔 | 铁板",deceasedcraft:canadian_army_helmet_recipe,
+国家军队,加拿大,加拿大陆军胸甲,apocalypsenow:canadian_army_chestplate,动力合成器,铁板 ×4、坚韧布料 ×2、钢胸甲 ×1、加拿大标签 ×1,"铁板 | 空 | 铁板
+坚韧布料 | 钢胸甲 | 坚韧布料
+铁板 | 加拿大标签 | 铁板",deceasedcraft:canadian_army_chestplate_recipe,
+国家军队,加拿大,加拿大陆军护腿,apocalypsenow:canadian_army_leggings,动力合成器,坚韧布料 ×2、加拿大标签 ×1、铁板 ×4、钢护腿 ×1,"坚韧布料 | 加拿大标签 | 坚韧布料
+铁板 | 钢护腿 | 铁板
+铁板 | 空 | 铁板",deceasedcraft:canadian_army_leggings_recipe,
+国家军队,加拿大,加拿大陆军靴子,apocalypsenow:canadian_army_boots,动力合成器,铁板 ×1、钢靴子 ×1、加拿大标签 ×1、坚韧布料 ×2,"铁板 | 钢靴子 | 加拿大标签
+坚韧布料 | 空 | 坚韧布料",deceasedcraft:canadian_army_boots_recipe,
+国家军队,中国,中国陆军头盔,apocalypsenow:chinese_army_helmet,动力合成器,坚韧布料 ×2、中国标签 ×1、铁板 ×2、钢头盔 ×1,"坚韧布料 | 中国标签 | 坚韧布料
+铁板 | 钢头盔 | 铁板",deceasedcraft:chinese_army_helmet_recipe,
+国家军队,中国,中国陆军胸甲,apocalypsenow:chinese_army_chestplate,动力合成器,铁板 ×4、坚韧布料 ×2、钢胸甲 ×1、中国标签 ×1,"铁板 | 空 | 铁板
+坚韧布料 | 钢胸甲 | 坚韧布料
+铁板 | 中国标签 | 铁板",deceasedcraft:chinese_army_chestplate_recipe,
+国家军队,中国,中国陆军护腿,apocalypsenow:chinese_army_leggings,动力合成器,坚韧布料 ×2、中国标签 ×1、铁板 ×4、钢护腿 ×1,"坚韧布料 | 中国标签 | 坚韧布料
+铁板 | 钢护腿 | 铁板
+铁板 | 空 | 铁板",deceasedcraft:chinese_army_leggings_recipe,
+国家军队,中国,中国陆军靴子,apocalypsenow:chinese_army_boots,动力合成器,铁板 ×1、钢靴子 ×1、中国标签 ×1、坚韧布料 ×2,"铁板 | 钢靴子 | 中国标签
+坚韧布料 | 空 | 坚韧布料",deceasedcraft:chinese_army_boots_recipe,
+国家军队,日本,日本陆军头盔,apocalypsenow:japanese_army_helmet,动力合成器,坚韧布料 ×2、日本标签 ×1、铁板 ×2、钢头盔 ×1,"坚韧布料 | 日本标签 | 坚韧布料
+铁板 | 钢头盔 | 铁板",deceasedcraft:japanese_army_helmet_recipe,
+国家军队,日本,日本陆军胸甲,apocalypsenow:japanese_army_chestplate,动力合成器,铁板 ×4、坚韧布料 ×2、钢胸甲 ×1、日本标签 ×1,"铁板 | 空 | 铁板
+坚韧布料 | 钢胸甲 | 坚韧布料
+铁板 | 日本标签 | 铁板",deceasedcraft:japanese_army_chestplate_recipe,
+国家军队,日本,日本陆军护腿,apocalypsenow:japanese_army_leggings,动力合成器,坚韧布料 ×2、日本标签 ×1、铁板 ×4、钢护腿 ×1,"坚韧布料 | 日本标签 | 坚韧布料
+铁板 | 钢护腿 | 铁板
+铁板 | 空 | 铁板",deceasedcraft:japanese_army_leggings_recipe,
+国家军队,日本,日本陆军靴子,apocalypsenow:japanese_army_boots,动力合成器,铁板 ×1、钢靴子 ×1、日本标签 ×1、坚韧布料 ×2,"铁板 | 钢靴子 | 日本标签
+坚韧布料 | 空 | 坚韧布料",deceasedcraft:japanese_army_boots_recipe,
+国家军队,墨西哥,墨西哥陆军头盔,apocalypsenow:mexican_army_helmet,动力合成器,坚韧布料 ×2、墨西哥标签 ×1、铁板 ×2、钢头盔 ×1,"坚韧布料 | 墨西哥标签 | 坚韧布料
+铁板 | 钢头盔 | 铁板",deceasedcraft:mexican_army_helmet_recipe,
+国家军队,墨西哥,墨西哥陆军胸甲,apocalypsenow:mexican_army_chestplate,动力合成器,铁板 ×4、坚韧布料 ×2、钢胸甲 ×1、墨西哥标签 ×1,"铁板 | 空 | 铁板
+坚韧布料 | 钢胸甲 | 坚韧布料
+铁板 | 墨西哥标签 | 铁板",deceasedcraft:mexican_army_chestplate_recipe,
+国家军队,墨西哥,墨西哥陆军护腿,apocalypsenow:mexican_army_leggings,动力合成器,坚韧布料 ×2、墨西哥标签 ×1、铁板 ×4、钢护腿 ×1,"坚韧布料 | 墨西哥标签 | 坚韧布料
+铁板 | 钢护腿 | 铁板
+铁板 | 空 | 铁板",deceasedcraft:mexican_army_leggings_recipe,
+国家军队,墨西哥,墨西哥陆军靴子,apocalypsenow:mexican_army_boots,动力合成器,铁板 ×1、钢靴子 ×1、墨西哥标签 ×1、坚韧布料 ×2,"铁板 | 钢靴子 | 墨西哥标签
+坚韧布料 | 空 | 坚韧布料",deceasedcraft:mexican_army_boots_recipe,
+国家军队,俄罗斯,俄罗斯陆军头盔,apocalypsenow:russian_army_helmet,动力合成器,坚韧布料 ×2、俄罗斯标签 ×1、铁板 ×2、钢头盔 ×1,"坚韧布料 | 俄罗斯标签 | 坚韧布料
+铁板 | 钢头盔 | 铁板",deceasedcraft:russian_army_helmet_recipe,
+国家军队,俄罗斯,俄罗斯陆军胸甲,apocalypsenow:russian_army_chestplate,动力合成器,铁板 ×4、坚韧布料 ×2、钢胸甲 ×1、俄罗斯标签 ×1,"铁板 | 空 | 铁板
+坚韧布料 | 钢胸甲 | 坚韧布料
+铁板 | 俄罗斯标签 | 铁板",deceasedcraft:russian_army_chestplate_recipe,
+国家军队,俄罗斯,俄罗斯陆军护腿,apocalypsenow:russian_army_leggings,动力合成器,坚韧布料 ×2、俄罗斯标签 ×1、铁板 ×4、钢护腿 ×1,"坚韧布料 | 俄罗斯标签 | 坚韧布料
+铁板 | 钢护腿 | 铁板
+铁板 | 空 | 铁板",deceasedcraft:russian_army_leggings_recipe,
+国家军队,俄罗斯,俄罗斯陆军靴子,apocalypsenow:russian_army_boots,动力合成器,铁板 ×1、钢靴子 ×1、俄罗斯标签 ×1、坚韧布料 ×2,"铁板 | 钢靴子 | 俄罗斯标签
+坚韧布料 | 空 | 坚韧布料",deceasedcraft:russian_army_boots_recipe,
+国家军队,英国,英国陆军头盔,apocalypsenow:british_army_helmet,动力合成器,坚韧布料 ×2、英国标签 ×1、铁板 ×2、钢头盔 ×1,"坚韧布料 | 英国标签 | 坚韧布料
+铁板 | 钢头盔 | 铁板",deceasedcraft:british_army_helmet_recipe,
+国家军队,英国,英国陆军胸甲,apocalypsenow:british_army_chestplate,动力合成器,铁板 ×4、坚韧布料 ×2、钢胸甲 ×1、英国标签 ×1,"铁板 | 空 | 铁板
+坚韧布料 | 钢胸甲 | 坚韧布料
+铁板 | 英国标签 | 铁板",deceasedcraft:british_army_chestplate_recipe,
+国家军队,英国,英国陆军护腿,apocalypsenow:british_army_leggings,动力合成器,坚韧布料 ×2、英国标签 ×1、铁板 ×4、钢护腿 ×1,"坚韧布料 | 英国标签 | 坚韧布料
+铁板 | 钢护腿 | 铁板
+铁板 | 空 | 铁板",deceasedcraft:british_army_leggings_recipe,
+国家军队,英国,英国陆军靴子,apocalypsenow:british_army_boots,动力合成器,铁板 ×1、钢靴子 ×1、英国标签 ×1、坚韧布料 ×2,"铁板 | 钢靴子 | 英国标签
+坚韧布料 | 空 | 坚韧布料",deceasedcraft:british_army_boots_recipe,
+国家军队,巴西,巴西陆军头盔,apocalypsenow:brazilian_army_helmet,动力合成器,坚韧布料 ×2、巴西标签 ×1、铁板 ×2、钢头盔 ×1,"坚韧布料 | 巴西标签 | 坚韧布料
+铁板 | 钢头盔 | 铁板",deceasedcraft:brazilian_army_helmet_recipe,
+国家军队,巴西,巴西陆军胸甲,apocalypsenow:brazilian_army_chestplate,动力合成器,铁板 ×4、坚韧布料 ×2、钢胸甲 ×1、巴西标签 ×1,"铁板 | 空 | 铁板
+坚韧布料 | 钢胸甲 | 坚韧布料
+铁板 | 巴西标签 | 铁板",deceasedcraft:brazilian_army_chestplate_recipe,
+国家军队,巴西,巴西陆军护腿,apocalypsenow:brazilian_army_leggings,动力合成器,坚韧布料 ×2、巴西标签 ×1、铁板 ×4、钢护腿 ×1,"坚韧布料 | 巴西标签 | 坚韧布料
+铁板 | 钢护腿 | 铁板
+铁板 | 空 | 铁板",deceasedcraft:brazilian_army_leggings_recipe,
+国家军队,巴西,巴西陆军靴子,apocalypsenow:brazilian_army_boots,动力合成器,铁板 ×1、钢靴子 ×1、巴西标签 ×1、坚韧布料 ×2,"铁板 | 钢靴子 | 巴西标签
+坚韧布料 | 空 | 坚韧布料",deceasedcraft:brazilian_army_boots_recipe,
+国家军队,意大利,意大利狙击队陆军头盔,apocalypsenow:italian_bersaglieri_army_helmet,动力合成器,坚韧布料 ×2、意大利标签 ×1、铁板 ×2、钢头盔 ×1,"坚韧布料 | 意大利标签 | 坚韧布料
+铁板 | 钢头盔 | 铁板",deceasedcraft:italian_bersaglieri_army_helmet_recipe,
+国家军队,意大利,意大利狙击队陆军胸甲,apocalypsenow:italian_bersaglieri_army_chestplate,动力合成器,铁板 ×4、坚韧布料 ×2、钢胸甲 ×1、意大利标签 ×1,"铁板 | 空 | 铁板
+坚韧布料 | 钢胸甲 | 坚韧布料
+铁板 | 意大利标签 | 铁板",deceasedcraft:italian_bersaglieri_army_chestplate_recipe,
+国家军队,意大利,意大利狙击队陆军护腿,apocalypsenow:italian_bersaglieri_army_leggings,动力合成器,坚韧布料 ×2、意大利标签 ×1、铁板 ×4、钢护腿 ×1,"坚韧布料 | 意大利标签 | 坚韧布料
+铁板 | 钢护腿 | 铁板
+铁板 | 空 | 铁板",deceasedcraft:italian_bersaglieri_army_leggings_recipe,
+国家军队,意大利,意大利狙击队陆军靴子,apocalypsenow:italian_bersaglieri_army_boots,动力合成器,铁板 ×1、钢靴子 ×1、意大利标签 ×1、坚韧布料 ×2,"铁板 | 钢靴子 | 意大利标签
+坚韧布料 | 空 | 坚韧布料",deceasedcraft:italian_bersaglieri_army_boots_recipe,
+国家军队,美国,美国陆军头盔,apocalypsenow:usa_armor_helmet,动力合成器,坚韧布料 ×2、美国标签 ×1、铁板 ×2、钢头盔 ×1,"坚韧布料 | 美国标签 | 坚韧布料
+铁板 | 钢头盔 | 铁板",deceasedcraft:usa_armor_helmet_recipe,
+国家军队,美国,美国陆军胸甲,apocalypsenow:usa_armor_chestplate,动力合成器,铁板 ×4、坚韧布料 ×2、钢胸甲 ×1、美国标签 ×1,"铁板 | 空 | 铁板
+坚韧布料 | 钢胸甲 | 坚韧布料
+铁板 | 美国标签 | 铁板",deceasedcraft:usa_armor_chestplate_recipe,
+国家军队,美国,美国陆军护腿,apocalypsenow:usa_armor_leggings,动力合成器,坚韧布料 ×2、美国标签 ×1、铁板 ×4、钢护腿 ×1,"坚韧布料 | 美国标签 | 坚韧布料
+铁板 | 钢护腿 | 铁板
+铁板 | 空 | 铁板",deceasedcraft:usa_armor_leggings_recipe,
+国家军队,美国,美国陆军靴子,apocalypsenow:usa_armor_boots,动力合成器,铁板 ×1、钢靴子 ×1、美国标签 ×1、坚韧布料 ×2,"铁板 | 钢靴子 | 美国标签
+坚韧布料 | 空 | 坚韧布料",deceasedcraft:usa_armor_boots_recipe,
+联合国维和人员,基础,联合国头盔,apocalypsenow:un_armor_helmet,动力合成器,坚韧布料 ×2、铜板 ×3、钢头盔 ×1,"坚韧布料 | 铜板 | 坚韧布料
+铜板 | 钢头盔 | 铜板",deceasedcraft:un_armor_helmet_recipe,
+联合国维和人员,基础,联合国胸甲,apocalypsenow:un_armor_chestplate,动力合成器,铜板 ×5、坚韧布料 ×2、钢胸甲 ×1,"铜板 | 空 | 铜板
+坚韧布料 | 钢胸甲 | 坚韧布料
+铜板 | 铜板 | 铜板",deceasedcraft:un_armor_chestplate_recipe,
+联合国维和人员,基础,联合国护腿,apocalypsenow:un_armor_leggings,动力合成器,坚韧布料 ×2、铜板 ×5、钢护腿 ×1,"坚韧布料 | 铜板 | 坚韧布料
+铜板 | 钢护腿 | 铜板
+铜板 | 空 | 铜板",deceasedcraft:un_armor_leggings_recipe,
+联合国维和人员,基础,联合国靴子,apocalypsenow:un_armor_boots,动力合成器,铜板 ×2、钢靴子 ×1、坚韧布料 ×2,"铜板 | 钢靴子 | 铜板
+坚韧布料 | 空 | 坚韧布料",deceasedcraft:un_armor_boots_recipe,
+防化服,基础,防化服头盔,apocalypsenow:hazmat_suit_helmet,动力合成器,塑料板 ×2、滤盒 ×1、铅板 ×2、防毒面具 ×1,"塑料板 | 滤盒 | 塑料板
+铅板 | 防毒面具 | 铅板",deceasedcraft:hazmat_suit_helmet_recipe,
+防化服,基础,防化服胸甲,apocalypsenow:hazmat_suit_chestplate,动力合成器,铅板 ×4、塑料板 ×2、钢胸甲 ×1、坚韧布料 ×1,"铅板 | 空 | 铅板
+塑料板 | 钢胸甲 | 塑料板
+铅板 | 坚韧布料 | 铅板",deceasedcraft:hazmat_suit_chestplate_recipe,
+防化服,基础,防化服护腿,apocalypsenow:hazmat_suit_leggings,动力合成器,塑料板 ×2、坚韧布料 ×1、铅板 ×4、钢护腿 ×1,"塑料板 | 坚韧布料 | 塑料板
+铅板 | 钢护腿 | 铅板
+铅板 | 空 | 铅板",deceasedcraft:hazmat_suit_leggings_recipe,
+防化服,基础,防化服靴子,apocalypsenow:hazmat_suit_boots,动力合成器,铅板 ×1、钢靴子 ×1、坚韧布料 ×1、塑料板 ×2,"铅板 | 钢靴子 | 坚韧布料
+塑料板 | 空 | 塑料板",deceasedcraft:hazmat_suit_boots_recipe,
+军用防暴,基础,军用防暴装甲头盔,apocalypsenow:military_riot_armor_helmet,动力合成器,坚韧布料 ×2、绿色染料 ×1、镍板 ×2、钢头盔 ×1,"坚韧布料 | 绿色染料 | 坚韧布料
+镍板 | 钢头盔 | 镍板",deceasedcraft:military_riot_armor_helmet_recipe,
+军用防暴,基础,军用防暴装甲胸甲,apocalypsenow:military_riot_armor_chestplate,动力合成器,镍板 ×4、坚韧布料 ×2、钢胸甲 ×1、绿色染料 ×1,"镍板 | 空 | 镍板
+坚韧布料 | 钢胸甲 | 坚韧布料
+镍板 | 绿色染料 | 镍板",deceasedcraft:military_riot_armor_chestplate_recipe,
+军用防暴,基础,军用防暴装甲护腿,apocalypsenow:military_riot_armor_leggings,动力合成器,坚韧布料 ×2、绿色染料 ×1、镍板 ×4、钢护腿 ×1,"坚韧布料 | 绿色染料 | 坚韧布料
+镍板 | 钢护腿 | 镍板
+镍板 | 空 | 镍板",deceasedcraft:military_riot_armor_leggings_recipe,
+军用防暴,基础,军用防暴装甲靴子,apocalypsenow:military_riot_armor_boots,动力合成器,镍板 ×1、钢靴子 ×1、绿色染料 ×1、坚韧布料 ×2,"镍板 | 钢靴子 | 绿色染料
+坚韧布料 | 空 | 坚韧布料",deceasedcraft:military_riot_armor_boots_recipe,
+城市军事,基础,城市军事头盔,apocalypsenow:military_urban_helmet,动力合成器,坚韧布料 ×2、紫色染料 ×1、镍板 ×2、钢头盔 ×1,"坚韧布料 | 紫色染料 | 坚韧布料
+镍板 | 钢头盔 | 镍板",deceasedcraft:military_urban_helmet_recipe,
+城市军事,基础,城市军事胸甲,apocalypsenow:military_urban_chestplate,动力合成器,镍板 ×4、坚韧布料 ×2、钢胸甲 ×1、紫色染料 ×1,"镍板 | 空 | 镍板
+坚韧布料 | 钢胸甲 | 坚韧布料
+镍板 | 紫色染料 | 镍板",deceasedcraft:military_urban_chestplate_recipe,
+城市军事,基础,城市军事护腿,apocalypsenow:military_urban_leggings,动力合成器,坚韧布料 ×2、紫色染料 ×1、镍板 ×4、钢护腿 ×1,"坚韧布料 | 紫色染料 | 坚韧布料
+镍板 | 钢护腿 | 镍板
+镍板 | 空 | 镍板",deceasedcraft:military_urban_leggings_recipe,
+城市军事,基础,城市军事靴子,apocalypsenow:military_urban_boots,动力合成器,镍板 ×1、钢靴子 ×1、紫色染料 ×1、坚韧布料 ×2,"镍板 | 钢靴子 | 紫色染料
+坚韧布料 | 空 | 坚韧布料",deceasedcraft:military_urban_boots_recipe,
+黄铜喷气背包,基础,黄铜喷气背包,create_sa:brass_jetpack_chestplate,动力合成器,黄铜板 ×6、黄铜块 ×2、中级盔甲组件 ×2、钢胸甲 ×1、钢丝 ×2、蒸汽引擎 ×1,"黄铜板 | 黄铜板 | 空 | 黄铜板 | 黄铜板
+黄铜块 | 中级盔甲组件 | 钢胸甲 | 中级盔甲组件 | 黄铜块
+黄铜板 | 钢丝 | 蒸汽引擎 | 钢丝 | 黄铜板",deceasedcraft:brass_jetpack_chestplate_recipe,
+生物危害防护,原色,生物危害防护头盔,apocalypsenow:biohazard_helmet,动力合成器,下界合金碎片 ×3、强力布料 ×4、橡胶 ×2、防化服头盔 ×1,"下界合金碎片 | 强力布料 | 下界合金碎片 | 强力布料 | 下界合金碎片
+强力布料 | 橡胶 | 防化服头盔 | 橡胶 | 强力布料",deceasedcraft:biohazard_helmet_recipe,
+生物危害防护,原色,生物危害防护胸甲,apocalypsenow:biohazard_chestplate,动力合成器,强力布料 ×4、橡胶 ×5、下界合金碎片 ×4、防化服胸甲 ×1,"强力布料 | 橡胶 | 空 | 橡胶 | 强力布料
+下界合金碎片 | 橡胶 | 防化服胸甲 | 橡胶 | 下界合金碎片
+强力布料 | 下界合金碎片 | 橡胶 | 下界合金碎片 | 强力布料",deceasedcraft:biohazard_chestplate_recipe,
+生物危害防护,原色,生物危害防护护腿,apocalypsenow:biohazard_leggings,动力合成器,下界合金碎片 ×2、强力布料 ×6、橡胶 ×3、防化服护腿 ×1,"下界合金碎片 | 强力布料 | 橡胶 | 强力布料 | 下界合金碎片
+强力布料 | 橡胶 | 防化服护腿 | 橡胶 | 强力布料
+强力布料 | 空 | 空 | 空 | 强力布料",deceasedcraft:biohazard_leggings_recipe,
+生物危害防护,原色,生物危害防护靴子,apocalypsenow:biohazard_boots,动力合成器,强力布料 ×2、橡胶 ×2、防化服靴子 ×1、下界合金碎片 ×2,"强力布料 | 橡胶 | 防化服靴子 | 橡胶 | 强力布料
+下界合金碎片 | 空 | 空 | 空 | 下界合金碎片",deceasedcraft:biohazard_boots_recipe,
+生物危害防护,白色,白色防污服头盔,apocalypsenow:contamination_suit_white_helmet,工作台 · 无序,生物危害防护头盔 ×1、白色染料 ×1,无序,deceasedcraft:contamination_suit_white_helmet_recipe,
+生物危害防护,白色,白色防污服胸甲,apocalypsenow:contamination_suit_white_chestplate,工作台 · 无序,生物危害防护胸甲 ×1、白色染料 ×1,无序,deceasedcraft:contamination_suit_white_chestplate_recipe,
+生物危害防护,白色,白色防污服护腿,apocalypsenow:contamination_suit_white_leggings,工作台 · 无序,生物危害防护护腿 ×1、白色染料 ×1,无序,deceasedcraft:contamination_suit_white_leggings_recipe,
+生物危害防护,白色,防污服靴子,apocalypsenow:contamination_suit_white_boots,工作台 · 无序,生物危害防护靴子 ×1、白色染料 ×1,无序,deceasedcraft:contamination_suit_white_boots_recipe,
+生物危害防护,蓝色,蓝色防污服头盔,apocalypsenow:contamination_suit_blue_helmet,工作台 · 无序,生物危害防护头盔 ×1、蓝色染料 ×1,无序,deceasedcraft:contamination_suit_blue_helmet_recipe,
+生物危害防护,蓝色,蓝色防污服胸甲,apocalypsenow:contamination_suit_blue_chestplate,工作台 · 无序,生物危害防护胸甲 ×1、蓝色染料 ×1,无序,deceasedcraft:contamination_suit_blue_chestplate_recipe,
+生物危害防护,蓝色,蓝色防污服护腿,apocalypsenow:contamination_suit_blue_leggings,工作台 · 无序,生物危害防护护腿 ×1、蓝色染料 ×1,无序,deceasedcraft:contamination_suit_blue_leggings_recipe,
+生物危害防护,蓝色,防污服靴子,apocalypsenow:contamination_suit_white_boots,工作台 · 无序,生物危害防护靴子 ×1、白色染料 ×1,无序,deceasedcraft:contamination_suit_white_boots_recipe,
+生物危害防护,绿色,绿色防污服头盔,apocalypsenow:contamination_suit_green_helmet,工作台 · 无序,生物危害防护头盔 ×1、绿色染料 ×1,无序,deceasedcraft:contamination_suit_green_helmet_recipe,
+生物危害防护,绿色,绿色防污服胸甲,apocalypsenow:contamination_suit_green_chestplate,工作台 · 无序,生物危害防护胸甲 ×1、绿色染料 ×1,无序,deceasedcraft:contamination_suit_green_chestplate_recipe,
+生物危害防护,绿色,绿色防污服护腿,apocalypsenow:contamination_suit_green_leggings,工作台 · 无序,生物危害防护护腿 ×1、绿色染料 ×1,无序,deceasedcraft:contamination_suit_green_leggings_recipe,
+生物危害防护,绿色,防污服靴子,apocalypsenow:contamination_suit_white_boots,工作台 · 无序,生物危害防护靴子 ×1、白色染料 ×1,无序,deceasedcraft:contamination_suit_white_boots_recipe,
+拆弹小组,基础,拆弹小组头盔,apocalypsenow:bombsquad_helmet,动力合成器,下界合金碎片 ×3、强力布料 ×4、钢板 ×2、下界合金头盔 ×1,"下界合金碎片 | 强力布料 | 下界合金碎片 | 强力布料 | 下界合金碎片
+强力布料 | 钢板 | 下界合金头盔 | 钢板 | 强力布料",deceasedcraft:bombsquad_helmet_recipe,
+拆弹小组,基础,拆弹小组胸甲,apocalypsenow:bombsquad_chestplate,动力合成器,强力布料 ×4、钢板 ×5、下界合金碎片 ×4、下界合金胸甲 ×1,"强力布料 | 钢板 | 空 | 钢板 | 强力布料
+下界合金碎片 | 钢板 | 下界合金胸甲 | 钢板 | 下界合金碎片
+强力布料 | 下界合金碎片 | 钢板 | 下界合金碎片 | 强力布料",deceasedcraft:bombsquad_chestplate_recipe,
+拆弹小组,基础,拆弹小组护腿,apocalypsenow:bombsquad_leggings,动力合成器,下界合金碎片 ×2、强力布料 ×6、钢板 ×3、下界合金护腿 ×1,"下界合金碎片 | 强力布料 | 钢板 | 强力布料 | 下界合金碎片
+强力布料 | 钢板 | 下界合金护腿 | 钢板 | 强力布料
+强力布料 | 空 | 空 | 空 | 强力布料",deceasedcraft:bombsquad_leggings_recipe,
+拆弹小组,基础,拆弹小组靴子,apocalypsenow:bombsquad_boots,动力合成器,强力布料 ×2、钢板 ×2、下界合金靴子 ×1、下界合金碎片 ×2,"强力布料 | 钢板 | 下界合金靴子 | 钢板 | 强力布料
+下界合金碎片 | 空 | 空 | 空 | 下界合金碎片",deceasedcraft:bombsquad_boots_recipe,
+主宰者,基础,主宰者头盔,apocalypsenow:juggernaut_helmet,动力合成器,下界合金碎片 ×3、强力布料 ×4、铅板 ×2、下界合金头盔 ×1,"下界合金碎片 | 强力布料 | 下界合金碎片 | 强力布料 | 下界合金碎片
+强力布料 | 铅板 | 下界合金头盔 | 铅板 | 强力布料",deceasedcraft:juggernaut_helmet_recipe,
+主宰者,基础,主宰者胸甲,apocalypsenow:juggernaut_chestplate,动力合成器,强力布料 ×4、铅板 ×5、下界合金碎片 ×4、下界合金胸甲 ×1,"强力布料 | 铅板 | 空 | 铅板 | 强力布料
+下界合金碎片 | 铅板 | 下界合金胸甲 | 铅板 | 下界合金碎片
+强力布料 | 下界合金碎片 | 铅板 | 下界合金碎片 | 强力布料",deceasedcraft:juggernaut_chestplate_recipe,
+主宰者,基础,主宰者护腿,apocalypsenow:juggernaut_leggings,动力合成器,下界合金碎片 ×2、强力布料 ×6、铅板 ×3、下界合金护腿 ×1,"下界合金碎片 | 强力布料 | 铅板 | 强力布料 | 下界合金碎片
+强力布料 | 铅板 | 下界合金护腿 | 铅板 | 强力布料
+强力布料 | 空 | 空 | 空 | 强力布料",deceasedcraft:juggernaut_leggings_recipe,
+主宰者,基础,主宰者靴子,apocalypsenow:juggernaut_boots,动力合成器,强力布料 ×2、铅板 ×2、下界合金靴子 ×1、下界合金碎片 ×2,"强力布料 | 铅板 | 下界合金靴子 | 铅板 | 强力布料
+下界合金碎片 | 空 | 空 | 空 | 下界合金碎片",deceasedcraft:juggernaut_boots_recipe,
+士兵,基础,士兵防毒面具,apocalypsenow:soldier_helmet,动力合成器,下界合金碎片 ×3、强力布料 ×4、橡胶 ×2、下界合金头盔 ×1,"下界合金碎片 | 强力布料 | 下界合金碎片 | 强力布料 | 下界合金碎片
+强力布料 | 橡胶 | 下界合金头盔 | 橡胶 | 强力布料",deceasedcraft:soldier_helmet_recipe,
+士兵,基础,士兵装甲,apocalypsenow:soldier_chestplate,动力合成器,强力布料 ×4、橡胶 ×5、下界合金碎片 ×4、下界合金胸甲 ×1,"强力布料 | 橡胶 | 空 | 橡胶 | 强力布料
+下界合金碎片 | 橡胶 | 下界合金胸甲 | 橡胶 | 下界合金碎片
+强力布料 | 下界合金碎片 | 橡胶 | 下界合金碎片 | 强力布料",deceasedcraft:soldier_chestplate_recipe,
+士兵,基础,士兵护腿,apocalypsenow:soldier_leggings,动力合成器,下界合金碎片 ×2、强力布料 ×6、橡胶 ×3、下界合金护腿 ×1,"下界合金碎片 | 强力布料 | 橡胶 | 强力布料 | 下界合金碎片
+强力布料 | 橡胶 | 下界合金护腿 | 橡胶 | 强力布料
+强力布料 | 空 | 空 | 空 | 强力布料",deceasedcraft:soldier_leggings_recipe,
+士兵,基础,士兵靴子,apocalypsenow:soldier_boots,动力合成器,强力布料 ×2、橡胶 ×2、下界合金靴子 ×1、下界合金碎片 ×2,"强力布料 | 橡胶 | 下界合金靴子 | 橡胶 | 强力布料
+下界合金碎片 | 空 | 空 | 空 | 下界合金碎片",deceasedcraft:soldier_boots_recipe,
+特别行动,基础,特别行动夜视仪,apocalypsenow:spec_ops_helmet,动力合成器,下界合金碎片 ×3、强力布料 ×4、布 ×2、下界合金头盔 ×1,"下界合金碎片 | 强力布料 | 下界合金碎片 | 强力布料 | 下界合金碎片
+强力布料 | 布 | 下界合金头盔 | 布 | 强力布料",deceasedcraft:spec_ops_helmet_recipe,
+特别行动,基础,特别行动胸甲,apocalypsenow:spec_ops_chestplate,动力合成器,强力布料 ×4、布 ×5、下界合金碎片 ×4、下界合金胸甲 ×1,"强力布料 | 布 | 空 | 布 | 强力布料
+下界合金碎片 | 布 | 下界合金胸甲 | 布 | 下界合金碎片
+强力布料 | 下界合金碎片 | 布 | 下界合金碎片 | 强力布料",deceasedcraft:spec_ops_chestplate_recipe,
+特别行动,基础,特别行动护腿,apocalypsenow:spec_ops_leggings,动力合成器,下界合金碎片 ×2、强力布料 ×6、布 ×3、下界合金护腿 ×1,"下界合金碎片 | 强力布料 | 布 | 强力布料 | 下界合金碎片
+强力布料 | 布 | 下界合金护腿 | 布 | 强力布料
+强力布料 | 空 | 空 | 空 | 强力布料",deceasedcraft:spec_ops_leggings_recipe,
+特别行动,基础,特别行动靴子,apocalypsenow:spec_ops_boots,动力合成器,强力布料 ×2、布 ×2、下界合金靴子 ×1、下界合金碎片 ×2,"强力布料 | 布 | 下界合金靴子 | 布 | 强力布料
+下界合金碎片 | 空 | 空 | 空 | 下界合金碎片",deceasedcraft:spec_ops_boots_recipe,
+S.W.A.T,基础,S.W.A.T 头盔,apocalypsenow:swat_helmet,动力合成器,布 ×3、强力布料 ×4、强力纤维 ×2、下界合金头盔 ×1,"布 | 强力布料 | 布 | 强力布料 | 布
+强力布料 | 强力纤维 | 下界合金头盔 | 强力纤维 | 强力布料",deceasedcraft:swat_helmet_recipe,
+S.W.A.T,基础,S.W.A.T 胸甲,apocalypsenow:swat_chestplate,动力合成器,强力布料 ×4、强力纤维 ×5、布 ×4、下界合金胸甲 ×1,"强力布料 | 强力纤维 | 空 | 强力纤维 | 强力布料
+布 | 强力纤维 | 下界合金胸甲 | 强力纤维 | 布
+强力布料 | 布 | 强力纤维 | 布 | 强力布料",deceasedcraft:swat_chestplate_recipe,
+S.W.A.T,基础,S.W.A.T 护腿,apocalypsenow:swat_leggings,动力合成器,布 ×2、强力布料 ×6、强力纤维 ×3、下界合金护腿 ×1,"布 | 强力布料 | 强力纤维 | 强力布料 | 布
+强力布料 | 强力纤维 | 下界合金护腿 | 强力纤维 | 强力布料
+强力布料 | 空 | 空 | 空 | 强力布料",deceasedcraft:swat_leggings_recipe,
+S.W.A.T,基础,S.W.A.T 靴子,apocalypsenow:swat_boots,动力合成器,强力布料 ×2、强力纤维 ×2、下界合金靴子 ×1、布 ×2,"强力布料 | 强力纤维 | 下界合金靴子 | 强力纤维 | 强力布料
+布 | 空 | 空 | 空 | 布",deceasedcraft:swat_boots_recipe,
+S.W.A.T防暴,基础,S.W.A.T 防暴头盔,apocalypsenow:swatriotcontrol_helmet,动力合成器,下界合金碎片 ×3、强力布料 ×4、强力纤维 ×2、下界合金头盔 ×1,"下界合金碎片 | 强力布料 | 下界合金碎片 | 强力布料 | 下界合金碎片
+强力布料 | 强力纤维 | 下界合金头盔 | 强力纤维 | 强力布料",deceasedcraft:swatriotcontrol_helmet_recipe,
+S.W.A.T防暴,基础,S.W.A.T 防暴胸甲,apocalypsenow:swatriotcontrol_chestplate,动力合成器,强力布料 ×4、强力纤维 ×5、下界合金碎片 ×4、下界合金胸甲 ×1,"强力布料 | 强力纤维 | 空 | 强力纤维 | 强力布料
+下界合金碎片 | 强力纤维 | 下界合金胸甲 | 强力纤维 | 下界合金碎片
+强力布料 | 下界合金碎片 | 强力纤维 | 下界合金碎片 | 强力布料",deceasedcraft:swatriotcontrol_chestplate_recipe,
+S.W.A.T防暴,基础,S.W.A.T 防暴护腿,apocalypsenow:swatriotcontrol_leggings,动力合成器,下界合金碎片 ×2、强力布料 ×6、强力纤维 ×3、下界合金护腿 ×1,"下界合金碎片 | 强力布料 | 强力纤维 | 强力布料 | 下界合金碎片
+强力布料 | 强力纤维 | 下界合金护腿 | 强力纤维 | 强力布料
+强力布料 | 空 | 空 | 空 | 强力布料",deceasedcraft:swatriotcontrol_leggings_recipe,
+S.W.A.T防暴,基础,S.W.A.T 防暴靴子,apocalypsenow:swatriotcontrol_boots,动力合成器,强力布料 ×2、强力纤维 ×2、下界合金靴子 ×1、下界合金碎片 ×2,"强力布料 | 强力纤维 | 下界合金靴子 | 强力纤维 | 强力布料
+下界合金碎片 | 空 | 空 | 空 | 下界合金碎片",deceasedcraft:swatriotcontrol_boots_recipe,
+下界合金喷气背包,基础,下界合金喷气背包,create_sa:netherite_jetpack_chestplate,动力合成器,下界合金碎片 ×6、下界合金锭 ×2、高级盔甲组件 ×2、下界合金胸甲 ×1、高强度纤维（脚本名） ×2、蒸汽引擎 ×1,"下界合金碎片 | 下界合金碎片 | 空 | 下界合金碎片 | 下界合金碎片
+下界合金锭 | 高级盔甲组件 | 下界合金胸甲 | 高级盔甲组件 | 下界合金锭
+下界合金碎片 | 高强度纤维（脚本名） | 蒸汽引擎 | 高强度纤维（脚本名） | 下界合金碎片",deceasedcraft:netherite_jetpack_chestplate_recipe,脚本引用的高强度纤维未查到注册记录。此为脚本排布，合成是否生效待游戏内核对。
+血肉套装,基础,血肉头盔,spore:living_helmet,手术台 · 手术,突变纤维 ×4、密实肌肉 ×6、大脑 ×2、神经 ×4,"突变纤维 | 密实肌肉 | 密实肌肉 | 突变纤维
+密实肌肉 | 大脑 | 大脑 | 密实肌肉
+密实肌肉 | 神经 | 神经 | 密实肌肉
+突变纤维 | 神经 | 神经 | 突变纤维",spore:flesh_helmet_recipe_surgery,
+血肉套装,基础,血肉胸甲,spore:living_chest,手术台 · 手术,密实肌肉 ×6、肺泡状囊 ×2、变异脾脏 ×1、内脏 ×2、肌腱 ×2、活体核心 ×1,"密实肌肉 | 空 | 空 | 密实肌肉
+肺泡状囊 | 变异脾脏 | 活体核心 | 肺泡状囊
+密实肌肉 | 内脏 | 内脏 | 密实肌肉
+密实肌肉 | 肌腱 | 肌腱 | 密实肌肉",spore:flesh_chestplate_recipe_surgery,
+血肉套装,基础,血肉护腿,spore:living_pants,手术台 · 手术,肌腱 ×2、密实肌肉 ×8、神经 ×2,"肌腱 | 密实肌肉 | 密实肌肉 | 肌腱
+密实肌肉 | 神经 | 神经 | 密实肌肉
+密实肌肉 | 空 | 空 | 密实肌肉
+密实肌肉 | 空 | 空 | 密实肌肉",spore:flesh_pants_recipe_surgery,
+血肉套装,基础,血肉靴子,spore:living_boots,手术台 · 手术,密实肌肉 ×6、肌腱 ×2,"空 | 空 | 空 | 空
+空 | 密实肌肉 | 密实肌肉 | 空
+空 | 肌腱 | 肌腱 | 空
+密实肌肉 | 密实肌肉 | 密实肌肉 | 密实肌肉",spore:flesh_boots_recipe_surgery,
+活体套装,活体,活体头盔,spore:inf_helmet,手术台 · 嫁接,甲质头盔 ×1、整合催化剂 ×1、血肉头盔 ×1,"甲质头盔
+整合催化剂
+血肉头盔",spore:living_helmet,
+活体套装,活体,活体胸甲,spore:inf_chest,手术台 · 嫁接,甲质胸甲 ×1、整合催化剂 ×1、血肉胸甲 ×1,"甲质胸甲
+整合催化剂
+血肉胸甲",spore:living_chest,
+活体套装,活体,活体护腿,spore:inf_pants,手术台 · 嫁接,甲质护腿 ×1、整合催化剂 ×1、血肉护腿 ×1,"甲质护腿
+整合催化剂
+血肉护腿",spore:living_pants,
+活体套装,活体,活体靴子,spore:inf_boots,手术台 · 嫁接,甲质靴子 ×1、整合催化剂 ×1、血肉靴子 ×1,"甲质靴子
+整合催化剂
+血肉靴子",spore:living_boots,
+活体套装,重构,活体头盔[重构],spore:inf_up_helmet,手术台 · 嫁接,活体头盔 ×1、脑组织残块 ×1、防护面罩 ×1,"活体头盔
+脑组织残块
+防护面罩",spore:inf_up_helmet,
+活体套装,重构,活体胸甲MK2,spore:inf_up_chest,手术台 · 嫁接,活体胸甲 ×1、天穹生物质[重构] ×1、重组鞘翅 ×1,"活体胸甲
+天穹生物质[重构]
+重组鞘翅",spore:inf_up_chest,
+活体套装,重构,活体护腿[重构],spore:inf_up_pants,手术台 · 嫁接,活体护腿 ×1、荒土生物质[重构] ×1、极限韧带 ×1,"活体护腿
+荒土生物质[重构]
+极限韧带",spore:inf_up_pants,
+活体套装,重构,活体靴子[重构],spore:inf_up_boots,手术台 · 嫁接,活体靴子 ×1、渊流生物质[重构] ×1、诡异鱼鳍 ×1,"活体靴子
+渊流生物质[重构]
+诡异鱼鳍",spore:inf_up_boots,
+骸骨板甲,基础,甲质头盔,spore:plated_helmet,手术台 · 手术,甲质残片 ×4、甲质板 ×4、椎骨 ×2,"甲质残片 | 甲质板 | 甲质板 | 甲质残片
+甲质板 | 空 | 空 | 甲质板
+甲质残片 | 空 | 空 | 甲质残片
+空 | 椎骨 | 椎骨 | 空",spore:plated_helmet_recipe_surgery,
+骸骨板甲,基础,甲质胸甲,spore:plated_chest,手术台 · 手术,甲质残片 ×2、甲质板 ×6、脊椎 ×2,"甲质残片 | 空 | 空 | 甲质残片
+甲质板 | 脊椎 | 脊椎 | 甲质板
+空 | 甲质板 | 甲质板 | 空
+空 | 甲质板 | 甲质板 | 空",spore:plated_chestplate_recipe_surgery,
+骸骨板甲,基础,甲质护腿,spore:plated_pants,手术台 · 手术,甲质残片 ×2、甲质板 ×6、椎骨 ×2,"甲质残片 | 椎骨 | 椎骨 | 甲质残片
+甲质板 | 空 | 空 | 甲质板
+甲质板 | 空 | 空 | 甲质板
+甲质板 | 空 | 空 | 甲质板",spore:plated_pants_recipe_surgery,
+骸骨板甲,基础,甲质靴子,spore:plated_boots,手术台 · 手术,甲质板 ×6、甲质残片 ×2,"空 | 空 | 空 | 空
+空 | 甲质板 | 甲质板 | 空
+空 | 甲质残片 | 甲质残片 | 空
+甲质板 | 甲质板 | 甲质板 | 甲质板",spore:plated_boots_recipe_surgery,

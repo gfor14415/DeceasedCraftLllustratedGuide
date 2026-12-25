@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { mediaHandler } from './media.js';
 import { community } from './community.js';
 import { adminApi } from './admin-auth.js';
+import { analyticsApi } from './analytics.js';
 import { adminImages, configureOverrides, imageVersionsScript, overridesReady, serveOverride } from './overrides.js';
 
 // /media 请求上限：media.ts 自己的 S3 abort 通常先返回 504，这一层是最后一道网。
@@ -18,6 +19,7 @@ const MEDIA_TIMEOUT_MS = 5000;
 
 const app = new Hono();
 app.route('/api', community);
+app.route('/api', analyticsApi);
 app.route('/api', adminApi);
 app.route('/api', adminImages);
 
@@ -124,10 +126,13 @@ app.notFound((c) => {
 });
 
 const port = Number(process.env.PORT) || 8787;
+/* HOST 可选：放到只经 Cloudflare Tunnel 访问的机器上时设 127.0.0.1，
+   进程就只监听本机，外网无法直连。不设则和以前一样监听全部网卡。 */
+const hostname = process.env.HOST;
 
-// 预热覆盖表（本地库为空时会从 RustFS 的 admin/state.json 回灌）
+// 预热覆盖表（本地库为空时会从 S3/R2 的 admin/state.json 回灌）
 await overridesReady();
 
-serve({ fetch: app.fetch, port }, (info) => {
-  console.log(`wzsj-atlas listening on http://localhost:${info.port} (static root: ${staticRoot})`);
+serve({ fetch: app.fetch, port, hostname }, (info) => {
+  console.log(`wzsj-atlas listening on http://${hostname || 'localhost'}:${info.port} (static root: ${staticRoot})`);
 });

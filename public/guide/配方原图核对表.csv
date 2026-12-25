@@ -1,0 +1,141 @@
+﻿使用位置,材料,游戏 ID,图像来源,文件与绑定,无图原因
+载具、机器,箱子,#forge:chests,标签成员渲染,minecraft:chest / minecraft:entity/chest/normal,
+机器,橡木箱子（同标签）,#forge:chests/wooden,标签成员渲染,minecraft:chest / minecraft:entity/chest/normal,
+载具,绿宝石色染料标签,#forge:dyes/emerald,标签无贴图,belroftmotors:adventure / _emerald / tags:dyes/emerald,未找到匹配的染料
+载具,熔融钢,#forge:molten_steel,流体贴图,createbigcannons:fluid/molten_steel_still.png,
+机器,"红石酸 · 1,000 mB",#forge:redstone_acid,流体贴图,immersiveengineering:block/fluid/redstone_acid_still.png,
+机器,合成管理器（任意颜色）,#refinedstorage:crafter_manager,方块模型渲染,refinedstorage-1.12.4.jar / refinedstorage:item/crafter_manager.json,
+机器,药水（流体）,create:potion,流体贴图,create:fluid/potion_still.png,
+载具,飞机发动机蓝图,deceasedcraft:aircraft_engine_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:aircraft_engine_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint.png,
+机器,控制棒蓝图,deceasedcraft:control_rod_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:control_rod_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint.png,
+载具,艾利森250直升机发动机蓝图,deceasedcraft:engine_allison250_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_allison250_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,艾利森250直升机发动机蓝图副本,deceasedcraft:engine_allison250_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_allison250_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,AMC I4汽车发动机蓝图,deceasedcraft:engine_amci4_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_amci4_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,AMC I4汽车发动机蓝图副本,deceasedcraft:engine_amci4_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_amci4_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,蜂翼i3发动机蓝图,deceasedcraft:engine_beei3_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_beei3_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,蜂翼i3发动机蓝图副本,deceasedcraft:engine_beei3_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_beei3_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,布里斯托尔水星飞机发动机蓝图,deceasedcraft:engine_bristolmercury_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_bristolmercury_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,布里斯托尔水星飞机发动机蓝图副本,deceasedcraft:engine_bristolmercury_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_bristolmercury_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,科迈罗V8发动机蓝图,deceasedcraft:engine_camarov8_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_camarov8_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,科迈罗V8发动机蓝图副本,deceasedcraft:engine_camarov8_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_camarov8_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,Comet i4发动机蓝图,deceasedcraft:engine_cometi4_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_cometi4_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,Comet i4发动机蓝图副本,deceasedcraft:engine_cometi4_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_cometi4_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,Crocodile OHV I4发动机蓝图,deceasedcraft:engine_croci4_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_croci4_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,Crocodile OHV I4发动机蓝图副本,deceasedcraft:engine_croci4_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_croci4_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,康木205柴油发动机蓝图,deceasedcraft:engine_cum205_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_cum205_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,康木205柴油发动机蓝图副本,deceasedcraft:engine_cum205_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_cum205_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,底特律柴油机卡车发动机蓝图,deceasedcraft:engine_detroitdiesel_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_detroitdiesel_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,底特律柴油机卡车发动机蓝图副本,deceasedcraft:engine_detroitdiesel_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_detroitdiesel_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,Escargot i6发动机蓝图,deceasedcraft:engine_escargoti6_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_escargoti6_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,Escargot i6发动机蓝图副本,deceasedcraft:engine_escargoti6_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_escargoti6_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,垂死H8柴油发动机蓝图,deceasedcraft:engine_flatlinerh8_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_flatlinerh8_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,垂死H8柴油发动机蓝图副本,deceasedcraft:engine_flatlinerh8_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_flatlinerh8_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,福特FE 428 V8发动机蓝图,deceasedcraft:engine_fordfe428_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_fordfe428_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,福特FE 428 V8发动机蓝图副本,deceasedcraft:engine_fordfe428_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_fordfe428_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,富兰克林O-335直升机发动机蓝图,deceasedcraft:engine_franklin0335_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_franklin0335_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,富兰克林O-335直升机发动机蓝图副本,deceasedcraft:engine_franklin0335_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_franklin0335_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,花岗岩i6发动机蓝图,deceasedcraft:engine_granite_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_granite_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,花岗岩i6发动机蓝图副本,deceasedcraft:engine_granite_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_granite_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,高地人V8发动机蓝图,deceasedcraft:engine_highlanderv8_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_highlanderv8_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,高地人V8发动机蓝图副本,deceasedcraft:engine_highlanderv8_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_highlanderv8_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,公路劫匪V8引擎蓝图,deceasedcraft:engine_highwaymanv8_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_highwaymanv8_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,公路劫匪V8引擎蓝图副本,deceasedcraft:engine_highwaymanv8_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_highwaymanv8_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,Lycoming O-360飞机发动机蓝图,deceasedcraft:engine_lycomingo360_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_lycomingo360_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,Lycoming O-360飞机发动机蓝图副本,deceasedcraft:engine_lycomingo360_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_lycomingo360_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,红木V型双缸发动机蓝图,deceasedcraft:engine_mahogany_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_mahogany_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,红木V型双缸发动机蓝图副本,deceasedcraft:engine_mahogany_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_mahogany_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,梅赛德斯M102 i4发动机蓝图,deceasedcraft:engine_mercedesm102_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_mercedesm102_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,梅赛德斯M102 i4发动机蓝图副本,deceasedcraft:engine_mercedesm102_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_mercedesm102_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,星云i6发动机蓝图,deceasedcraft:engine_nebulai6_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_nebulai6_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,星云i6发动机蓝图副本,deceasedcraft:engine_nebulai6_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_nebulai6_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,重锤V8发动机蓝图,deceasedcraft:engine_pounderv8_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_pounderv8_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,重锤V8发动机蓝图副本,deceasedcraft:engine_pounderv8_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_pounderv8_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,P&W 610F喷气式发动机蓝图,deceasedcraft:engine_pw610f_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_pw610f_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,P&W 610F喷气式发动机蓝图副本,deceasedcraft:engine_pw610f_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_pw610f_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,四缸发动机蓝图,deceasedcraft:engine_quad_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_quad_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,四缸发动机蓝图副本,deceasedcraft:engine_quad_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_quad_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,皇家V8发动机蓝图,deceasedcraft:engine_royalv8_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_royalv8_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,皇家V8发动机蓝图副本,deceasedcraft:engine_royalv8_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_royalv8_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,S421 LAND V12发动机蓝图,deceasedcraft:engine_s421landv12_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_s421landv12_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,S421 LAND V12发动机蓝图副本,deceasedcraft:engine_s421landv12_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_s421landv12_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,阳光V8发动机蓝图,deceasedcraft:engine_sunbeamv8_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_sunbeamv8_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,阳光V8发动机蓝图副本,deceasedcraft:engine_sunbeamv8_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_sunbeamv8_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,SW-680柴油发动机蓝图,deceasedcraft:engine_sw680_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_sw680_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,SW-680柴油发动机蓝图副本,deceasedcraft:engine_sw680_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_sw680_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,金枪鱼发动机蓝图,deceasedcraft:engine_tuna_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_tuna_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,金枪鱼发动机蓝图副本,deceasedcraft:engine_tuna_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_tuna_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,涡轮牵引者V8发动机蓝图,deceasedcraft:engine_turbohaulerv8_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_turbohaulerv8_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,涡轮牵引者V8发动机蓝图副本,deceasedcraft:engine_turbohaulerv8_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_turbohaulerv8_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,瓦尔塔i6柴油发动机蓝图,deceasedcraft:engine_varta_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_varta_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,瓦尔塔i6柴油发动机蓝图副本,deceasedcraft:engine_varta_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_varta_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,VTA-903T柴油发动机蓝图,deceasedcraft:engine_vta903_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_vta903_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,VTA-903T柴油发动机蓝图副本,deceasedcraft:engine_vta903_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_vta903_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,YAMZ-238 V8柴油发动机蓝图,deceasedcraft:engine_yamz238_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_yamz238_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具,YAMZ-238 V8柴油发动机蓝图副本,deceasedcraft:engine_yamz238_plan,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:engine_yamz238_plan → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint_red.png,
+载具、机器,重型工程块蓝图,deceasedcraft:heavy_engineering_blueprint,脚本指定贴图,overrides/kubejs/startup_scripts/items/blueprints.js / deceasedcraft:heavy_engineering_blueprint → DCTweaks_5.11.22.jar / assets/deceasedcraft/textures/item/blueprint.png,
+载具,坦克履带,deceasedcraft:tank_track,脚本指定贴图,overrides/kubejs/startup_scripts/items/materials.js / deceasedcraft:tank_track → MTS-Official-Pack-1.20.1-V30.jar / assets/mtsofficialpack/textures/item/ft17track.png,
+机器,工程师工作台,immersiveengineering:craftingtable,物品模型渲染,ImmersiveEngineering-1.20.1-10.2.0-183.jar / immersiveengineering:models/block/wooden_device/craftingtable.obj,
+机器,流体管道,immersiveengineering:fluid_pipe,物品模型渲染,ImmersiveEngineering-1.20.1-10.2.0-183.jar / immersiveengineering:models/block/metal_device/fluid_pipe.obj.ie,
+载具,钢棒（旧版）,immersiveengineering:material:2,旧版物品贴图,assets/immersiveengineering/models/item/material/stick_steel.json → ImmersiveEngineering-0.12-98.jar / assets/immersiveengineering/textures/items/material_stick_steel.png,
+载具,钢线（旧版）,immersiveengineering:material:23,旧版物品贴图,assets/immersiveengineering/models/item/material/wire_steel.json → ImmersiveEngineering-0.12-98.jar / assets/immersiveengineering/textures/items/material_wire_steel.png,
+载具,电路板（旧版）,immersiveengineering:material:27,旧版物品贴图,assets/immersiveengineering/models/item/material/circuit_board.json → ImmersiveEngineering-0.12-98.jar / assets/immersiveengineering/textures/items/material_circuit_board.png,
+载具,钢质机械零件（旧版）,immersiveengineering:material:9,旧版物品贴图,assets/immersiveengineering/models/item/material/component_steel.json → ImmersiveEngineering-0.12-98.jar / assets/immersiveengineering/textures/items/material_component_steel.png,
+载具,钢板（旧版）,immersiveengineering:metal:38,旧版物品贴图,assets/immersiveengineering/models/item/metal/plate_steel.json → ImmersiveEngineering-0.12-98.jar / assets/immersiveengineering/textures/items/metal_plate_steel.png,
+载具,铁板（旧版）,immersiveengineering:metal:39,旧版物品贴图,assets/immersiveengineering/models/item/metal/plate_iron.json → ImmersiveEngineering-0.12-98.jar / assets/immersiveengineering/textures/items/metal_plate_iron.png,
+载具,红石酸,immersiveengineering:redstone_acid,流体贴图,immersiveengineering:block/fluid/redstone_acid_still.png,
+载具,红石酸桶,immersiveengineering:redstone_acid_bucket,流体容器渲染,forge:item/bucket + forge:item/mask/bucket_fluid + immersiveengineering:block/fluid/redstone_acid_still,
+载具,低压线圈（旧版）,immersiveengineering:wirecoil:0,旧版物品贴图,assets/immersiveengineering/models/item/wirecoil/copper.json → ImmersiveEngineering-0.12-98.jar / assets/immersiveengineering/textures/items/wirecoil_copper.png,
+载具、机器,箱子,minecraft:chest,箱子实体渲染,minecraft:item/chest → builtin/entity / minecraft:entity/chest/normal,
+机器,岩浆块,minecraft:magma_block,方块模型渲染,5.11.19.jar / minecraft:item/magma_block.json,
+载具,Comet i4发动机,mts:belroftmotors.engine_comet_i4,物品贴图,assets/mts/models/item/belroftmotors.engine_comet_i4.json → 1.16.5-1.20.1-Belroft-Motors-Mk-17-5.jar / assets/belroftmotors/textures/item/engine_comet_i4.png,
+载具,垂死H8柴油发动机,mts:belroftmotors.engine_flatliner_h8,物品贴图,assets/mts/models/item/belroftmotors.engine_flatliner_h8.json → 1.16.5-1.20.1-Belroft-Motors-Mk-17-5.jar / assets/belroftmotors/textures/item/engine_flatliner_h8.png,
+载具,星云i6发动机,mts:belroftmotors.engine_nebula_i6,物品贴图,assets/mts/models/item/belroftmotors.engine_nebula_i6.json → 1.16.5-1.20.1-Belroft-Motors-Mk-17-5.jar / assets/belroftmotors/textures/item/engine_nebula_i6.png,
+载具,S421 LAND V12发动机,mts:belroftmotors.engine_s_421_land_v12,物品贴图,assets/mts/models/item/belroftmotors.engine_s_421_land_v12.json → 1.16.5-1.20.1-Belroft-Motors-Mk-17-5.jar / assets/belroftmotors/textures/item/engine_s_421_land_v12.png,
+载具,康木205柴油发动机,mts:mtsofficialcombatpack.engine_cum205,缺少原资源,5.11.22 / config/mts/craftingoverrides/mtsofficialcombatpack,内容包未附模型或贴图
+载具,SW-680柴油发动机,mts:mtsofficialcombatpack.engine_sw680,缺少原资源,5.11.22 / config/mts/craftingoverrides/mtsofficialcombatpack,内容包未附模型或贴图
+载具,瓦尔塔i6柴油发动机,mts:mtsofficialcombatpack.engine_varta,缺少原资源,5.11.22 / config/mts/craftingoverrides/mtsofficialcombatpack,内容包未附模型或贴图
+载具,VTA-903T柴油发动机,mts:mtsofficialcombatpack.engine_vta903,缺少原资源,5.11.22 / config/mts/craftingoverrides/mtsofficialcombatpack,内容包未附模型或贴图
+载具,YAMZ-238 V8 柴油发动机,mts:mtsofficialcombatpack.engine_yamz238,缺少原资源,5.11.22 / config/mts/craftingoverrides/mtsofficialcombatpack,内容包未附模型或贴图
+载具,Octo 车轮,mts:mtsofficialcombatpack.wheel_large_octo,缺少原资源,5.11.22 / config/mts/craftingoverrides/mtsofficialcombatpack,内容包未附模型或贴图
+载具,NATO 履带,mts:mtsofficialcombatpack.wheel_track_nato,缺少原资源,5.11.22 / config/mts/craftingoverrides/mtsofficialcombatpack,内容包未附模型或贴图
+载具,Crocodile OHV I4 Engine,mts:oamp.enginecroci4,物品模型渲染,OAmP-1.20.1-V4.jar / assets/mts/models/item/oamp.enginecroci4.json,
+载具,5D20,mts:qmp_d.5d30,原模型透明,assets/qmp_d/objmodels/parts/bmd_kustar.obj / assets/qmp_d/textures/parts/bmd_kustar.png,游戏内隐藏部件
+载具,7.62毫米同轴机枪,mts:qmp_d.7mmm60,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,7.62毫米同轴机枪,mts:qmp_d.7mmpkt,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,7.62毫米同轴机枪,mts:qmp_d.7mmpkt_cobra,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,7.62毫米同轴机枪,mts:qmp_d.7mmpkt_t72,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,7.62毫米同轴机枪,mts:qmp_d.7mmpktbm2,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,弹药架,mts:qmp_d.bmd2_ammo,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.bmd_smoke,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,弹药架,mts:qmp_d.bmdpropeler,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,30毫米  2A72,mts:qmp_d.bmp3_30mm,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,添加福特渡河设备,mts:qmp_d.broddvig,物品贴图,assets/mts/models/item/qmp_d.broddvig.json → qmp1.20.1_v0_0_4_5_beta_2_player_version.jar / assets/qmp_d/textures/item/parts/broddvig.png,
+载具,弹药架,mts:qmp_d.btr2_ammo,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,弹药架,mts:qmp_d.btr_ammo,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,弹药架,mts:qmp_d.cobra_ammo,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,CV90发动机,mts:qmp_d.cv90_eng,原模型透明,assets/qmp_d/objmodels/parts/bmd_kustar.obj / assets/qmp_d/textures/parts/bmd_kustar.png,游戏内隐藏部件
+载具,假车轮,mts:qmp_d.fake_wheel,原模型透明,assets/qmp_d/objmodels/parts/bmd_armor.obj / assets/qmp_d/textures/parts/bmd_armor.png,游戏内隐藏部件
+载具,MB 873Ka-501,mts:qmp_d.ka501,原模型透明,assets/qmp_d/objmodels/parts/bmd_kustar.obj / assets/qmp_d/textures/parts/bmd_kustar.png,游戏内隐藏部件
+载具,弹药架,mts:qmp_d.m60_ammo,配件模型渲染,assets/qmp_d/objmodels/parts/m60_ammo.obj / useVehicleTexture → assets/qmp_n/textures/vehicles/m60green.png,
+载具,迈斯福,mts:qmp_d.maxxforce,原模型透明,assets/qmp_d/objmodels/parts/maxxforce.obj / assets/qmp_d/textures/parts/bmd_armor.png,游戏内隐藏部件
+载具,9K135“短号”,mts:qmp_d.ptrk_kornet,原模型透明,assets/qmp_d/objmodels/parts/ptrk_kornet.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.smoke_bmp2,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.smoke_bred,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.smoke_cobra,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.smoke_cv90,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.smoke_hummv,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.smoke_leop,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.smoke_m60,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.smoke_tucha,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.smoke_tucha2,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,9K31 “箭-1”,mts:qmp_d.strela,原模型透明,assets/qmp_d/objmodels/parts/strela.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,弹药架,mts:qmp_d.tiger_ammo,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,Gaz-562,mts:qmp_d.tiger_engine,原模型透明,assets/qmp_d/objmodels/parts/bmd_armor.obj / assets/qmp_d/textures/parts/bmd_armor.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.tigr_smoke,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.tigr_smoke1,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米“图查”烟雾发射器,mts:qmp_d.tucha_bmp4,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.tucha_bt2,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.tucha_btr,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,40毫米烟雾发射器,mts:qmp_d.tucha_btra,原模型透明,assets/qmp_d/objmodels/parts/invisible.obj / assets/qmp_d/textures/parts/none.png,游戏内隐藏部件
+载具,Yamz 5362,mts:qmp_d.yamz5362,原模型透明,assets/qmp_d/objmodels/parts/yamz5362.obj / assets/qmp_d/textures/parts/bmd_armor.png,游戏内隐藏部件
+机器,渊邃铁矿石,undergarden:depthrock_iron_ore,方块模型渲染,undergarden.jar / undergarden:item/depthrock_iron_ore.json,

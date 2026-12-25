@@ -149,7 +149,7 @@
         title: TRACKS[index].title,
         artist: ARTIST,
         album: "亡者世界 DeceasedCraft",
-        artwork: [{ src: "./icons/icon-192.webp", sizes: "192x192", type: "image/png" }]
+        artwork: [{ src: "./icons/icon-192.png", sizes: "192x192", type: "image/png" }]
       });
     } catch (e) {}
   }
@@ -337,7 +337,7 @@
   }
 
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && open) togglePanel(false);
+    if (e.key === "Escape" && open) { e.preventDefault(); togglePanel(false); fab.focus({preventScroll:true}); }
   });
 
   renderList();

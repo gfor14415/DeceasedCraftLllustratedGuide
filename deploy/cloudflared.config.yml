@@ -1,0 +1,11 @@
+# /etc/cloudflared/config.yml（用 CLI 建隧道时才需要；Dashboard 建隧道则无需此文件）
+tunnel: wzsj-tokyo
+credentials-file: /etc/cloudflared/<TUNNEL_ID>.json
+
+ingress:
+  - hostname: wzsj.gor.dpdns.org
+    service: http://127.0.0.1:8787
+    originRequest:
+      connectTimeout: 10s
+      noTLSVerify: false
+  - service: http_status:404

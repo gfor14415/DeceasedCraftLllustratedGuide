@@ -11,8 +11,9 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const root = process.cwd();
-const src = readFileSync(join(root, "src/client/gunsmith.ts"), "utf8");
-const css = readFileSync(join(root, "public/css/app.css"), "utf8");
+/* 站点以 guide 为准（public/guide 覆盖 dist/client），所以断言读 guide 那一份 */
+const src = readFileSync(join(root, "public/guide/js/gunsmith.js"), "utf8");
+const css = readFileSync(join(root, "public/guide/css/app.css"), "utf8");
 
 const errors: string[] = [];
 let notes = 0;
@@ -58,17 +59,23 @@ check(src.includes("'<div class=\"gs-stat-value ' + cls + '\">'"), "当前值的
 check(src.includes("'<div class=\"gs-stat-delta ' + cls + '\">'"), "变化列的颜色来自 cls");
 
 /* ---------------- 图例文案 ---------------- */
-check(src.includes("绿条=配件改善"), "图例写明绿条＝配件改善");
-check(src.includes("红条=配件变差"), "图例写明红条＝配件变差");
+check(src.includes("绿=改善"), "图例写明绿＝改善");
+check(src.includes("红=变差"), "图例写明红＝变差");
 
 /* ---------------- CSS ---------------- */
 check(/\.gs-stat-bar \{[^}]*height: 4px/s.test(css), "数值条 4px（3px 时绿 / 红段看不清）");
 check(/\.gs-stat-bar \{[^}]*overflow: hidden/s.test(css), "条两端裁圆角");
 check(/\.gs-stat-bar i \{[^}]*position: absolute/s.test(css), "各段绝对定位并排");
 check(
-  /\.gs-stat-bar i \{[^}]*linear-gradient\(90deg, var\(--amber\), var\(--amber-2\)\)/s.test(css),
-  "底座段用主题主色",
+  /\.gs-stat-bar i \{[^}]*background: var\(--stat-fill\);/s.test(css),
+  "底座段用白灰 --stat-fill（实色，不再用渐变）",
 );
+check(
+  /html\[data-theme="light"\] \{[^}]*--stat-fill: #8d959b/s.test(css) &&
+    /:root, html\[data-theme="dark"\] \{[^}]*--stat-fill: #d2d6d3/s.test(css),
+  "白灰两套主题各有一档（浅色主题下不能沿用近白）",
+);
+check(!/\.gs-stat-bar i \{[^}]*linear-gradient/s.test(css), "底座段不再出现渐变（渐变在 4px 上读起来像脏色）");
 check(/\.gs-stat-bar i\.good \{ background: var\(--green\); \}/.test(css), "变化段绿色 = 改善");
 check(/\.gs-stat-bar i\.bad \{ background: var\(--red\); \}/.test(css), "变化段红色 = 变差");
 

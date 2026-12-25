@@ -1,0 +1,764 @@
+/* 图鉴内页沿用首页与基地的色板。将旧版强制样式的兼容规则集中到一层。 */
+@layer guide {
+  body:has(.guide-view), .guide-view {background:var(--paper)!important}
+  body:has(.guide-view)::before {display:none!important}
+  .guide-view {
+    --panel:var(--camp-card); --panel-2:var(--paper); --panel-3:var(--camp-soft);
+    --text:var(--camp-text); --muted:var(--camp-note); --dim:var(--camp-note);
+    --line:var(--camp-border); --line-strong:var(--camp-green); --amber:var(--camp-green); --amber-2:var(--camp-green);
+    color:var(--camp-text)!important; width:min(100%,1344px)!important;
+    margin-inline:auto!important; padding:24px clamp(16px,3.6vw,48px) 56px!important;
+  }
+  .guide-view .section {padding-inline:0!important;margin-top:24px!important}
+  .guide-view .section-head {border:0!important;padding:0!important;margin:0 0 14px!important;gap:10px;flex-wrap:wrap}
+  .guide-view :is(.btn,.badge,.stat-box,.row-card,.row-title,.row-sub,.text-block,.page-btn,.bonus-row,.section-note,.recipe-card,.chip,.searchbar input,.searchbar input::placeholder,.tiny,.tag,.callout,.row-right .big,.row-right .cap,.rc-name,.rc-num b,.rc-num span) {font-family:var(--face)!important}
+  .guide-view .section-title {font-size:21px!important;line-height:1.45!important;color:var(--camp-text)!important}
+  .guide-view :is(.section-note,.row-sub,.dim,.tiny,.mat-id,.piece-id,.recipe-note,.base-tip,.star-line,.star-note) {font-size:14px!important;color:var(--camp-note)!important;line-height:1.6!important;overflow-wrap:anywhere;white-space:normal!important}
+  .guide-view :is(.row-title,.mat-name,.piece-name,.recipe-title,.text-block,.story-text) {color:var(--camp-text)!important;font-size:16px!important;line-height:1.6!important;text-shadow:none!important;white-space:normal;overflow-wrap:anywhere}
+  .guide-view :is(.mat-id,.piece-id) {font-size:12px!important}
+  .guide-view :is(.row-card,.gs-gun-card,.piece-row,.recipe-card,.guide-note,.card,.source-card,.stat-box,.detail-hero,.log-item,.kv,.searchbar,.gs-search,.bonus-row,.table-wrap,.menu-item) {
+    background:var(--camp-card)!important;border:1px solid var(--camp-border)!important;border-radius:12px!important;box-shadow:none!important;color:var(--camp-text)!important;min-width:0;
+  }
+  .guide-view :is(.guide-note,.callout,.text-block,.story-text,.base-tip) {font-size:15px!important;line-height:1.8!important;overflow-wrap:anywhere}
+  .guide-view .guide-note {padding:14px 16px!important;color:var(--camp-note)!important}
+  .guide-view .guide-note>svg {color:var(--camp-green)!important;flex:none}
+  .guide-view :is(.stat-box,.mat-row,.piece-row,.kit-card,.row-card) {margin:0!important}
+  .guide-view :is(.row-card,.piece-row) {padding:15px!important;gap:12px!important}
+  .guide-view .list {gap:10px!important;border:none!important;background:none!important;box-shadow:none!important;overflow:visible!important}
+  .guide-view :is(.searchbar,.gs-search) {min-height:46px!important;gap:10px!important;color:var(--camp-note)!important;padding:0 14px!important;border-radius:10px!important}
+  .guide-view :is(.searchbar,.gs-search) input {min-width:0!important;font-size:16px!important;background:none!important;color:var(--camp-text)!important}
+  .guide-view input::placeholder {color:var(--camp-note)!important;opacity:.9}
+  .guide-view :is(.chip,.page-btn,.btn,.gs-open-btn) {font-size:14px!important;line-height:1.4!important;letter-spacing:0!important;border-radius:9px!important;min-height:40px!important;padding:8px 14px!important}
+  .guide-view :is(.btn.ghost,.chip:not(.active),.page-btn) {background:var(--camp-card)!important;border:1px solid var(--camp-border)!important;color:var(--camp-text)!important}
+  .guide-view :is(.chip.active,.gs-open-btn,.btn:not(.ghost,.danger)) {background:var(--camp-soft)!important;color:var(--camp-green)!important;border:1px solid var(--camp-green)!important}
+  .guide-view .badge {border-radius:6px!important;padding:4px 8px!important;font-size:12px!important;line-height:1.4!important;flex:none}
+  .guide-view :is(.badge:not([class*=" "]),.badge.custom,.recipe-station,.bonus-tag,.piece-row .badge) {border:none!important;background:var(--camp-soft)!important;color:var(--camp-green)!important}
+  .guide-view :is(.detail-hero,.item-hero) {border-radius:17px!important;padding:clamp(22px,3vw,40px)!important}
+  .guide-view .detail-hero.has-bg {
+    background:linear-gradient(90deg,#07150ff5,#07170f91 57%,#08150e30),linear-gradient(0deg,#08130f9c,transparent),var(--banner) 55% 50%/cover #14271c!important;
+    border-color:#ffffff18!important;min-height:180px;
+  }
+  .guide-view :is(.detail-hero,.item-hero) h1 {font-size:clamp(28px,3vw,40px)!important;margin:0!important;line-height:1.25!important;text-shadow:none!important}
+  .guide-view .has-bg :is(h1,.hero-desc) {color:white!important;text-shadow:none!important}
+  .guide-view .detail-hero .hero-desc {font-size:15px!important;max-width:760px;line-height:1.65!important}
+  .guide-view .detail-hero.has-bg .badge {color:#e2f2db!important;background:#10251ecc!important;border:1px solid #ffffff38!important}
+  .guide-view .detail-hero .meta {gap:7px!important;margin-top:14px!important}
+  .guide-view :is(.guide-hero,.monster-hero,.poster-side,.region-card,.region-building-card,.vehicle-card,.tech-card,.melee-item,.callout) {border-radius:13px!important}
+  .guide-view .detail-hero+.guide-hero {margin-top:16px!important}
+  .guide-view :is(.stat-grid,.stat-box) {gap:10px!important}
+  .guide-view .stat-grid {display:grid!important;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))!important;margin:16px 0!important}
+  .guide-view .stat-box {display:flex!important;flex-direction:column;justify-content:center;padding:16px!important;gap:6px!important}
+  .guide-view :is(.stat-box b,.detail-stats b) {font:750 23px/1.2 var(--face)!important;color:var(--camp-green)!important;font-variant-numeric:tabular-nums!important}
+  .guide-view :is(.stat-box span,.detail-stats span) {font:500 14px/1.4 var(--face)!important;color:var(--camp-note)!important}
+  .guide-view .stat-box b {overflow-wrap:anywhere}
+  .record-guns .stat-box:last-child b,.record-npcs .stat-box:nth-child(3) b {font-size:16px!important;line-height:1.4!important}
+  .guide-view .recipe-card {padding:18px!important}
+  .guide-view .mat-row {padding:9px 0!important;border-color:var(--camp-border)!important}
+  .guide-view :is(.mat-count,.row-right .big,.stat-chip) {color:var(--camp-green)!important}
+  .guide-view :is(.mat-row,.piece-row) .save-star {width:40px!important;height:40px!important}
+  .guide-view .chip-row {flex-wrap:wrap!important;overflow:visible!important}
+  .guide-view .chip-row .chip {max-width:100%;white-space:normal!important;overflow-wrap:anywhere}
+  .guide-view .fab {display:none!important} /* 顶栏保留新增按钮，避免悬浮按钮挡住列表。 */
+  @media (hover:hover) and (pointer:fine) {
+    .guide-view :is(.row-card,.page-btn,.chip,.btn,.gs-open-btn,.gs-gun-card,.source-card):hover {background:var(--camp-soft)!important;border-color:var(--camp-green)!important;color:var(--camp-green)!important}
+  }
+  @media(max-width:900px) {
+    .guide-view {padding-top:14px!important;padding-bottom:calc(32px + env(safe-area-inset-bottom))!important}
+    .guide-view .section {margin-top:18px!important}
+    .guide-view .stat-grid {grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+    .guide-view .stat-grid:has(>:last-child:is(:nth-child(2),:nth-child(4))) {grid-template-columns:repeat(2,minmax(0,1fr))!important}
+    .guide-view .stat-grid:has(>:nth-child(5):last-child)>:last-child {grid-column:span 2}
+    .guide-view .stat-box {padding:13px!important}
+    .guide-view .stat-box b {font-size:20px!important}
+    .guide-view .stat-box span {font-size:13px!important}
+  }
+  @media(max-width:650px) {
+    .guide-view {padding-inline:14px!important}
+    .guide-view :is(.detail-hero,.item-hero) {padding:20px 17px!important;border-radius:14px!important;min-height:0}
+    .guide-view :is(.detail-hero,.item-hero) h1 {font-size:25px!important}
+    .guide-view .detail-hero.has-bg {background:linear-gradient(90deg,#07150fe3,#07170f56),linear-gradient(0deg,#08130fb8,transparent),var(--banner) center/cover #14271c!important}
+    .guide-view .detail-hero .hero-desc {font-size:14px!important}
+    .guide-view .detail-hero .meta {margin-top:10px!important}
+    .guide-view .section-title {font-size:19px!important}
+    .guide-view .section-head {gap:6px!important;margin-bottom:10px!important}
+    .guide-view :is(.row-card,.piece-row,.recipe-card,.guide-note) {padding:12px!important;gap:8px!important}
+    .guide-view :is(.row-sub,.dim,.tiny,.section-note,.guide-note,.star-line,.star-note) {font-size:13px!important}
+    .guide-view :is(.row-title,.mat-name,.piece-name,.recipe-title) {font-size:15px!important}
+    .guide-view :is(.mat-id,.piece-id) {font-size:12px!important}
+    .guide-view .stat-box {padding:11px 9px!important;gap:5px!important}
+    .guide-view .stat-box b {font-size:18px!important}
+    .record-guns .stat-box:last-child b,.record-npcs .stat-box:nth-child(3) b {font-size:14px!important}
+    .guide-view .stat-box span {font-size:12px!important}
+    .guide-view .chip {padding:8px 11px!important}
+    .guide-view .save-inline .row-right:has(>.badge:only-child) .badge {font-size:11px!important;max-width:76px}
+    .guide-view .data-table {font-size:13px!important}
+    .guide-view .data-table :is(td,th):first-child {position:sticky;left:0;z-index:2;background:var(--camp-card)!important;box-shadow:1px 0 var(--camp-border)}
+  }
+}
+
+
+@layer guide {
+  .guide-view .save-inline > :is(.row-card,.gs-gun-card,.source-card) {padding-right:52px!important}
+  .guide-view :is(.field-front,.field-tools,.zone-open,.kit-card,.kit-pager,.kit-tabs,.record-nav,.record-tags,.kit-mode) :is(h1,h2,p,button,input,select),
+  .guide-view .zone-open {font-family:var(--face)!important;letter-spacing:normal!important;margin:0!important}
+  .guide-view .field-front h1 {font-size:clamp(34px,3.8vw,50px)!important;line-height:1.24;color:white!important;margin:14px 0 10px!important}
+  .guide-view .field-tools h2 {font-size:23px!important;color:var(--camp-text)!important}
+  .guide-view .outpost {width:100%!important;padding-top:0!important}
+  .guide-view .outpost .base-hero {border-radius:18px!important}
+}
+.guide-view .field-tools h2,.guide-view .section-title {display:flex;align-items:center;gap:10px;min-width:0;font-weight:750}
+.guide-view .field-tools h2::before,.guide-view .section-title::before {content:"";width:4px;height:19px;background:var(--camp-green);border-radius:3px;flex:none}
+.guide-view .field-tools h2 small {font-size:14px;color:var(--camp-note);font-weight:500;white-space:nowrap;font-variant-numeric:tabular-nums}
+.guide-cover {padding:clamp(28px,3.4vw,46px);min-height:clamp(238px,21vw,300px);gap:24px}
+.guide-cover .field-front {min-width:0;overflow-wrap:anywhere}
+.guide-cover .field-label {color:#bced99}
+.guide-cover .field-stats {color:white}
+.guide-cover .field-actions {margin-top:20px;flex-wrap:wrap}
+.guide-cover .field-actions button:first-child {background:#abe97c;color:#12220e;border-color:transparent}
+.guide-cover .field-actions button {height:43px;padding-inline:16px;font-size:14px}
+.guide-view .hub-zones {grid-template-columns:repeat(3,minmax(0,1fr))}
+.hub-zones:has(>:only-child),.hub-zones:has(>:nth-child(2):last-child) {grid-template-columns:repeat(2,minmax(0,1fr))}
+.hub-zones .zone-open {min-height:clamp(225px,18vw,264px);gap:1px}
+.hub-zones .zone-open strong {color:white;font-size:25px}
+.hub-zones .zone-badge {padding:9px;top:14px;left:16px;border-radius:9px}
+.hub-zones .zone-foot {font-size:14px;color:#e4ece6}
+.hub-zones .zone-desc {margin-bottom:12px}
+.guide-view .row-main {min-width:0}
+.guide-view .row-title {white-space:normal;overflow-wrap:anywhere}
+.guide-view .row-right {flex:none}
+.guide-view .page-bar {max-width:100%;flex-wrap:wrap}
+.guide-view .searchbar input {flex:1;width:0}
+.guide-view .data-table :is(td,th) {font-size:14px;padding:12px 10px;line-height:1.5}
+.guide-view .data-table th {color:var(--camp-green);background:var(--camp-soft)}
+.guide-view .data-table td {max-width:250px;overflow-wrap:anywhere}
+.guide-view .table-wrap {overscroll-behavior-inline:contain}
+.guide-view .text-block,.guide-view .story-text,.guide-view .kv {background:var(--camp-card);padding:18px 22px;border:1px solid var(--camp-border);border-radius:12px}
+.guide-view .text-block,.guide-view .story-text {white-space:pre-wrap}
+.guide-view :is(.text-block,.callout) .text-block {background:none;padding:0;border:none}
+.guide-view .outpost .base-hero {padding:clamp(26px,3.4vw,46px)}
+.guide-view .field-query input {color:var(--camp-text)}
+/* 装备目录 */
+.library {--kit-tone:#95c7f2;--kit-light:#638bb0}
+.library-armor {--kit-tone:#adeb86;--kit-light:#669155}
+.library-ammo {--kit-tone:#ffd087;--kit-light:#b77f38}
+.library .guide-cover {min-height:210px;padding-block:30px}
+.library-guns .field-bg {width:57%;left:auto;object-position:center 77%}
+.library-guns .guide-cover::before {background:linear-gradient(90deg,#081a12 10%,#0a1914 43%,#0a191477 60%,transparent 90%),linear-gradient(0deg,#04120a87,transparent 65%)}
+.library-armor .field-bg,.library-ammo .field-bg {width:73%;left:auto;object-position:center 52%}
+.library-armor .guide-cover::before,.library-ammo .guide-cover::before {background:linear-gradient(90deg,#081a12 12%,#0a1914 28%,#0a1914bb 46%,transparent 90%),linear-gradient(0deg,#04120a87,transparent 65%)}
+.kit-catalog .field-tools {display:flex;gap:14px;margin:24px 0 14px}
+.kit-catalog .field-query {margin-left:auto}
+.kit-mode,.kit-tabs,.kit-pager,.record-nav {display:flex;align-items:center;gap:8px}
+.kit-mode {gap:3px;background:var(--camp-card);border:1px solid var(--camp-border);border-radius:10px;padding:3px}
+.kit-mode button,.kit-tabs button,.kit-pager :is(button,select),.record-nav button {
+  display:inline-flex;align-items:center;gap:7px;justify-content:center;border-radius:9px;min-height:40px;font-size:14px;line-height:1.45;
+  border:1px solid var(--camp-border);background:var(--camp-card);color:var(--camp-text);padding:0 13px;white-space:nowrap;cursor:pointer;
+}
+.kit-mode button {background:none;border:0;width:40px;min-height:38px;color:var(--camp-note);border-radius:7px;padding:0}
+.kit-tabs {position:relative;flex-wrap:wrap;margin-bottom:18px}
+.kit-tabs button small {font-size:12px;color:var(--camp-note);font-variant-numeric:tabular-nums}
+:is(.kit-tabs,.kit-mode) [aria-pressed=true] {background:var(--camp-soft);color:var(--camp-green);border-color:var(--camp-green);font-weight:700}
+.kit-pager {justify-content:center;gap:12px;margin-top:24px}
+.kit-pager select {font-size:16px}
+.kit-grid {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.kit-card {position:relative;min-width:0}
+.kit-open {position:relative;width:100%;height:100%;padding:0;display:flex;align-items:stretch;flex-direction:column;text-align:left;overflow:hidden;background:var(--camp-card);border:1px solid var(--camp-border);border-radius:15px;color:var(--camp-text)}
+.kit-art,.record-art {
+  display:grid;place-items:center;height:144px;
+  background:radial-gradient(ellipse at center,color-mix(in srgb,var(--kit-light) 44%,transparent),transparent 78%),
+    linear-gradient(#c7edd409 1px,transparent 1px) center/22px 22px,
+    linear-gradient(90deg,#c7edd409 1px,transparent 1px) center/22px 22px,#101b19;
+}
+.kit-art>img,.record-art>img {display:block;image-rendering:pixelated;width:80%;height:114px;object-fit:contain}
+.kit-art>:is(img,.item-ico),.record-art>:is(img,.item-ico,.guide-thumb) {transition:scale .22s ease;filter:drop-shadow(0 6px 5px #0006);border:none;background-color:transparent}
+.library-ammo .kit-art img {height:84px}
+.kit-card .kit-tag,.kit-card>.save-star {position:absolute;top:10px;left:11px;background:#091511da;border-radius:7px;font-size:12px;font-weight:650;line-height:1.5;padding:5px 9px;color:var(--kit-tone)}
+.kit-card>.save-star {left:auto;right:7px;top:7px;height:39px;width:39px;background:#08110da8;color:#e1ebe5!important;border:1px solid #fff2}
+.kit-card>.save-star.on {color:#ffca65!important}
+.kit-text {display:flex;flex:1;flex-direction:column;padding:15px 17px;gap:5px;min-width:0;overflow-wrap:anywhere}
+.kit-text strong {font-size:18px;line-height:1.4}
+.kit-text>span {font-size:14px;line-height:1.55;color:var(--camp-note);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.kit-facts {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 17px;padding:13px 0;border-top:1px solid var(--camp-border)}
+.kit-facts>span {display:grid;gap:3px;align-content:center;position:relative;justify-items:center;color:var(--camp-note);font-size:12px;line-height:1.45}
+.kit-facts>span+span:before {content:"";height:62%;top:19%;left:0;width:1px;position:absolute;background:var(--camp-border)}
+.kit-facts b {font:700 17px/1.25 var(--face);color:var(--camp-text);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.compact .kit-grid {grid-template-columns:1fr;gap:9px}
+.compact .kit-open {display:grid;align-items:center;grid-template-columns:90px 116px 1fr minmax(240px,30%);gap:12px;padding:10px 55px 10px 11px}
+.compact .kit-art {height:72px;border-radius:9px}
+.compact .kit-art>img {height:62px}
+.compact .kit-tag {position:static;justify-self:center;color:var(--camp-green);background:var(--camp-soft)}
+.compact .kit-text {padding:0}
+.compact .kit-facts {border-top:0;margin:0;padding:0}
+.compact .kit-card>.save-star {top:50%;transform:translateY(-50%);background:none;color:var(--camp-note)!important;border:none}
+.compact .kit-card>.save-star.on {color:var(--camp-star)!important}
+.kit-pager button:disabled,.record-nav button:disabled {opacity:.48;cursor:default}
+@media(hover:hover) and (pointer:fine){
+  :is(.kit-open,.kit-tabs button,.kit-mode button,.record-nav button,.kit-pager button):not(:disabled):hover {border-color:var(--camp-green);background:var(--camp-soft)}
+  .kit-open:hover .kit-art>* {scale:1.06}
+  .kit-card .save-star:hover {color:#ffca65!important;background:#372d1b}
+}
+
+
+/* 条目封面和材料清单 */
+.record .guide-cover {display:grid;grid-template-columns:minmax(0,1fr) minmax(225px,31%);gap:26px;align-items:center;min-height:238px;padding-block:28px}
+.record .guide-cover:before {background:linear-gradient(90deg,#06140ff5,#06140fc9 48%,#06140f63),linear-gradient(0deg,#05180daa,transparent)}
+.record-tags {display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0}
+.record-tags span {padding:5px 10px;color:#def4cf;background:#10241ed1;border:1px solid #ffffff38;border-radius:7px;font-size:13px;line-height:1.4}
+.record-tags span:first-child {background:#c0f699;color:#152c0d;font-weight:700}
+.record .field-front>p {margin-top:12px;max-width:670px;font-size:15px;line-height:1.7}
+.record-art,.record-photo {--kit-light:#91ab88;width:100%;height:178px;padding:0;overflow:hidden;border-radius:14px;border:1px solid #ffffff32;background-color:#0c1715dc}
+.record-art>img {height:142px}
+.record-photo img {display:block;width:100%;height:100%;object-fit:contain;background:#0b1512dc}
+.record-art>.guide-thumb {background-size:contain}
+.record-vehicles .record-art .guide-thumb {width:95%!important;height:95%!important}
+.record-nav {justify-content:space-between;margin:16px 0;gap:4px}
+.record-nav button:nth-child(2) {border-color:transparent;background:none;color:var(--camp-green);font-weight:650}
+.record-nav span {color:var(--camp-note);font-size:13px;font-weight:400}
+.record .section.gun-links {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,345px),1fr));gap:12px;align-items:stretch}
+.record .gs-open-btn {margin:0;justify-content:center;gap:10px}
+.record .gs-open-btn span {flex:none}
+.record .bonus-row {margin:8px 0;padding:14px;line-height:1.65;font-size:15px}
+.record .bonus-tag {padding:4px 8px;border-radius:6px;font-size:13px;white-space:nowrap}
+.record .stat-chip {font-size:14px}
+.record .star-rating {color:var(--camp-star)}
+.record .piece-stats {display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.record .recipe-mats,.record .list,.piece-recipes {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;column-gap:24px}
+.piece-recipes {gap:14px;align-items:start}
+.record .piece-recipes .recipe-mats {grid-template-columns:1fr}
+.record .mat-row {border-bottom:none;border-top:1px solid var(--camp-border);min-width:0}
+.record .recipe-head {margin-bottom:12px}
+.record .recipe-head>.recipe-title {overflow-wrap:anywhere}
+.record .list,.record .recipe-card,.record .piece-row {min-width:0}
+@media(max-width:1080px) {
+  .kit-grid {grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+}
+@media(max-width:900px) {
+  .record .list,.piece-recipes,.record .recipe-mats {grid-template-columns:1fr}
+  .guide-view .hub-zones {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .record .guide-cover {grid-template-columns:minmax(0,1fr) minmax(174px,30%);padding:24px;gap:15px}
+  .kit-tabs {flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:4px 0 6px;overscroll-behavior-inline:contain;margin-bottom:10px}
+  .kit-tabs::-webkit-scrollbar {display:none}
+  .kit-tabs button {flex:none;padding:0 12px;min-height:42px}
+  .compact .kit-open {grid-template-columns:80px minmax(0,1fr) minmax(210px,32%)}
+  .compact .kit-tag {display:none}
+  .kit-text {padding:13px}
+  .kit-facts {margin:0 13px}
+  .kit-catalog .field-tools {gap:10px}
+}
+@media(max-width:740px) {
+  .kit-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kit-catalog .field-tools {display:grid;grid-template-columns:1fr auto;gap:10px;margin:15px 0 6px}
+  .kit-catalog .field-query {width:100%;grid-column:1/-1;grid-row:2}
+  .kit-mode {padding:2px;gap:1px}
+  .kit-mode button {width:41px;min-height:36px}
+  .record .section.gun-links {grid-template-columns:1fr}
+}
+@media(max-width:650px) {
+  @layer guide {
+    .guide-view .field-front h1 {font-size:30px!important;margin:10px 0 8px!important}
+    .guide-view .field-tools h2 {font-size:20px!important}
+    .record .field-front h1 {font-size:clamp(21px,6vw,27px)!important;line-height:1.4!important;margin-bottom:0!important}
+    .guide-view .outpost .base-hero {padding:22px 17px!important;border-radius:14px!important}
+    .record .gun-links .row-right {display:none}
+    .record .section.gun-links {margin-top:12px!important}
+    .record .stat-grid {margin:11px 0!important}
+    .record .gs-open-btn {min-height:45px!important}
+  }
+  .guide-cover {padding:20px 18px;gap:19px;min-height:0}
+  .guide-cover .field-stats {grid-template-columns:repeat(4,minmax(0,1fr));padding-top:15px}
+  .guide-cover .field-stats:has(>:nth-child(2):last-child) {grid-template-columns:1fr 1fr}
+  .guide-cover .field-stats>div {padding-inline:0}
+  .guide-cover .field-stats b {font-size:20px}
+  .guide-cover .field-front>p {font-size:14px;margin:0}
+  .guide-view .hub-zones {gap:10px}
+  .hub-zones .zone-open {min-height:clamp(190px,49vw,230px);padding:12px}
+  .hub-zones .zone-open strong {font-size:20px}
+  .hub-zones .zone-badge {padding:7px;top:10px;left:10px}
+  .hub-zones .zone-desc {min-height:3em;font-size:12px;line-height:1.5;margin-bottom:9px}
+  .hub-zones .zone-foot {font-size:13px}
+  .guide-view .field-tools h2:before,.guide-view .section-title:before {height:17px}
+  .guide-view .field-tools,.guide-view .section-head {min-width:0}
+  .guide-view .stat-chip {font-size:13px}
+  .guide-view .text-block,.guide-view .story-text,.guide-view .kv {padding:14px}
+  .library .guide-cover {min-height:0;padding:18px}
+  .library-guns .field-bg {width:72%;object-position:center 83%}
+  .library-guns .guide-cover::before {background:linear-gradient(90deg,#081a12 12%,#0a1914 28%,#0a1914bb 46%,transparent 90%),linear-gradient(0deg,#04120a87,transparent 65%)}
+  .library .field-actions {margin-top:14px;gap:9px}
+  .library .field-actions button {font-size:14px;flex:none;min-width:0;padding-inline:13px;height:42px}
+  .library-ammo .field-bg,.library-armor .field-bg {width:90%;object-position:60% 50%}
+  .library-ammo .guide-cover:before,.library-armor .guide-cover:before {background:linear-gradient(90deg,#081912 10%,#08191296 52%,transparent 95%),linear-gradient(0deg,#081811a3,transparent)}
+  .kit-grid {gap:10px}
+  .kit-art {height:122px;padding-top:25px}
+  .kit-art>img {height:87px}
+  .library-ammo .kit-art>img {height:66px}
+  .kit-card .kit-tag {top:7px;left:7px;max-width:calc(100% - 50px);font-size:11px;line-height:1.3;padding:5px 6px}
+  .kit-card>.save-star {width:40px;height:40px;top:2px;right:2px;border:none;background:#0b151241}
+  .kit-card>.save-star svg {width:18px;height:18px}
+  .kit-open {border-radius:12px}
+  .kit-text {padding:11px;gap:4px}
+  .kit-text strong {font-size:16px}
+  .kit-text>span {font-size:12px;line-height:1.5}
+  .kit-facts {margin-inline:8px;padding:10px 0}
+  .kit-facts>span {font-size:11px}
+  .kit-facts b {font-size:15px}
+  .compact .kit-open {grid-template-columns:72px minmax(0,1fr);gap:6px 12px;padding:11px 46px 11px 10px}
+  .compact .kit-art {grid-row:span 2;height:74px;padding-top:0}
+  .compact .kit-art img {height:60px}
+  .compact .kit-text>span {-webkit-line-clamp:1}
+  .compact .kit-facts {grid-template-columns:repeat(3,auto);gap:9px;justify-content:start}
+  .compact .kit-facts>span {display:flex;align-items:center;flex-direction:row-reverse;gap:4px}
+  .compact .kit-facts b {font-size:13px;color:var(--camp-green)}
+  .compact .kit-facts>span+span:before {display:none}
+  .record .guide-cover {min-height:0;padding:18px 15px;grid-template-columns:minmax(0,1fr) 29%;gap:8px;align-items:start}
+  .record .field-front {display:contents}
+  .record .field-label,.record .field-front h1,.record .record-tags {grid-column:1;align-self:center}
+  .record .field-label {font-size:10px;letter-spacing:.4px;gap:6px;height:auto}
+  .record-art,.record-photo {grid-column:2;grid-row:1/4;align-self:center;height:auto;aspect-ratio:1;border-radius:10px}
+  .record-art>img {height:auto;max-height:90%;max-width:100%;width:92%}
+  .record-art .guide-thumb {width:100%!important;height:100%!important}
+  .record-tags {margin:0;gap:5px}
+  .record-tags span {font-size:12px;padding:4px 7px}
+  .record .field-front>p {grid-column:1/-1;margin-top:3px;font-size:14px}
+  .record-nav {margin:11px 0;gap:2px}
+  .record-nav button {font-size:13px;gap:4px;min-height:42px;padding:0 9px}
+  .record-nav span {font-size:12px}
+  .record .star-line {gap:6px 8px}
+  .record .bonus-row {padding:11px;font-size:14px}
+  .record .piece-stats {gap:6px}
+  .record .piece-row,.record .recipe-card {overflow-wrap:anywhere}
+  .record .gs-open-btn span {flex:initial}
+}
+@media(max-width:370px) {
+  .kit-grid {gap:8px}
+  .kit-text {padding:10px}
+  .kit-text strong {font-size:15px}
+  .kit-facts b {font-size:14px}
+  .kit-card .kit-tag {font-size:10px;padding-inline:4px}
+  .compact .kit-open {grid-template-columns:59px minmax(0,1fr);gap:5px 8px;padding-left:8px;padding-right:41px}
+  .compact .kit-art {height:62px}
+  .compact .kit-art>.item-ico {transform:scale(.78)}
+  .compact .kit-facts {gap:7px}
+  .compact .kit-facts>span {display:grid;justify-items:start;gap:0}
+  .record-nav button {padding:0 6px;gap:2px}
+  .record-nav button:nth-child(2) svg {display:none}
+  .record .field-label {font-size:9px}
+  .hub-zones .zone-open {padding:9px}
+  .hub-zones .zone-open strong {font-size:18px}
+  .library .field-actions button {font-size:13px;padding-inline:10px}
+}
+
+
+/* 通用详情、分区与数据工具 */
+.kit-expand {display:none}
+.record-art,.kit-art {grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);color:#c7eab8}
+.kit-art>.item-ico {image-rendering:pixelated}
+.guide-view .item-usage {margin-top:14px}
+.guide-view .item-hero {align-items:center}
+.guide-view .detail-stats {background:transparent;max-width:590px;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-radius:0;border-top:1px solid #fff4;padding-top:17px;margin-top:20px}
+.guide-view .detail-stats>div {background:none;padding:0;display:grid;gap:4px;grid-column:auto}
+.guide-view .detail-stats>div+div {border-left:1px solid #fff4;padding-left:clamp(12px,2.5vw,32px)}
+.guide-view .climate-hero .meta {align-items:center}
+.guide-view .poster-side {background:var(--camp-card)}
+.guide-view .region-card .rc-meta {align-items:center;gap:8px;margin:12px 0}
+.guide-view .region-card .rc-nums {gap:20px;padding-top:12px;border-top:1px solid #fff4}
+.guide-view .monster-hero {margin-top:16px}
+.guide-view .monster-vitals {background:var(--camp-card);max-width:720px;border-color:var(--camp-border)}
+.guide-view .monster-card-stats {font-family:var(--face)}
+.guide-view .difficulty-card {background:var(--camp-card);padding:18px}
+.guide-view .difficulty-sum,.guide-view .difficulty-block,.guide-view .difficulty-warning {font-size:14px;line-height:1.75}
+.guide-view .difficulty-command {overflow-wrap:anywhere}
+.guide-view :is(.vehicle-cat,.melee-jump-card,.pair-row,.compare-row) {border-radius:12px}
+.guide-view .melee-jump-card b {font:700 16px/1.4 var(--face)}
+.guide-view .melee-jump-card span {font-size:13px}
+.guide-view .gun-name-cell {display:flex;align-items:center;gap:3px}
+.guide-view .gun-name-cell button:not(.save-star) {font:600 14px/1.5 var(--face);padding:0;border:none;background:none;color:var(--camp-text);text-align:left;overflow-wrap:anywhere}
+.guide-view .data-table td b {color:var(--camp-green)}
+.guide-view .data-table :is(th,td) {vertical-align:middle}
+.guide-view .gs-head {color:white;border:none;box-shadow:none;background:linear-gradient(90deg,#06140ffd,#06140fa1),url(../images/guides/bg_guns.webp) center/cover;border-radius:16px;padding:24px;gap:20px}
+.guide-view .gs-head-icon {width:140px;height:125px;background:#16241faa;border-color:#ffffff42}
+.guide-view .gs-head-body {min-width:0;padding-right:58px}
+.guide-view .gs-head h1 {color:white;font-size:clamp(22px,2.4vw,32px);line-height:1.4}
+.guide-view .gs-head :is(.gs-kicker,.gs-head-ammo) {color:#c8f8aa;font-size:14px}
+.guide-view .gs-chiprow {flex-wrap:wrap;overflow:visible}
+.guide-view .gs-gun-name {font-size:16px}
+.guide-view :is(.gs-gun-meta,.gs-gun-stats,.gs-slot-head,.gs-slot-mods,.gs-note,.gs-sub,.gs-preset-name,.gs-preset-desc,.gs-record-hint) {font-size:13px;line-height:1.6}
+.guide-view .gs-head .gs-badge {background:#14291fdf;border-color:#fff4;color:#eef6ec;font-size:12px}
+.guide-view .gs-switch {background:#abe97c;color:#12220e;min-height:40px;padding:0 14px;font-size:14px;border:0;top:14px;right:14px}
+.guide-view :is(.gs-btn,.gs-preset-btn,.gs-record-btn) {font-size:14px;padding-inline:12px;min-height:41px}
+.guide-view .gs-btn.primary {background:var(--camp-soft);border-color:var(--camp-green);color:var(--camp-green)}
+.guide-view .gs-slot-name,.guide-view .gs-slot-empty {font-size:14px}
+.guide-view .gs-slot-head {font-weight:600}
+@layer guide {
+  .record .field-front p {margin-top:10px!important}
+  .guide-view .section:has(>.searchbar)+.section:has(>.chip-row) {margin-top:12px!important}
+  .guide-view .section.callout {padding:16px!important}
+  .guide-view :is(.guide-hero-note,.monster-hero-note) {color:white!important;background:#08120dea!important;font-size:12px!important;border:none!important}
+  .guide-view .has-bg :is(.detail-stats b,.id,.tiny,.item-variant-title) {color:#fff!important}
+  .guide-view .has-bg .detail-stats span {color:#d4e4da!important}
+  .guide-view .has-bg .tiny {margin-top:8px}
+  .guide-view .monster-vitals {background:var(--camp-card)!important}
+  .guide-view .monster-vital .mv-label {color:var(--camp-note)!important}
+  .guide-view .tier-dots {margin:0!important;gap:5px!important}
+  .guide-view .tier-dot {width:35px!important;height:27px!important;border-radius:6px!important;font:700 13px/1 var(--face)!important;opacity:1!important}
+  .guide-view :is(.region-card,.has-bg,.poster-slide) .tier-dot:not(.on) {border-color:#ffffff40!important;color:#cddad3!important;background:#0a1711bc!important}
+  .guide-view .tier-dot.on {color:#05160b!important;border-color:transparent!important;background:#8ad9a4!important}
+  .guide-view .tier-dot.on[data-tier="T2"] {background:#92ccf4!important}
+  .guide-view .tier-dot.on[data-tier="T3"] {background:#dcbbfb!important}
+  .guide-view .tier-dot.on[data-tier="T4"] {background:#f29d7b!important}
+  .guide-view .region-card .badge {background:#081810de!important}
+  .guide-view .region-card {min-height:clamp(246px,24vw,340px)!important;display:flex!important;flex-direction:column;justify-content:end!important;align-items:stretch!important;text-align:left;padding:22px!important}
+  .guide-view .region-card::after {background:linear-gradient(0deg,#060f0dfc,#08130ec7 36%,#0a120e13 100%)!important}
+  .guide-view .rc-name {font-size:24px!important}
+  .guide-view .rc-num b {font-size:21px!important}
+  .guide-view .rc-num span {font-size:13px!important;color:#d5e1dc!important}
+  .guide-view :is(.monster-handbook-btn,.melee-compare-btn) {color:var(--camp-green)!important;background:var(--camp-soft)!important;box-shadow:none!important}
+  .guide-view .monster-card-stats,.guide-view .monster-card-stats .stat-chips {gap:10px!important;flex-wrap:wrap}
+  .guide-view .monster-card-stats .stat-chip {font:700 17px/1.3 var(--face)!important;gap:4px!important;color:var(--camp-text)!important}
+  .guide-view .monster-card-stats .stat-ico {width:18px!important;height:18px!important}
+  .guide-view .monster-card-stats .tier-dot {width:30px!important;height:24px!important}
+  .guide-view .stat-chips {flex-wrap:wrap}
+  .guide-view .gs-head .gs-head-ammo {color:#e1ece3!important;white-space:normal!important}
+  .guide-view .gun-name-cell .save-star {width:38px!important;height:40px!important;margin:0!important}
+  .guide-view .data-table .gun-name-cell {min-width:176px}
+  .guide-view .data-table td:first-child {white-space:normal!important}
+  .guide-view .data-table td {white-space:normal!important;min-width:78px}
+  .guide-view .data-table th {white-space:nowrap!important}
+  @media(max-width:900px) {
+    .guide-view .data-table .gun-name-cell {min-width:0}
+    .guide-view .data-table :is(td,th):first-child {max-width:clamp(122px,38vw,190px)!important;min-width:clamp(122px,38vw,190px)!important;white-space:normal!important}
+    .guide-view .data-table td {font-size:13px!important;padding:9px 7px!important}
+    .guide-view .gun-table .data-table td:first-child {padding-left:0!important}
+    .guide-view .gun-table .data-table td:nth-child(6) {min-width:130px}
+  }
+  @media(max-width:650px) {
+    .record .field-front h1,.record .field-front p {margin:0!important}
+    .guide-view .item-hero,.guide-view .detail-hero.has-bg {min-height:0!important}
+    .guide-view .monster-card-stats .tier-dot {width:26px!important;height:22px!important;font-size:12px!important}
+    .guide-view .region-card {padding:16px!important}
+    .guide-view .searchbar input {height:44px!important}
+    .guide-view .gs-gun-name {font-size:15px!important}
+    .guide-view .gs-gun-stats {font-size:12px!important}
+    .guide-view .detail-stats b {font-size:20px!important}
+    .guide-view .detail-stats span {font-size:13px!important}
+    .guide-view .vehicle-cat-grid {grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+    .guide-view .vehicle-cat {min-height:180px!important}
+    .guide-view .vehicle-cat-name {font-size:19px!important}
+    .guide-view .vehicle-cat-body {padding:12px!important}
+    .guide-view .vehicle-cat-count {font-size:13px!important}
+    .guide-view .record-art>.item-ico {transform:scale(.6)!important}
+  }
+  @media(max-width:360px) {
+    .guide-view .record-art>.item-ico {transform:scale(.52)!important}
+    .guide-view .monster-card-stats .stat-chip {font-size:15px!important}
+    .guide-view .monster-card-stats .stat-chips {gap:7px!important}
+    .guide-view .monster-card-stats .stat-ico {width:15px!important;height:15px!important}
+    .guide-view .section-head {flex-wrap:wrap!important}
+    .guide-view .piece-row>.badge {display:inline-block!important;padding:3px 5px!important}
+    .guide-view .piece-row {gap:5px!important;padding:10px 6px!important}
+    body:not(.has-back) #topbar .brand-center {min-width:0!important}
+    body:not(.has-back) #topbar .brand {min-width:0!important;padding:0!important;margin:0!important}
+  }
+}
+@media(max-width:900px) {
+  .library-guns .kit-filters {display:flex;align-items:flex-start;gap:6px}
+  .kit-tabs {min-width:0;flex:1}
+  .kit-tabs.expanded {flex-wrap:wrap}
+  .kit-expand {align-items:center;justify-content:center;flex:none;background:var(--camp-card);color:var(--camp-green);border:1px solid var(--camp-border);width:41px;height:42px;border-radius:9px;margin-top:4px}
+  .library-guns .kit-expand {display:flex}
+  .kit-expand svg {transform:rotate(90deg)}
+  .kit-expand[aria-expanded=true] svg {transform:rotate(-90deg)}
+}
+@media(max-width:650px) {
+  .guide-view .gs-head {padding:18px 14px;gap:10px}
+  .guide-view .gs-head-icon {width:75px;height:80px}
+  .guide-view .gs-head h1 {font-size:19px}
+  .guide-view .gs-switch {font-size:13px;top:10px;right:10px;padding-inline:10px}
+  .guide-view .gs-head .gs-badge {font-size:11px;padding:4px 6px}
+  .guide-view .gs-head .gs-head-ammo {font-size:13px}
+  .guide-view .gs-head .gs-kicker {font-size:12px}
+  .guide-view .gun-name-cell button:not(.save-star) {font-size:13px}
+  .guide-view .detail-stats {margin-top:16px;padding-top:14px}
+  .guide-view .monster-vitals {margin-top:16px}
+  .guide-view .tier-climate-grid {gap:0}
+  .kit-tabs {gap:6px}
+  .kit-tabs button {font-size:13px;padding:0 10px;gap:5px}
+}
+@media(max-width:480px) {
+  .kit-filters {display:flex;align-items:flex-start;gap:6px}
+  .kit-expand {display:flex}
+}
+
+
+/* 长表和弹层 */
+.more-sources {margin-top:12px}
+.more-sources summary {padding:12px 14px;background:var(--camp-soft);border-radius:9px;color:var(--camp-green);font-size:14px;font-weight:650}
+.more-sources[open] summary {margin-bottom:10px}
+.guide-view .gun-table {max-height:calc(100dvh - var(--bar-offset) - 18px);min-height:280px;border-radius:12px;scroll-padding-block:54px}
+.guide-view .gun-table .data-table {border-collapse:separate;border-spacing:0}
+.guide-view .gun-table thead th {top:0;z-index:3}
+.guide-view .gun-table thead th:first-child {z-index:4}
+.guide-view .gun-table:focus-visible {outline:2px solid var(--camp-green)}
+.guide-view .data-table .mono {overflow-wrap:anywhere;white-space:normal}
+.guide-view .container-head {min-height:47px}
+.guide-view .accordion {border-radius:12px}
+.guide-view .container-name,.guide-view .item-name {font-size:14px;overflow-wrap:anywhere}
+.guide-view .item-nbt {font-size:12px;overflow-wrap:anywhere}
+.guide-view .acc-sub,.guide-view .container-count {font-size:13px}
+.guide-view .container-head:focus {outline:2px solid var(--camp-green);outline-offset:-2px}
+#overlay .sheet:has(.armor-report-grid,.route-choice) {width:min(840px,100%);max-height:88dvh}
+#overlay .sheet:has(.armor-report-grid,.route-choice) .sheet-body {background:var(--paper)}
+#overlay .sheet:has(.armor-report-grid,.route-choice) :is(.section-head,.sheet-head,.sheet-foot) {border-color:var(--camp-border)}
+#overlay .armor-formula,.armor-report-card,.route-floor {background:var(--camp-card);color:var(--camp-text);border:1px solid var(--camp-border);padding:15px;border-radius:12px;min-width:0}
+#overlay .armor-formula .section-head {gap:6px;flex-wrap:wrap;margin-bottom:12px}
+#overlay .armor-formula-line,#overlay .armor-formula .dim,.route-choice p {font:14px/1.7 var(--face);color:var(--camp-note);overflow-wrap:anywhere}
+#overlay .armor-formula .dim {margin-top:8px;font-size:13px}
+.armor-report-head b {font:700 17px/1.5 var(--face)}
+.armor-report-head span,.armor-weapon span {font-size:13px;color:var(--camp-note)}
+.armor-total {font-size:27px;color:var(--camp-green)}
+.armor-metrics {margin:14px 0}
+.armor-metrics div {background:var(--paper);border-radius:7px;padding-block:8px}
+.armor-metrics b {font-size:15px}
+.armor-metrics span {font-size:12px}
+.armor-effects span {font-size:13px;background:var(--camp-soft);color:var(--camp-green);border-radius:6px;padding:4px 7px}
+.armor-weapons-title {font-size:14px;font-weight:650;color:var(--camp-text);margin:13px 0 7px}
+.armor-weapon,.route-floor button {display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;min-height:44px;width:100%;font:14px/1.5 var(--face);border:1px solid var(--camp-border);background:var(--camp-card);border-radius:8px;color:var(--camp-text);padding:9px 11px;margin-top:7px}
+.armor-weapon:hover,.route-floor button:hover {border-color:var(--camp-green);background:var(--camp-soft)}
+.route-floor+.route-floor {margin-top:10px}
+.route-floor h3 {font-size:16px;margin:0 0 9px}
+.route-floor b {flex:1;text-align:left;overflow-wrap:anywhere;min-width:0}
+.route-floor span {font-size:13px;color:var(--camp-note)}
+.route-floor svg {color:var(--camp-green)}
+.route-choice>p {margin:0 0 12px}
+@layer guide {
+  #overlay .sheet:not(:has(.finder)) {background:var(--camp-card)!important;color:var(--camp-text)!important;border-color:var(--camp-border)!important;border-radius:16px!important}
+  #overlay .sheet-foot {background:var(--camp-card)!important}
+  #overlay .sheet .btn {border-radius:9px!important;min-height:42px;font:600 14px/1.45 var(--face)!important}
+  #overlay .armor-formula .section-title {font:700 18px/1.5 var(--face)!important;color:var(--camp-text)!important}
+  #overlay .armor-formula .section-note {font:13px/1.5 var(--face)!important;color:var(--camp-note)!important}
+  .guide-view .page-bar {gap:9px!important;padding-inline:0!important;line-height:1.5!important}
+  .guide-view .page-bar :is(span,button) {font:600 14px/1.45 var(--face)!important}
+  .guide-view .section .page-btn {padding:8px 12px!important}
+  .guide-view .region-card .rc-arrow {display:none!important}
+  @media(max-width:650px) {
+    .guide-view .data-table th:first-child {background:var(--camp-soft)!important;z-index:4!important}
+    .guide-view .data-table :is(td,th):first-child {box-shadow:2px 0 var(--camp-border)!important}
+    .guide-view .data-table .mono {white-space:normal!important}
+    .guide-view .page-bar :is(span,button) {font-size:13px!important}
+    .guide-view .page-bar {gap:8px!important}
+    #overlay .sheet:not(:has(.finder)) {border-radius:16px 16px 0 0!important}
+  }
+  @media(max-width:360px) {
+    .guide-view .armor-piece-chips {gap:5px!important}
+    .guide-view .section .page-btn {padding:7px 9px!important}
+    .guide-view .page-bar :is(span,button) {font-size:12px!important}
+    #overlay :is(.armor-formula,.armor-report-card,.route-floor) {padding:10px!important}
+    #overlay .sheet-body {padding-inline:10px!important}
+  }
+}
+
+
+@layer guide {
+  @media(max-width:900px) {
+    html,html:has(.has-back) {--bar-offset:calc(116px + var(--safe-t))!important}
+    body #topbar {height:calc(56px + var(--safe-t))!important;padding-top:var(--safe-t)!important}
+    body #tabbar {top:calc(56px + var(--safe-t))!important}
+    body .app {padding-top:calc(104px + var(--safe-t))!important}
+    #topbar,#tabbar,.app {padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inset-right,0px)}
+  }
+}
+
+
+/* 配方与机器教程 */
+@layer guide {
+  .view .craft-card {margin:0!important;min-width:0;background:var(--camp-card)!important;border:1px solid var(--camp-border)!important;border-radius:14px!important;padding:18px!important;box-shadow:none!important}
+  .craft-card .recipe-head {gap:8px!important;flex-wrap:wrap!important;align-items:center!important;margin-bottom:9px!important}
+  .craft-card .recipe-title,.craft-card .mat-name {font:700 16px/1.5 var(--face)!important;white-space:normal!important;overflow-wrap:anywhere;color:var(--camp-text)!important}
+  .craft-card .recipe-title b,.craft-card .mat-count {color:var(--camp-green)!important}
+  .craft-card .recipe-station {display:inline-flex!important;align-items:center;gap:4px;font:600 13px/1.5 var(--face)!important;max-width:100%;border-radius:7px!important;border:1px solid var(--camp-border)!important;background:var(--camp-soft)!important;color:var(--camp-green)!important;white-space:normal!important;padding:6px 9px!important}
+  .craft-card button.recipe-station {min-height:38px}
+  .craft-card .recipe-note {font:14px/1.6 var(--face)!important;color:var(--camp-note)!important;background:var(--camp-soft)!important;border-radius:8px!important;padding:9px 12px!important;margin:10px 0!important;overflow-wrap:anywhere}
+  .craft-card .mat-main {display:block!important;text-align:left!important;padding:0!important;min-width:0!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+  .craft-card .mat-id {font:12px/1.45 ui-monospace,monospace!important;color:var(--camp-note)!important;overflow-wrap:anywhere!important;white-space:normal!important}
+  .craft-card .mat-row {display:flex!important;align-items:center!important;min-width:0!important;padding:9px 0!important;gap:9px!important;border-bottom:0!important;border-top:1px solid var(--camp-border)!important}
+  .craft-card .recipe-mats {display:grid!important;grid-template-columns:minmax(0,1fr)!important}
+  .craft-card .mat-row.craft-match {background:var(--camp-soft)!important;box-shadow:inset 3px 0 var(--camp-green)!important;padding-left:6px!important}
+  .craft-board .item-ico {border:none!important;padding:0!important;background-color:transparent!important;flex:none!important;box-shadow:none!important}
+  .craft-board button.craft-match {outline:2px solid var(--camp-green)!important;background:var(--camp-card)!important}
+  .craft-card .mat-row .save-star {width:40px!important;height:40px!important;flex:none!important}
+  .work-hero h1,.work-hero p,.work-hero .field-label {color:#fff!important;text-shadow:0 1px 5px #102119!important;font-family:var(--face)!important}
+  .work-hero h1 {font-size:clamp(26px,4vw,40px)!important;line-height:1.3!important;margin:10px 0!important}
+  .work-hero p {font-size:16px!important;line-height:1.65!important;margin:0!important}
+  .work-hero .field-label {font-size:12px!important;color:#e1f6d7!important}
+  .craft-card .beta-icon[style*="/spore_"] {background-position:top!important;background-size:100% auto!important}
+  .craft-card [style*="/workshop/items/spore_"],.craft-index [style*="/workshop/items/spore_"],.craft-heading [style*="/workshop/items/spore_"] {background-size:100% auto!important;background-position:top center!important}
+  .view .craft-tabs button,.show-craft,.craft-filter select {background:var(--camp-card)!important;border:1px solid var(--camp-border)!important;color:var(--camp-green)!important;border-radius:10px!important;display:inline-flex!important;align-items:center;justify-content:center;gap:5px;min-height:42px;font:650 14px/1.4 var(--face)!important;padding:7px 14px!important}
+  .view .craft-tabs button[aria-pressed=true] {background:var(--camp-green)!important;color:var(--paper)!important;border-color:transparent!important}
+  .view .craft-tabs button:disabled {opacity:.45}
+  .craft-filter .searchbar {margin:0!important;min-width:0!important}
+  @media(max-width:600px){
+    .view .craft-card {padding:12px!important}
+    .craft-card .mat-row {gap:7px!important}
+    .craft-card .recipe-title,.craft-card .mat-name {font-size:15px!important}
+    .work-hero p {font-size:14px!important}
+  }
+}
+.craft-card,.armor-craft,#craft-results {scroll-margin-top:88px}
+.view .piece-recipes {display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.view .piece-recipes:has(>:only-child) {grid-template-columns:minmax(0,790px)}
+.craft-tabs {display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.craft-tabs.paged {justify-content:center;margin:20px 0}
+.craft-tabs button:hover,.show-craft:hover,.craft-index button:hover,.work-tile:hover {box-shadow:0 0 0 2px var(--camp-green)}
+.craft-output,.craft-explain,.craft-source,.craft-heading small {display:block;color:var(--camp-note);font:14px/1.6 var(--face);overflow-wrap:anywhere}
+.craft-output {font:12px/1.5 ui-monospace,monospace;margin:-2px 0 10px}
+.craft-explain {margin:0 0 14px}
+.craft-layout {background:var(--camp-soft);border:1px solid var(--camp-border);display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 10px 11px;border-radius:12px;margin:12px 0}
+.craft-board {width:min(100%,calc(var(--columns)*56px));display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:4px}
+.craft-board>* {display:flex;align-items:center;justify-content:center;aspect-ratio:1;min-width:0;width:100%;min-height:0;padding:0;border:1px solid var(--camp-border);border-radius:7px;background:var(--camp-card);color:var(--camp-text);box-shadow:0 2px 0 #0b211618}
+.craft-board i {box-shadow:inset 0 2px 0 #0b21160c;background:transparent}
+.craft-board button:hover,.work-tile:focus-visible {outline:2px solid var(--camp-green)}
+.craft-layout output {font:600 13px/1.5 var(--face);color:var(--camp-green);overflow-wrap:anywhere;max-width:100%;text-align:center}
+.craft-link,.craft-keep {font-size:12px;color:var(--camp-green);margin-left:6px;display:inline-flex;align-items:center;white-space:nowrap}
+.craft-img {object-fit:contain;flex:none}
+.craft-source {font-size:12px;border-top:1px solid var(--camp-border);padding-top:10px}
+.craft-source summary {cursor:pointer;padding:3px 0}
+.process-steps {list-style:decimal;padding-left:25px;color:var(--camp-text);font:15px/1.8 var(--face)}
+.process-steps li::marker {color:var(--camp-green);font-weight:750}
+.craft-heading {display:flex;align-items:center;gap:16px;padding:20px 0}
+.craft-heading>div {min-width:0;overflow-wrap:anywhere}
+.craft-heading h1 {font:800 clamp(24px,3vw,34px)/1.4 var(--face);margin:0}
+.craft-filter {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:stretch;gap:12px;margin-top:20px}
+.craft-filter select {min-width:0;max-width:100%}
+.craft-index,.work-cards {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.craft-index button,.work-tile {background:var(--camp-card);color:var(--camp-text);border:1px solid var(--camp-border);text-align:left;border-radius:14px;padding:14px;display:flex;align-items:center;gap:14px;overflow:hidden;min-width:0}
+.craft-index button span,.work-tile span {flex:1;min-width:0;overflow-wrap:anywhere}
+.craft-index b,.work-tile b {display:block;font:750 16px/1.5 var(--face)}
+.craft-index small,.work-tile em {display:block;color:var(--camp-note);font:14px/1.55 var(--face);margin-top:3px}
+.work-hero {background:linear-gradient(95deg,#071911ed 0%,#0c211bbf 32%,#1d2d2100 83%),var(--work-scene,linear-gradient(125deg,#284337,#4d6a58)) center 53%/cover no-repeat;min-height:clamp(210px,22vw,284px);border-radius:18px;display:flex;align-items:center;padding:clamp(22px,4vw,44px);overflow:hidden}
+.work-hero>div {max-width:min(500px,58%)}
+.work-hero.book-hero {--work-scene:url(../images/workshop/formula.webp)}
+.work-hero.factory-hero {--work-scene:url(../images/workshop/industrial.webp)}
+.work-tile {display:block;padding:0}
+.work-tile img {width:100%;aspect-ratio:2.1;object-fit:cover;display:block}
+.work-tile span {display:block;padding:16px 18px}
+.work-tile small {display:block;font:650 13px/1.6 var(--face);color:var(--camp-green)}
+.work-tile b {font-size:20px;margin-top:4px}
+.work-detail {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:24px;align-items:center}
+.work-detail figure {margin:0;background:#122720;border:1px solid #345246;border-radius:15px;overflow:hidden}
+.work-detail figure img {display:block;width:100%}
+.work-detail figcaption {font:14px/1.6 var(--face);color:#c3dfcf;padding:0 18px 16px;text-align:center}
+.work-detail ol {list-style:none;padding:0;margin:0}
+.work-detail li {display:flex;gap:14px;padding:14px 0;font:17px/1.55 var(--face);color:var(--camp-text)}
+.work-detail li+li {border-top:1px solid var(--camp-border)}
+.work-detail li span {font:700 15px/34px var(--face);color:var(--camp-green);min-width:34px;text-align:center;background:var(--camp-soft);align-self:flex-start;border-radius:8px}
+.work-detail p {margin:5px 0 0;font:15px/1.7 var(--face);color:var(--camp-note)}
+.work-tip {margin-top:14px}
+@media(max-width:900px){
+  .view .piece-recipes,.work-detail {grid-template-columns:minmax(0,1fr)}
+  .craft-index {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .work-detail {gap:8px}
+  .work-detail figure {max-width:550px;justify-self:center}
+  .work-tile span {padding:12px}
+}
+@media(max-width:650px){
+  .craft-filter,.work-cards,.craft-index {grid-template-columns:minmax(0,1fr);gap:10px}
+  .work-tile {display:grid;grid-template-columns:33% minmax(0,1fr);gap:0;align-items:stretch}
+  .work-tile img {height:100%;object-fit:cover;aspect-ratio:auto}
+  .work-tile b {font-size:17px}
+  .work-tile em,.work-tile small {font-size:13px}
+  .work-hero {background-image:linear-gradient(0deg,#071610fa,#0c2217ad 43%,#0d191100 90%),var(--work-scene,linear-gradient(115deg,#284337,#4d6a58));background-size:cover;background-position:center;align-items:end;padding:19px;min-height:230px}
+  .work-hero>div {max-width:100%}
+  .craft-layout {padding:12px 6px 10px}
+  .craft-board {gap:3px}
+}
+@media(max-width:375px){.craft-board[style*="7"] .item-ico {transform:scale(.82)}}
+
+
+.work-hero.thermo-scene {--work-scene:url(../images/workshop/thermo.webp)}
+.work-detail figure {width:100%}
+
+/* 机器搭建手册 */
+button.workshop-launch.guard-link{background:linear-gradient(105deg,#3a3031,#754b3b);margin-top:-6px}
+button.workshop-launch.guard-link small,button.workshop-launch.guard-link .workshop-logo{color:#f7e4c6}
+button.workshop-launch.ie-link{background:linear-gradient(102deg,#173d45,#2b656c);margin-top:-6px}
+button.workshop-launch.factory-link{background:linear-gradient(100deg,#194769,#296b88);margin-top:-6px}
+button.workshop-launch.factory-link .workshop-logo,button.workshop-launch.factory-link small{color:#c4ebff}
+button.workshop-launch{background:#175940 linear-gradient(104deg,#164f3d,#247254);color:#fff;display:flex;align-items:center;text-align:left;gap:12px;width:100%;padding:16px 18px;border:0;border-radius:18px;margin:15px auto;box-shadow:0 5px 15px #154d3614}
+.workshop-logo{display:grid;place-items:center;background:#d6f4d81f;color:#c1f3ca;border:1px solid #e1f4c83b;border-radius:14px;width:46px;height:46px;flex:none}
+.workshop-launch b{display:block;font-size:17px;font-weight:750;line-height:1.5}
+.workshop-launch small{display:block;color:#d7eedd;margin-top:4px;font-size:13px;line-height:1.5}
+.workshop-launch>svg{margin-left:auto;flex:none}
+#machine-reader,#machine-book{display:block;min-width:0;width:100%;margin:0 auto}
+@media(max-width:370px){button.workshop-launch{padding:13px 11px;gap:8px}.workshop-launch small{font-size:12px}.workshop-logo{width:40px;height:40px}}
+
+
+/* 载具库 */
+.garage-main{display:grid;gap:16px;padding-bottom:18px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.garage-main button,.garage-entry,#garage-frame button{cursor:pointer;font:inherit;color:inherit;border:none;background:none;padding:0}
+.garage-banner{position:relative;overflow:hidden;isolation:isolate;border-radius:18px;background:#142d29;min-height:clamp(182px,25vw,336px);display:flex;align-items:center}
+.garage-banner img{position:absolute;width:76%;height:100%;object-fit:cover;object-position:50% 53%;right:0;z-index:-2}
+.garage-banner:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#102827 10%,#102827fa 24%,#102827bb 34%,transparent 55%)}
+.garage-banner>div{padding:clamp(16px,4vw,50px)}
+.garage-main .garage-banner h1{color:#fbfff6!important;margin:0;font-weight:800;font-size:clamp(25px,3.8vw,44px)!important;letter-spacing:.02em}
+.garage-main .garage-banner p{font-size:clamp(13px,1.75vw,17px);color:#d6ede0!important;margin:10px 0 26px}
+.garage-main .garage-open{background:#c1f492;color:#173729;border-radius:10px;padding:12px 18px;display:flex;gap:7px;align-items:center;font-size:15px;font-weight:750}
+.garage-switch,.garage-query,.fleet-groups,#fleet-pages{display:flex;gap:9px;align-items:center}
+.garage-switch{border-bottom:1px solid var(--camp-border);scroll-margin-top:130px}
+.garage-switch button{flex:1;line-height:44px;font-size:16px;font-weight:700;color:var(--camp-note);border-bottom:3px solid transparent}
+.garage-switch span{font-size:13px;opacity:.8}
+.garage-switch [aria-pressed=true]{color:var(--camp-green);border-color:currentColor}
+.garage-query label,.garage-query select,.fleet-groups button,#fleet-pages button,.fleet-empty,.garage-none{border:1px solid var(--camp-border);border-radius:11px;background:var(--camp-card);padding:0 13px;color:var(--camp-text);min-height:44px;font-family:inherit}
+.garage-query label{display:flex;align-items:center;gap:10px;flex:1;min-width:0}.garage-query svg{flex:none;color:var(--camp-note)}
+.garage-query #fleet-q{padding:0;min-width:0;width:100%;background:none;border:0;outline:0;font-size:16px;height:42px;color:var(--camp-text)}
+.garage-query label:focus-within{border-color:var(--camp-green)}.garage-query select{font-size:14px;padding:0 8px}
+.fleet-groups{flex-wrap:wrap;gap:8px}
+.fleet-groups button,#fleet-pages button{min-height:38px;font-weight:620;font-size:14px}
+.fleet-groups [aria-pressed=true]{border-color:#225443;background:#225443;color:#fff}
+#fleet-count{font-size:14px;color:var(--camp-note)}
+#fleet-grid{display:grid;gap:15px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.garage-main .fleet-card{min-width:0;border-radius:14px;border:1px solid var(--camp-border);background:var(--camp-card);text-align:left;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 5px 14px #10291e09}
+.fleet-picture{display:block;width:100%;aspect-ratio:1.66;position:relative;background:radial-gradient(ellipse at center,#829590,#2d4245);overflow:hidden}
+.fleet-picture img{object-fit:contain;width:100%;height:100%;transition:transform .2s}
+.fleet-picture em{position:absolute;top:7px;left:7px;font:600 11px/1.65 system-ui;background:#28271ee6;color:#ffda9c;padding:0 6px;border-radius:5px}
+.fleet-card b{font-size:16px;line-height:1.42;margin:12px 13px 5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.fleet-card small{font-size:13px;margin:auto 13px 13px;color:var(--camp-note)}
+.garage-main .fleet-empty{grid-column:1/-1;padding:27px;font-size:14px;background:var(--camp-card)}
+@media(hover:hover){.fleet-card:hover img{transform:scale(1.08)}.garage-main .fleet-card:hover,.garage-entry:hover{border-color:var(--camp-green)}}
+#fleet-pages{justify-content:center;gap:20px;font-size:14px}#fleet-pages button:disabled{opacity:.4;cursor:default}
+.garage-entry{padding:10px 16px 10px 10px;background:#153b32;color:#f3ffef;border-radius:14px;display:flex;align-items:center;gap:14px;width:100%;text-align:left;margin:14px 0}
+.garage-entry img{width:clamp(85px,19vw,180px);aspect-ratio:1.8;object-fit:contain;border-radius:10px;background:#677b73}
+.garage-entry span{flex:1;min-width:0}.garage-entry strong,.garage-entry small{display:block}.garage-entry small{margin-top:5px;color:#bfddca;font-size:13px}.garage-none{padding:14px;font-size:14px;margin:14px 0}
+body.garage-active{overflow:hidden;background:#101716!important}
+body.garage-active :is(#tabbar,#topbar){display:none!important}
+#garage-frame{position:fixed;inset:0;z-index:10000;background:#101716;color:#edf6ed;display:flex;flex-direction:column;height:100vh;height:100dvh}
+#garage-frame iframe{border:none;height:0;min-height:0;width:100%;flex:1;z-index:1}
+.garage-nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;background:#192320;padding:env(safe-area-inset-top) 12px 0;border-bottom:1px solid #ffffff1c;font-size:15px}
+#garage-frame button{display:flex;gap:2px;align-items:center;min-height:42px;font-size:14px;color:#c6e3d4}
+#garage-frame #garage-book{justify-self:end;color:#bff576}
+.garage-loading{position:absolute;inset:45% 0 auto;text-align:center;color:#cee0d4;font-size:15px}
+@media(max-width:680px){
+ .garage-main{gap:12px}.garage-banner{border-radius:13px;min-height:163px}.garage-banner img{width:89%;right:-15%;object-fit:cover}.garage-banner:after{background:linear-gradient(90deg,#102827 14%,#102827f0 27%,#10282775 51%,transparent 74%)}
+ .garage-main .garage-open{padding:10px 12px;font-size:13px}.garage-main .garage-banner p{margin:6px 0 18px;font-size:12px;text-shadow:0 1px 4px #000}
+ .garage-switch button{font-size:15px;line-height:38px}.fleet-groups{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+ .fleet-groups button{font-size:13px;padding:0 3px;min-height:35px;border-radius:9px}
+ #fleet-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .garage-main .fleet-card{border-radius:11px}.fleet-picture{aspect-ratio:1.42}.fleet-card b{font-size:14px;margin:9px 9px 4px}.fleet-card small{font-size:12px;margin:auto 9px 10px}
+ #fleet-q::placeholder{font-size:13px}.garage-query label{padding:0 9px;gap:6px}.garage-query select{font-size:13px}.garage-entry{gap:10px;padding:9px}
+}
+
+.guide-view .vehicle-card .vehicle-img{display:flex;align-items:center;justify-content:center;overflow:hidden;padding:0;background:radial-gradient(ellipse at center,#829590,#2d4245)}
+.guide-view .vehicle-card .vehicle-img img{display:block;width:100%;height:100%;object-fit:contain;image-rendering:auto}
+@media(max-width:700px){
+ .guide-view .vehicle-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .guide-view .vehicle-card .vehicle-img{height:auto;aspect-ratio:1.5}
+ .guide-view .vehicle-card .vehicle-info{padding:10px}
+ .guide-view .vehicle-card .vehicle-name{font-size:15px;overflow-wrap:anywhere}
+ .guide-view .vehicle-card .vehicle-sub{line-height:1.5}
+}
+
+
+.guide-game-icon{object-fit:contain;image-rendering:pixelated;vertical-align:middle;filter:drop-shadow(1px 2px 0 #0005);flex:none}
+.guide-thumb.guide-document{display:grid;place-items:center;box-shadow:inset 2px 2px #ffffff15,inset -2px -2px #15100645;background:#99793921}
+.workshop-launch:hover .guide-game-icon,.row-card:hover .guide-document img{transform:translateY(-2px)}
+@media(prefers-reduced-motion:no-preference){.guide-game-icon{transition:transform .13s steps(2)}}
+.story-nav .btn{white-space:nowrap;gap:2px}.story-nav .btn svg{flex:none}
+@media(max-width:375px){.story-nav .btn svg{display:none}.story-nav .btn{padding-inline:5px}}

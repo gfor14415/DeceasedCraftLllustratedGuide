@@ -1,0 +1,227 @@
+﻿编号,配件,槽位,部件,资源
+bf1:ammo_mod_chauchat,轻型枪机,extended_mag,弹匣级别 1,
+bf1:ammo_mod_slug,独头弹,extended_mag,弹匣级别 0,
+bf1:bayonet_general,原厂刺刀,muzzle,bayonet,
+bf1:grip_light_bipods,原厂轻型脚架,grip,枪身分支,
+bf1:grip_trench_bipods,原厂重型脚架,grip,独立模型,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/grip_trench_bipods.png
+bf1:laser_integrated,5毫瓦 内嵌式激光指示器,laser,独立模型,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/laser_integrated.png
+bf1:marksman_scope,PPCo 2.5-4x 光学瞄具,scope,独立模型,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/marksman_scope.png
+bf1:oem_muzzle_choke,原厂扼流器,muzzle,choke,
+bf1:raider_club,战壕奇兵棒,stock,独立模型,overrides/tacz/bf1_default_gun/assets/bf1/textures/gun/uv/sw_model3.png
+bf1:scope_nvk_nxt,NVK-NXT 2x 复合瞄具,scope,nvk_nxt_bar_illuminated,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/scope_nvk_nxt.png
+bf1:sight_fusion_holo,融合全息准镜,scope,独立模型,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/sight_fusion_holo.png
+bf1:sight_nydar,Nydar M47 反射式瞄具,scope,独立模型,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/sight_nydar.png
+bf1:sight_okp8,K8 增高 全息准镜,scope,独立模型,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/sight_okp8.png
+bf1:sight_reflector,RAF 反射式瞄具,scope,reflector_adapter,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/sight_reflector.png
+bf1:sniper_scope,PPCo 6-10x 光学瞄具,scope,独立模型,overrides/tacz/bf1_default_gun/assets/bf1/textures/attachment/uv/sniper_scope.png
+gucci_attachments:grip_anchorage,刀锋47握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_anchorage.png
+gucci_attachments:grip_angled3,戴摩硬握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_angled3.png
+gucci_attachments:grip_bcm,BCM 握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_bcm.png
+gucci_attachments:grip_bipod1,水平两脚架,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_bipod1.png
+gucci_attachments:grip_bipod2,基石两脚架,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_bipod2.png
+gucci_attachments:grip_bipod_aio,两脚架V9握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_bipod_aio.png
+gucci_attachments:grip_bojin1,弗基泰克死神56前握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_anchorage.png
+gucci_attachments:grip_cqr,CQR 握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_cqr_g1.png
+gucci_attachments:grip_flat,水平两脚架,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_flat.png
+gucci_attachments:grip_phase,相位3型 握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_phase.png
+gucci_attachments:grip_rk1_b25u,RK-1斜握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_rk1_b25u.png
+gucci_attachments:grip_rk2,RK-2 握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_rk2.png
+gucci_attachments:grip_rk6,RK-6 握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_rk6.png
+gucci_attachments:grip_td,TD 握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_td.png
+gucci_attachments:grip_vert1,默克前握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_vert1.png
+gucci_attachments:grip_vert2,特战前握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_vert2.png
+gucci_attachments:grip_vert3,伏尔特战术粉碎者握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_vert3.png
+gucci_attachments:grip_vert6,艾斯迪特烈火握把,grip,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/grip_vert6.png
+gucci_attachments:muzzle_b_claun50,RF克劳恩50 制退器,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_b_claun50.png
+gucci_attachments:muzzle_b_estein290,埃斯坦-290 制退器,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_b_estein290.png
+gucci_attachments:muzzle_b_fjx,FJX支点精英 制退器,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_b_fjx.png
+gucci_attachments:muzzle_b_komodo,科莫多重型 制退器,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_b_komodo.png
+gucci_attachments:muzzle_fr_coors2,科沃斯2代 消焰器,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_fr_coors2.png
+gucci_attachments:muzzle_fr_kx30,暗色KX30 消焰器,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_fr_kx30.png
+gucci_attachments:muzzle_fr_wolf,沃尔夫大型 消焰器,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_fr_wolf.png
+gucci_attachments:muzzle_kraken,"""克拉肯"" 制退器",muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_kraken.png
+gucci_attachments:muzzle_pws,PWS 缓和器,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_pws.png
+gucci_attachments:muzzle_s_fd197,Muzzle s fd197,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_s_fd197.png
+gucci_attachments:muzzle_s_fss5,FSS隐秘5型 消音器,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_s_fss5.png
+gucci_attachments:muzzle_s_gogol9,高格9一体式 消音器,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_s_gogol9.png
+gucci_attachments:muzzle_s_gsx,艾克兰GS-X 消音器,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_s_gex.png
+gucci_attachments:muzzle_s_osprey,Muzzle s osprey,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_s_osprey.png
+gucci_attachments:muzzle_s_widemouth,3DP宽口 消音器,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_s_widemouth.png
+gucci_attachments:muzzle_s_z60,Z60 消音器,muzzle,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/muzzle_s_z60.png
+gucci_attachments:scope_bojin1,JAK无框瞄具,scope,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/scope_bojin1.png
+gucci_attachments:scope_karrina,"""卡瑞娜"" 速瞄",scope,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/scope_karrina.png
+gucci_attachments:sight_hco,HCO 全息瞄准镜,scope,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/sight_hco.png
+gucci_attachments:sight_olight_red_dot,傲雷 红点瞄准镜,scope,独立模型,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/sight_olight_red_dot.png
+gucci_attachments:stock_ar1,沃尔夫标准枪托,stock,ar_stock_adapter,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/stock_ar1.png
+gucci_attachments:stock_ar2,暗色KP80战术枪托,stock,ar_stock_adapter,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/stock_ar2.png
+gucci_attachments:stock_ar3,掠劫8型战术枪托,stock,ar_stock_adapter,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/stock_ar3.png
+gucci_attachments:stock_bojin1,铂金I型高精度枪托,stock,ar_stock_adapter,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/stock_bojin1.png
+gucci_attachments:stock_heavy1,欧特6高精度枪托,stock,ar_stock_adapter,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/stock_heavy1.png
+gucci_attachments:stock_heavy2,科利欧精确标准枪托,stock,ar_stock_adapter,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/stock_heavy2.png
+gucci_attachments:stock_light1,泰普斯P80强袭枪托,stock,ar_stock_adapter,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/stock_light1.png
+gucci_attachments:stock_light2,派普兰精英轻型枪托,stock,ar_stock_adapter,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/stock_light2.png
+gucci_attachments:stock_light3,戴摩精英枪托,stock,ar_stock_adapter,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/stock_light3.png
+gucci_attachments:stock_precise,精确射手枪托,stock,ar_stock_adapter,overrides/tacz/gucci_attachments_default_gun/assets/gucci_attachments/textures/attachment/uv/stock_precise.png
+rebel:bayonet_macd1,MACD1 刺刀,muzzle,独立模型,overrides/tacz/rebel_default_gun/assets/rebel/textures/attachment/uv/bayonet_macd1.png
+rebel:rs1_axe,Rs1轻型改 专用手斧,muzzle,独立模型,overrides/tacz/rebel_default_gun/assets/rebel/textures/attachment/uv/rs1_axe.png
+rebel:scope_70s,70s 坦克炮镜,scope,独立模型,overrides/tacz/rebel_default_gun/assets/rebel/textures/attachment/uv/scope_70s.png
+rebel:stock_sp,Hsp/Lss通用 轻量化枪托,stock,独立模型,overrides/tacz/rebel_default_gun/assets/rebel/textures/attachment/uv/stock_sp.png
+rebel:stock_spa,Lss专用枪托,stock,独立模型,overrides/tacz/rebel_default_gun/assets/rebel/textures/attachment/uv/stock_spa.png
+suffuse:grip_flashlight,CAG Gangster 握把,grip,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/grip_flashlight.png
+suffuse:grip_m203,M203 下挂垂直前握把,grip,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/grip_m203.png
+suffuse:grip_td,TD 快拆握把 沙色款,grip,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/grip_td.png
+suffuse:grip_td_black,TD 快拆握把 黑色款,grip,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/grip_td_black.png
+suffuse:grip_td_blue_grey,TD 快拆握把 灰蓝色款,grip,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/grip_td_blue_grey.png
+suffuse:grip_td_green,TD 快拆握把 绿色款,grip,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/grip_td_green.png
+suffuse:laser_an_peq_2a,AN/PEQ-2 战术镭射,laser,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/laser_an_peq_2a.png
+suffuse:laser_dbala2,DBAL-A2 战术镭射,laser,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/sight_dbala2.png
+suffuse:laser_pistol,手枪式紧凑镭射,laser,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/pistollaser.png
+suffuse:m7_silencer,M7 消音器,muzzle,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/m7_silencer.png
+suffuse:pistollaser,手枪式紧凑镭射,grip,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/pistollaser.png
+suffuse:rm277_silencer,RM277 消音器,muzzle,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/rm277_silencer.png
+suffuse:scope_compm4,Aimpoint CompM4 红点瞄准镜,scope,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/scope_compm4.png
+suffuse:scope_ks23m,PU 短型光学瞄具,scope,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/scope_ks23m.png
+suffuse:scope_pf98a,PF-98A 固定式瞄具,scope,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/scope_pf98a.png
+suffuse:scope_qlu11s,QLU-11 光电瞄具,scope,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/scope_qlu11s.png
+suffuse:scope_sig_tango_msr_1_6,SIG TANGO 1-6 速瞄具,scope,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/scope_sig_tango_msr_1_6.png
+suffuse:sight_cobra_ekp_818,EKP-8-18 反射式瞄具,scope,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/sight_cobra_ekp_818.png
+suffuse:sight_dbala2,DBAL-A2 战术镭射,scope,独立模型,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/sight_dbala2.png
+suffuse:stock_bcm_mod2_sopmod,BCM MOD2 SOPMOD 战术枪托,stock,ar_stock_adapter,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/stock_bcm_mod2_sopmod.png
+suffuse:stock_colt,Colt M4标准式 战术枪托,stock,ar_stock_adapter,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/stock_colt.png
+suffuse:stock_colt_plus,Colt M4增厚托垫型 战术枪托,stock,ar_stock_adapter,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/stock_colt_plus.png
+suffuse:stock_elf_ultralight,ELF 轻型枪托,stock,ar_stock_adapter,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/stock_elf_ultralight.png
+suffuse:stock_n4,Magpul MOE-SL-K 战术枪托,stock,ar_stock_adapter,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/stock_n4.png
+suffuse:stock_sig_black,SIG 战术枪托 黑色款,stock,ar_stock_adapter,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/stock_sig_black.png
+suffuse:stock_sig_blue_grey,SIG 战术枪托 灰蓝色款,stock,ar_stock_adapter,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/stock_sig_blue_grey.png
+suffuse:stock_sig_desert,SIG 战术枪托 沙色款,stock,ar_stock_adapter,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/stock_sig_desert.png
+suffuse:stock_vltor_emod_black,VLTOR E-MOD 增强型 模块化枪托 黑色款,stock,ar_stock_adapter,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/stock_vltor_emod_black.png
+suffuse:stock_vltor_emod_desert,VLTOR E-MOD 增强型 模块化枪托 沙色款,stock,ar_stock_adapter,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/stock_vltor_emod_desert.png
+suffuse:stock_vltor_emod_green,VLTOR E-MOD 增强型 模块化枪托 绿色款,stock,ar_stock_adapter,overrides/tacz/suffuse_default_gun/assets/suffuse/textures/attachment/uv/stock_vltor_emod_green.png
+tacz:ammo_mod_fmj,全金属被甲弹,extended_mag,弹匣级别 3,
+tacz:ammo_mod_he,高爆弹,extended_mag,弹匣级别 1,
+tacz:ammo_mod_hp,空尖弹,extended_mag,弹匣级别 3,
+tacz:ammo_mod_i,燃烧弹,extended_mag,弹匣级别 3,
+tacz:ammo_mod_slug,独头弹,extended_mag,弹匣级别 3,
+tacz:bayonet_6h3,6H3 刺刀,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/bayonet_6h3.png
+tacz:bayonet_m9,M9 刺刀,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/bayonet_m9.png
+tacz:deagle_golden_long_barrel,.357 黄金沙漠之鹰加长枪管,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/deagle_golden.png
+tacz:extended_mag_1,重型弹药扩容弹匣,extended_mag,弹匣级别 1,
+tacz:extended_mag_2,重型弹药扩容弹匣,extended_mag,弹匣级别 2,
+tacz:extended_mag_3,重型弹药扩容弹匣,extended_mag,弹匣级别 3,
+tacz:grip_cobra,SI 三角斜角握把,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_cobra.png
+tacz:grip_cqr,CQR 战术握把,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_cqr.png
+tacz:grip_magpul_afg_2,塔伦 AFG2 斜角握把,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_magpul_afg_2.png
+tacz:grip_osovets_black,P-2 战术垂直握把,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_osovets_black.png
+tacz:grip_rk0,RK-0 垂直握把,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_rk0.png
+tacz:grip_rk1_b25u,RK-1 斜握把,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_rk1_b25u.png
+tacz:grip_rk6,RK-6 轻型阻手,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_rk6.png
+tacz:grip_se_5,SE-5 斜握把,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_se_5.png
+tacz:grip_td,TD 骷髅斜握把,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_td.png
+tacz:grip_vertical_military,名驹 军用制式握把,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_vertical_military.png
+tacz:grip_vertical_ranger,科赫 游骑兵重型握把,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_vertical_ranger.png
+tacz:grip_vertical_talon,塔伦 SG2 前握把,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_vertical_talon.png
+tacz:laser_compact,米利泰克 小型激光指示器,laser,laser_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/laser_compact.png
+tacz:laser_lopro,低姿战术激光指示器,laser,laser_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/laser_lopro.png
+tacz:laser_nightstick,夜槌 便携式激光指示器,laser,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/laser_nightstick.png
+tacz:laser_peq15,Laser peq15,laser,laser_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/laser_peq15.png
+tacz:laser_peq6,PEQ6 集成激光瞄准模块,laser,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/laser_peq6.png
+tacz:light_extended_mag_1,轻型弹药扩容弹匣,extended_mag,弹匣级别 1,
+tacz:light_extended_mag_2,轻型弹药扩容弹匣,extended_mag,弹匣级别 2,
+tacz:light_extended_mag_3,轻型弹药扩容弹匣,extended_mag,弹匣级别 3,
+tacz:muzzle_brake_cthulhu,克苏鲁 K7 制退器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_brake_cthulhu.png
+tacz:muzzle_brake_cyclone_d2,气旋 D2 枪口制退器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_brake_cyclone_d2.png
+tacz:muzzle_brake_mastiff_sg,獒犬 制退器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_brake_mastiff_sg.png
+tacz:muzzle_brake_pioneer,先锋 A3 制退器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_brake_pioneer.png
+tacz:muzzle_brake_timeless50,永恒 .50口径制退器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_brake_timeless50.png
+tacz:muzzle_brake_trex,霸王龙 重型制退器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_brake_trex.png
+tacz:muzzle_choke_sg,扼流器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_choke_sg.png
+tacz:muzzle_compensator_trident,风暴 三叉戟 枪口补偿器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_compensator_trident.png
+tacz:muzzle_silencer_knight_qd,骑士快拆消音器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_silencer_knight_qd.png
+tacz:muzzle_silencer_mirage,幻象 手枪消音器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_silencer_mirage.png
+tacz:muzzle_silencer_phantom_s1,幽影 S1 消音器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_silencer_phantom_s1.png
+tacz:muzzle_silencer_ptilopsis,"PO-2 ""白面鸮"" 手枪消音器",muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_silencer_ptilopsis.png
+tacz:muzzle_silencer_sg,12号口径消音器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_silencer_sg.png
+tacz:muzzle_silencer_ursus,乌萨斯制式消音器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_silencer_ursus.png
+tacz:muzzle_silencer_vulture,秃鹫.50口径消音器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_silencer_vulture.png
+tacz:muzzle_silencer_wraith,幽灵 手枪消音器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_silencer_wraith.png
+tacz:oem_stock_heavy,原厂重型枪托,stock,oem_stock_heavy,
+tacz:oem_stock_light,原厂轻型枪托,stock,oem_stock_light,
+tacz:oem_stock_tactical,原厂战术枪托,stock,oem_stock_tactical,
+tacz:scope_1873_6x,老式 春田神射手瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_1873_6x.png
+tacz:scope_98k,毛瑟 4x 光学瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_98k.png
+tacz:scope_acog_ta31,TA31 2x 先进战斗光学瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_acog_ta31.png
+tacz:scope_aug_default,AUG 内置瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_aug_default.png
+tacz:scope_contender,竞技者 4x 光学瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_contender.png
+tacz:scope_elcan_4x,埃尔坎 4x 光学瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_elcan_4x.png
+tacz:scope_hamr,HAMR 3x 组合式光学瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_hamr.png
+tacz:scope_lpvo_1_6,LPVO 1-6倍瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_lpvo_1_6.png
+tacz:scope_mk5hd,Mark 5 HD 5-25x 组合式光学瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_mk5hd.png
+tacz:scope_qmk152,QMK-152 3x 白光瞄准镜,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_qmk152.png
+tacz:scope_retro_2x,"3x 光学瞄具""复古""",scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_retro_2x.png
+tacz:scope_standard_8x,斥候 4-10x 光学瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_scout.png
+tacz:scope_vudu,巫毒 1-6x 组合式精确瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_vudu.png
+tacz:shotgun_extended_mag_1,霰弹弹药扩容弹匣,extended_mag,弹匣级别 1,
+tacz:shotgun_extended_mag_2,霰弹弹药扩容弹匣,extended_mag,弹匣级别 2,
+tacz:shotgun_extended_mag_3,霰弹弹药扩容弹匣,extended_mag,弹匣级别 3,
+tacz:sight_552,EOTECH 552全息瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_552.png
+tacz:sight_acro_pistol,ACRO P-1 反射式瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_acro_pistol.png
+tacz:sight_acro_rifle,ACRO P-1 增高 反射式瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_acro_rifle.png
+tacz:sight_coyote,Coyote 红点瞄准镜,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_coyote.png
+tacz:sight_deltapoint_pistol,DeltaPoint 反射式瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_deltapoint_pistol.png
+tacz:sight_deltapoint_rifle,DeltaPoint 增高 反射式瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_deltapoint_rifle.png
+tacz:sight_exp3,EXP3全息瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_exp3.png
+tacz:sight_fastfire_pistol,FastFire 反射式瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_fastfire_pistol.png
+tacz:sight_fastfire_rifle,FastFire 增高 射式瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_fastfire_rifle.png
+tacz:sight_okp7,OKP-7 反射式瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_okp7.png
+tacz:sight_p90,Sight p90,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_p90.png
+tacz:sight_pk06_pistol,PK06 反射式瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_pk06_pistol.png
+tacz:sight_pk06_rifle,PK06 增高 反射式瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_pk06_rifle.png
+tacz:sight_rmr_dot,RMR迷你红点瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_rmr_dot.png
+tacz:sight_sro_dot,SRO 微型红点瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_sro_dot.png
+tacz:sight_srs_02,SRS-02 反射式瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_srs_02.png
+tacz:sight_t1,T1封闭式红点瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_t1.png
+tacz:sight_t2,T2封闭式红点瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_t2.png
+tacz:sight_uh1,UH-1 智能数显瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_uh1.png
+tacz:sniper_extended_mag_1,狙击弹药扩容弹匣,extended_mag,弹匣级别 1,
+tacz:sniper_extended_mag_2,狙击弹药扩容弹匣,extended_mag,弹匣级别 2,
+tacz:sniper_extended_mag_3,狙击弹药扩容弹匣,extended_mag,弹匣级别 3,
+tacz:stock_ak12,伊兹玛什 战术枪托,stock,ar_stock_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/stock_ak12.png
+tacz:stock_carbon_bone_c5,碳骨 C5 轻型枪托,stock,ar_stock_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/stock_carbon_bone_c5.png
+tacz:stock_heavy_spas_12,弗兰基 重型枪托,stock,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/stock_heavy_spas_12.png
+tacz:stock_hk_slim_line,KS 战术枪托,stock,ar_stock_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/stock_hk_slim_line.png
+tacz:stock_m4ss,M4SS 战术枪托,stock,ar_stock_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/stock_m4ss.png
+tacz:stock_militech_b5,军科 B5 战术枪托,stock,ar_stock_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/stock_militech_b5.png
+tacz:stock_moe,MOE 轻型枪托,stock,ar_stock_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/stock_moe.png
+tacz:stock_ripstock,RS 超轻型枪托,stock,ar_stock_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/stock_ripstock.png
+tacz:stock_sba3,SBA3 枪托,stock,ar_stock_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/stock_sba3.png
+tacz:stock_tactical_ar,CTR战术枪托,stock,ar_stock_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/stock_tactical_ar.png
+tacz:stock_tactical_spas_12,弗兰基 战术枪托,stock,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/stock_tactical_spas_12.png
+tacz:ammo_mod_overpressure_recoil,超压反冲弹,extended_mag,弹匣级别 0,
+tacz:grip_magpul_afg,Magpul AFG 斜角握把,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_magpul_afg.png
+tacz:grip_troy,TROY 模块化斜角握把,grip,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/grip_troy.png
+tacz:laser_ngal,NGAL 激光指示器,laser,laser_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/laser_ngal.png
+tacz:muzzle_silencer_socom_rc1,圣焰 RC1 特种作战快拆消音器,muzzle,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/muzzle_silencer_socom_rc1.png
+tacz:oem_barrel_cannon,原厂炮兵枪管,muzzle,oem_barrel_cannon,
+tacz:oem_grip_cover,原厂护木片2,grip,oem_grip_cover,
+tacz:oem_m16a1_handguard_a2,突击护木,grip,oem_handguard_a2,
+tacz:oem_m1897_bayonet,M1897 原厂刺刀,muzzle,bayonet,
+tacz:oem_side_cover,原厂护木片1,laser,oem_side_cover,
+tacz:oem_sight_1,原厂战术机瞄,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/uv/m4a1.png
+tacz:oem_sight_2,原厂格斗机瞄,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/gun/uv/m4a1.png
+tacz:oem_sight_aug,AUG 原厂机瞄,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/oem_sight_aug.png
+tacz:oem_sight_hk,原厂HK机瞄,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/oem_sight_hk.png
+tacz:oem_stock_removed,移除原厂枪托,stock,oem_stock_removed,
+tacz:oem_stock_unfolded,原厂展开枪托,stock,oem_stock_unfolded,
+tacz:scope_1866_4x,老式 温彻斯特神射手瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_1866_4x.png
+tacz:scope_amg_10,旋涡 AMG 10 组合式光学瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_amg_10.png
+tacz:scope_c79,C79 重型光学瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_c79.png
+tacz:scope_mk4ert,Mark 4 ER/T 8x 光学瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_mk4ert.png
+tacz:scope_pso_1,PSO-1 光学瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_pso_1.png
+tacz:scope_reap_ir,REAP-IR 2-4x 热成像瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_reap_ir.png
+tacz:scope_xl50,脉冲星 XL50 6-10x 热成像瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_xl50.png
+tacz:scope_xm157,XM157 4-8x 火控瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/scope_xm157.png
+tacz:sight_1p87,1P87 反射式瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_1p87.png
+tacz:sight_apm4s,APM4s 红点反射式瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_apm4s.png
+tacz:sight_infitac_fmp13,FMP13 微型热成像瞄具,scope,独立模型,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/sight_infitac_fmp13.png
+tacz:stock_heavy_ctr,CTR重型枪托,stock,ar_stock_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/stock_heavy_ctr.png
+tacz:stock_psg,PSG 神射手枪托,stock,ar_stock_adapter,overrides/tacz/tacz_default_gun/assets/tacz/textures/attachment/uv/stock_psg.png

@@ -1,0 +1,202 @@
+﻿ID,名称,字段,旧站 5.11.19,Beta 5.11.22
+bf1:ef46,46型冲锋火焰喷射器,伤害,48.0,28
+bf1:ef46,46型冲锋火焰喷射器,弹容,100,300
+bf1:ef46,46型冲锋火焰喷射器,穿甲比例,0.7,0.4
+bf1:f_faust,刺拳防空火箭筒B型,伤害,10,25
+bf1:f_faust,刺拳防空火箭筒B型,弹容,2,1
+bf1:f_faust,刺拳防空火箭筒B型,穿甲比例,0,1.0
+bf1:f_faust,刺拳防空火箭筒B型,爆头倍率,1,0.0
+bf1:f_faust,刺拳防空火箭筒B型,弹药,tacz:40mm,tacz:rpg_rocket
+bf1:m1916,M1916 自动装填步枪,伤害,15,18
+bf1:m1916,M1916 自动装填步枪,射速,224,200
+bf1:m1916,M1916 自动装填步枪,爆头倍率,2.4,1.9
+bf1:m2_2,M2 火焰喷射器,伤害,36.0,20
+bf1:m2_2,M2 火焰喷射器,穿甲比例,0.8,0.5
+bf1:m2_2,M2 火焰喷射器,爆头倍率,1,2.0
+bf1:martini,马提尼-亨利 步枪,穿甲比例,0.85,0.75
+bf1:mhgl,马提尼-亨利 步枪榴弹发射器,伤害,15,10
+bf1:mhgl,马提尼-亨利 步枪榴弹发射器,穿甲比例,0,1.0
+bf1:mhgl,马提尼-亨利 步枪榴弹发射器,爆头倍率,1,0.0
+bf1:rsc1917,RSC 1917 半自动步枪,伤害,20,24
+bf1:tg1918,M1918 反坦克步枪,穿甲比例,1.0,0.9
+bf1:wex,Wex 火焰喷射器,伤害,48,28
+bf1:wex,Wex 火焰喷射器,穿甲比例,0.65,0.7
+bf1:wex,Wex 火焰喷射器,爆头倍率,1,0.5
+gz:auga3cqc,AUG A3-CQC,伤害,8,9
+gz:auga3cqc,AUG A3-CQC,爆头倍率,1.5,1.75
+gz:black_market_akm,黑市AKM,伤害,9,11.5
+gz:black_market_akm,黑市AKM,爆头倍率,1.75,1.25
+gz:lvoa_c,LVOA_C,伤害,6.9,7.9
+gz:t97nsrg3,T97NSR G3,伤害,11.0,12
+gz:t97nsrg3,T97NSR G3,穿甲比例,0.3,0.35
+gz:tactical_t81s,战术T81S,伤害,10.0,9
+rebel:asr,ASR 半自动步枪,伤害,6,14
+rebel:asr,ASR 半自动步枪,穿甲比例,0.5,0.45
+rebel:asr,ASR 半自动步枪,爆头倍率,1.75,2.0
+rebel:fmc,FMC 火焰喷射器,伤害,16,24
+rebel:fmc,FMC 火焰喷射器,穿甲比例,0,0.6
+rebel:fmc,FMC 火焰喷射器,爆头倍率,0.5,0.0
+rebel:mta,MTA 35mm掷弹筒,伤害,15,10
+rebel:mta,MTA 35mm掷弹筒,穿甲比例,0,1.0
+rebel:mta,MTA 35mm掷弹筒,爆头倍率,1.0,0.0
+suffuse:aiyasinrpg,RPG-7 亚辛 105毫米 火箭发射器,伤害,60,25
+suffuse:aiyasinrpg,RPG-7 亚辛 105毫米 火箭发射器,穿甲比例,0.3,1.0
+suffuse:aiyasinrpg,RPG-7 亚辛 105毫米 火箭发射器,爆头倍率,1,0
+suffuse:aks74u,AKs74u 突击步枪,伤害,6.8,10.5
+suffuse:aks74u,AKs74u 突击步枪,爆头倍率,1.5,1.25
+suffuse:an94,AN94 突击步枪,伤害,10.0,9
+suffuse:an94,AN94 突击步枪,爆头倍率,1.75,2.5
+suffuse:aw50,精密国际 AW-50 反器材狙击步枪,穿甲比例,0.85,0.75
+suffuse:axmc,精密国际 AXMC 狙击步枪,穿甲比例,0.8,0.7
+suffuse:axsr,精密国际 AXSR 狙击步枪,穿甲比例,0.75,0.65
+suffuse:gm6,GM6 Lynx “山猫” 反器材狙击步枪,射速,90,200
+suffuse:gm6,GM6 Lynx “山猫” 反器材狙击步枪,穿甲比例,0.9,0.8
+suffuse:m200,CheyTac M200 “干预” 狙击步枪,穿甲比例,0.95,0.85
+suffuse:m203,M203 榴弹发射器,伤害,30,10
+suffuse:m203,M203 榴弹发射器,穿甲比例,0,1.0
+suffuse:m203,M203 榴弹发射器,爆头倍率,1.0,0.0
+suffuse:m79,M79 40毫米 榴弹发射器,穿甲比例,0,1.0
+suffuse:m79,M79 40毫米 榴弹发射器,爆头倍率,1.0,0.0
+suffuse:n4,Noveske N4 突击步枪,伤害,8.5,10
+suffuse:pf98a,PF-98A 120毫米 火箭发射器,伤害,100,25
+suffuse:pf98a,PF-98A 120毫米 火箭发射器,穿甲比例,0.3,1.0
+suffuse:pf98a,PF-98A 120毫米 火箭发射器,爆头倍率,1,0.0
+suffuse:pkp,PKP “佩切涅格” 轻机枪,伤害,8.0,11.0
+suffuse:pkp,PKP “佩切涅格” 轻机枪,爆头倍率,2.25,3.0
+suffuse:qbz191,QBZ-191 突击步枪,伤害,9.0,8.5
+suffuse:qbz191,QBZ-191 突击步枪,弹容,20,30
+suffuse:qbz191,QBZ-191 突击步枪,爆头倍率,1.75,2.5
+suffuse:qbz192,QBZ-192 短突击步枪,伤害,8.0,9.5
+suffuse:qbz951,QBZ-95-1 突击步枪,伤害,10.0,10.5
+suffuse:qbz951,QBZ-95-1 突击步枪,穿甲比例,0.35,0.45
+suffuse:qbz951s,QBZ-95-1 战术改件 突击步枪,爆头倍率,1.5,1.25
+suffuse:qlu11,QLU-11 狙击榴弹发射器,伤害,40,10
+suffuse:qlu11,QLU-11 狙击榴弹发射器,穿甲比例,0.6,1.0
+suffuse:qlu11,QLU-11 狙击榴弹发射器,爆头倍率,2.5,0.0
+suffuse:tt33,TT-33 手枪,伤害,7,14
+suffuse:xm7,SIG XM7 突击步枪,伤害,12,13
+tacz:ai_awp,精密国际 AWM 狙击步枪,穿甲比例,0.8,0.7
+tacz:ak12,AK-12 突击步枪,伤害,,9
+tacz:ak12,AK-12 突击步枪,射速,,660
+tacz:ak12,AK-12 突击步枪,弹容,,30
+tacz:ak12,AK-12 突击步枪,穿甲比例,,0.45
+tacz:ak12,AK-12 突击步枪,爆头倍率,,1.65
+tacz:ak12,AK-12 突击步枪,弹药,,tacz:762x39
+tacz:ak74m,AK-74M 突击步枪,伤害,,9
+tacz:ak74m,AK-74M 突击步枪,射速,,650
+tacz:ak74m,AK-74M 突击步枪,弹容,,30
+tacz:ak74m,AK-74M 突击步枪,穿甲比例,,0.45
+tacz:ak74m,AK-74M 突击步枪,爆头倍率,,1.65
+tacz:ak74m,AK-74M 突击步枪,弹药,,tacz:762x39
+tacz:aug,AUG 突击步枪,射速,710,750
+tacz:aug,AUG 突击步枪,爆头倍率,2.0,2.5
+tacz:db_long,DB-4 乌萨斯,射速,100,200
+tacz:fn_fal,FN FAL 战斗步枪,伤害,12,14
+tacz:g36k,G36K 突击步枪,伤害,8,9
+tacz:hcar,H.C.A.R “重型反突击步枪”,伤害,,18
+tacz:hcar,H.C.A.R “重型反突击步枪”,射速,,500
+tacz:hcar,H.C.A.R “重型反突击步枪”,弹容,,20
+tacz:hcar,H.C.A.R “重型反突击步枪”,穿甲比例,,0.6
+tacz:hcar,H.C.A.R “重型反突击步枪”,爆头倍率,,2.0
+tacz:hcar,H.C.A.R “重型反突击步枪”,弹药,,tacz:30_06
+tacz:hk_g3,G3 战斗步枪,穿甲比例,0.5,0.55
+tacz:hk_mp7a1,MP7A1 冲锋枪,伤害,,12
+tacz:hk_mp7a1,MP7A1 冲锋枪,射速,,950
+tacz:hk_mp7a1,MP7A1 冲锋枪,弹容,,20
+tacz:hk_mp7a1,MP7A1 冲锋枪,穿甲比例,,0.6
+tacz:hk_mp7a1,MP7A1 冲锋枪,爆头倍率,,1.5
+tacz:hk_mp7a1,MP7A1 冲锋枪,弹药,,tacz:57x28
+tacz:hm50b,HM50B .50口径反器材步枪,伤害,,80
+tacz:hm50b,HM50B .50口径反器材步枪,射速,,180
+tacz:hm50b,HM50B .50口径反器材步枪,弹容,,10
+tacz:hm50b,HM50B .50口径反器材步枪,穿甲比例,,0.7
+tacz:hm50b,HM50B .50口径反器材步枪,爆头倍率,,2.5
+tacz:hm50b,HM50B .50口径反器材步枪,弹药,,tacz:50bmg
+tacz:m107,M107 .50口径反器材步枪,射速,400,250
+tacz:m107,M107 .50口径反器材步枪,穿甲比例,0.8,0.7
+tacz:m16a1,M16A1 制式步枪,射速,750,700
+tacz:m16a4,M16A4 制式步枪,伤害,9.0,9.5
+tacz:m16a4,M16A4 制式步枪,爆头倍率,1.75,2.25
+tacz:m1866,温彻斯特 1866 杠杆步枪,伤害,,12
+tacz:m1866,温彻斯特 1866 杠杆步枪,射速,,350
+tacz:m1866,温彻斯特 1866 杠杆步枪,弹容,,5
+tacz:m1866,温彻斯特 1866 杠杆步枪,穿甲比例,,0.25
+tacz:m1866,温彻斯特 1866 杠杆步枪,爆头倍率,,2.25
+tacz:m1866,温彻斯特 1866 杠杆步枪,弹药,,tacz:45acp
+tacz:m1897,M1897 “堑壕清扫者”,伤害,,32
+tacz:m1897,M1897 “堑壕清扫者”,射速,,400
+tacz:m1897,M1897 “堑壕清扫者”,弹容,,5
+tacz:m1897,M1897 “堑壕清扫者”,穿甲比例,,0.25
+tacz:m1897,M1897 “堑壕清扫者”,爆头倍率,,1.25
+tacz:m1897,M1897 “堑壕清扫者”,弹药,,tacz:12g
+tacz:m320,M320 榴弹发射器,穿甲比例,0,1.0
+tacz:m320,M320 榴弹发射器,爆头倍率,1.0,0.0
+tacz:m4a1,M4A1 卡宾枪,射速,810,800
+tacz:m95,M95 .50口径反器材步枪,穿甲比例,0.9,0.8
+tacz:m9a4,伯莱塔 M9A4 手枪,射速,400,450
+tacz:mcx_spear_lt,MCX Spear lt 突击步枪,伤害,,9
+tacz:mcx_spear_lt,MCX Spear lt 突击步枪,射速,,1000
+tacz:mcx_spear_lt,MCX Spear lt 突击步枪,弹容,,30
+tacz:mcx_spear_lt,MCX Spear lt 突击步枪,穿甲比例,,0.45
+tacz:mcx_spear_lt,MCX Spear lt 突击步枪,爆头倍率,,4.0
+tacz:mcx_spear_lt,MCX Spear lt 突击步枪,弹药,,tacz:762x54
+tacz:mk18,MK18 特种作战步枪,伤害,,10.5
+tacz:mk18,MK18 特种作战步枪,射速,,750
+tacz:mk18,MK18 特种作战步枪,弹容,,30
+tacz:mk18,MK18 特种作战步枪,穿甲比例,,0.35
+tacz:mk18,MK18 特种作战步枪,爆头倍率,,1.5
+tacz:mk18,MK18 特种作战步枪,弹药,,tacz:556x45
+tacz:mrad,MRAD 狙击步枪,伤害,,60
+tacz:mrad,MRAD 狙击步枪,射速,,151
+tacz:mrad,MRAD 狙击步枪,弹容,,10
+tacz:mrad,MRAD 狙击步枪,穿甲比例,,0.65
+tacz:mrad,MRAD 狙击步枪,爆头倍率,,3.5
+tacz:mrad,MRAD 狙击步枪,弹药,,tacz:338
+tacz:p90,P90 冲锋枪,射速,810,850
+tacz:pkm,PKM 通用机枪,伤害,,13
+tacz:pkm,PKM 通用机枪,射速,,650
+tacz:pkm,PKM 通用机枪,弹容,,75
+tacz:pkm,PKM 通用机枪,穿甲比例,,0.4
+tacz:pkm,PKM 通用机枪,爆头倍率,,1.6
+tacz:pkm,PKM 通用机枪,弹药,,tacz:762x54
+tacz:qbz_95,"95式 ""长弓"" 突击步枪",穿甲比例,0.3,0.45
+tacz:qr_24,QR-24 “原型” 突击步枪,伤害,,6
+tacz:qr_24,QR-24 “原型” 突击步枪,射速,,880
+tacz:qr_24,QR-24 “原型” 突击步枪,弹容,,32
+tacz:qr_24,QR-24 “原型” 突击步枪,穿甲比例,,0.35
+tacz:qr_24,QR-24 “原型” 突击步枪,爆头倍率,,5.0
+tacz:qr_24,QR-24 “原型” 突击步枪,弹药,,tacz:308
+tacz:rpg7,RPG-7 火箭筒,伤害,20,25
+tacz:rpg7,RPG-7 火箭筒,穿甲比例,0,1.0
+tacz:rpg7,RPG-7 火箭筒,爆头倍率,1,0.0
+tacz:rpk,RPK 轻机枪,射速,630,600
+tacz:scar_l,SCAR-L 突击步枪,伤害,7.5,9.5
+tacz:scar_l,SCAR-L 突击步枪,射速,650,625
+tacz:scar_mk20,SCAR-MK20 精确射手步枪,伤害,,18
+tacz:scar_mk20,SCAR-MK20 精确射手步枪,射速,,275
+tacz:scar_mk20,SCAR-MK20 精确射手步枪,弹容,,10
+tacz:scar_mk20,SCAR-MK20 精确射手步枪,穿甲比例,,0.5
+tacz:scar_mk20,SCAR-MK20 精确射手步枪,爆头倍率,,1.5
+tacz:scar_mk20,SCAR-MK20 精确射手步枪,弹药,,tacz:308
+tacz:spr15hb,SPR-15 HB “射手座” 反狙击步枪,伤害,10,12
+tacz:spr15hb,SPR-15 HB “射手座” 反狙击步枪,爆头倍率,1.75,2.5
+tacz:svd,SVD 狙击步枪,伤害,,19
+tacz:svd,SVD 狙击步枪,射速,,180
+tacz:svd,SVD 狙击步枪,弹容,,10
+tacz:svd,SVD 狙击步枪,穿甲比例,,0.45
+tacz:svd,SVD 狙击步枪,爆头倍率,,1.75
+tacz:svd,SVD 狙击步枪,弹药,,tacz:762x54
+tacz:taurus943,.22 943型 左轮手枪,射速,180,200
+tacz:tec_9,TEC 9 自动手枪,伤害,,6
+tacz:tec_9,TEC 9 自动手枪,射速,,1200
+tacz:tec_9,TEC 9 自动手枪,弹容,,20
+tacz:tec_9,TEC 9 自动手枪,穿甲比例,,0.2
+tacz:tec_9,TEC 9 自动手枪,爆头倍率,,1.66
+tacz:tec_9,TEC 9 自动手枪,弹药,,tacz:9mm
+tacz:type_81,81-1式 制式步枪,射速,630,650
+tacz:urgi,URGI 突击步枪,伤害,,7.5
+tacz:urgi,URGI 突击步枪,射速,,750
+tacz:urgi,URGI 突击步枪,弹容,,30
+tacz:urgi,URGI 突击步枪,穿甲比例,,0.3
+tacz:urgi,URGI 突击步枪,爆头倍率,,2.5
+tacz:urgi,URGI 突击步枪,弹药,,tacz:556x45

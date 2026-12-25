@@ -1,0 +1,9 @@
+﻿枪械,枪械 ID,枪托,枪托 ID,节点名,按整合包显示规则重建
+PP19 “野牛” 冲锋枪,suffuse:pp19,原厂战术枪托,tacz:oem_stock_tactical,oem_stock_tactical,无对应节点，机身不变
+QBZ-95-1 突击步枪,suffuse:qbz951,原厂战术枪托,tacz:oem_stock_tactical,oem_stock_tactical,无对应节点，机身不变
+QBZ-95-1 战术改件 突击步枪,suffuse:qbz951s,原厂战术枪托,tacz:oem_stock_tactical,oem_stock_tactical,无对应节点，机身不变
+MP5A5 冲锋枪,tacz:hk_mp5a5,原厂轻型枪托,tacz:oem_stock_light,oem_stock_light,隐藏原枪托，无替换节点
+SKS 战术步枪,tacz:sks_tactical,原厂轻型枪托,tacz:oem_stock_light,oem_stock_light,隐藏原枪托，无替换节点
+AK-12 突击步枪,tacz:ak12,原厂轻型枪托,tacz:oem_stock_light,oem_stock_light,隐藏原枪托，无替换节点
+AK-12 突击步枪,tacz:ak12,原厂战术枪托,tacz:oem_stock_tactical,oem_stock_tactical,隐藏原枪托，无替换节点
+AK-74M 突击步枪,tacz:ak74m,原厂轻型枪托,tacz:oem_stock_light,oem_stock_light,隐藏原枪托，无替换节点

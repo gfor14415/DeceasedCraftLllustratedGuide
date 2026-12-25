@@ -16,10 +16,13 @@ try {
   // production env vars are provided by the platform
 }
 
-const endpoint = process.env.RUSTFS_ENDPOINT;
-const bucket = process.env.RUSTFS_BUCKET ?? 'wzsj-media';
-const accessKeyId = process.env.RUSTFS_ACCESS_KEY;
-const secretAccessKey = process.env.RUSTFS_SECRET_KEY;
+/* 对象存储配置：优先 S3_*，兼容旧的 RUSTFS_*（迁移期两套都可以）。
+   Cloudflare R2 同样走 S3 协议，换成 R2 只需要改这几项环境变量。 */
+const endpoint = process.env.S3_ENDPOINT ?? process.env.RUSTFS_ENDPOINT;
+const bucket = process.env.S3_BUCKET ?? process.env.RUSTFS_BUCKET ?? 'wzsj-media';
+const accessKeyId = process.env.S3_ACCESS_KEY ?? process.env.RUSTFS_ACCESS_KEY;
+const secretAccessKey = process.env.S3_SECRET_KEY ?? process.env.RUSTFS_SECRET_KEY;
+const region = process.env.S3_REGION ?? 'us-east-1';
 
 // 单次 S3 往返上限：超过即 abort 并返回 504，不让请求挂到 Cloudflare 的 100s origin 超时。
 const S3_TIMEOUT_MS = 5000;
@@ -33,7 +36,7 @@ const s3 =
   endpoint && accessKeyId && secretAccessKey
     ? new S3Client({
         endpoint,
-        region: 'us-east-1',
+        region,
         forcePathStyle: true,
         credentials: { accessKeyId, secretAccessKey }
       })
