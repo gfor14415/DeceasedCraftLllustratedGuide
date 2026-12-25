@@ -194,10 +194,13 @@
     const on=isFav(type,id);
     return '<button type="button" class="save-star '+(on?'on ':'')+(extra||'')+'" data-action="save-entry" data-fav-type="'+esc(type)+'" data-fav-id="'+esc(id)+'" data-name="'+esc(name||id)+'" aria-label="'+(on?'取消收藏':'收藏')+' '+esc(name||id)+'" aria-pressed="'+on+'" title="'+(on?'取消收藏':'加入基地收藏')+'">'+(on?iconStarFill:icon("star",19))+'</button>';
   }
-  const BOOK=window.WZ_CRAFT;
+  let BOOK=window.WZ_CRAFT || { recipes:{}, names:{}, samples:{} };
   const recipeBook=new Map(),armorParts=new Map();
   function materialID(m){return m.tag ? "#"+m.tag : m.id||m.iconItem||m.name}
   function catalogRecipes(){
+    const book=window.WZ_CRAFT;
+    if(!book)return;
+    BOOK=book; recipeBook.clear(); armorParts.clear();
     const registered=new Set();
     const add=(m,key,use)=>{
       const id=materialID(m);
@@ -2559,10 +2562,38 @@
     });
     return true;
   }
+  function needsCraftData(p) {
+    const root=p[0]||"loot", sub=p[1]||"";
+    return !(root==="loot" && !sub);
+  }
+  function showDataLoader(text) {
+    const view=q("view"); if(!view) return;
+    view.className="view";
+    view.innerHTML='<div class="boot-inline"><div><div class="boot-title">亡者世界 · 生存图鉴</div><div class="boot-sub">'+text+'</div><div class="boot-bar"></div></div></div>';
+  }
+  function loadDataThenRoute(p) {
+    if(ui.dataLoading) return true;
+    const needCraft=needsCraftData(p) && !window.WZ_CRAFT;
+    const needLab=needsLabGroup(p) && !window.WorkshopBook;
+    if(!needCraft && !needLab) return false;
+    ui.dataLoading=true;
+    showDataLoader(needLab && !needCraft ? "正在载入 3D 模型与图鉴…" : "正在载入配方与图鉴…");
+    Promise.all([
+      needCraft ? window.WZ_ENSURE_CRAFT() : Promise.resolve(),
+      needLab ? window.WZ_ENSURE_LAB() : Promise.resolve()
+    ]).then(function(){
+      ui.dataLoading=false;
+      if(window.WZ_CRAFT) catalogRecipes();
+      handbook=window.WorkshopBook; mergeHandbookRows(); route();
+    }).catch(function(){
+      ui.dataLoading=false; toast("数据载入失败，请刷新重试");
+    });
+    return true;
+  }
   function route() {
     const nextHash = currentHash();
     const bootParsed = parseHash();
-    if(needsLabGroup(bootParsed.parts) && !window.WorkshopBook && loadLabGroupThenRoute()) return;
+    if(loadDataThenRoute(bootParsed.parts)) return;
     if (nextHash!==activeRoute && q("view").getAnimations) {
       const panel=q("view");
       panel.getAnimations().forEach(a=>a.cancel());
@@ -5607,6 +5638,11 @@
   applyTheme(getTheme());
   window.WZ_VARIANT_HELPERS = { label: nbtLabel, open: openVariantLocations, currentRec: function () { return ui.currentItemRec; } };
   route();
+  if(window.WZ_CRAFT) catalogRecipes();
+  else setTimeout(function(){
+    if(window.WZ_CRAFT || !window.WZ_ENSURE_CRAFT) return;
+    window.WZ_ENSURE_CRAFT().then(function(){ catalogRecipes(); }).catch(function(){});
+  }, 1000);
 })();
 
   document.addEventListener('click', function (e) {

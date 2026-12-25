@@ -1,15 +1,21 @@
-/* 3D 模型 / 生物观察室 / 武备展示台：按需加载，不减少内容。 */
+/* 3D 模型 / 生物观察室 / 武备展示台 / 配方：按需加载，不减少内容。 */
 (function () {
   "use strict";
-  var FILES = [
-    "./js/machine-book.js",
-    "./data/specimen-index.js",
-    "./data/lab-audio.js",
-    "./data/lab-strikes.js",
-    "./js/fauna.js",
-    "./js/armory.js"
-  ];
-  var promise = null, loaded = false;
+  var GROUPS = {
+    lab: [
+      "./js/machine-book.js",
+      "./data/specimen-index.js",
+      "./data/lab-audio.js",
+      "./data/lab-strikes.js",
+      "./js/fauna.js",
+      "./js/armory.js"
+    ],
+    craft: [
+      "./data/craft.js",
+      "./data/vehicle-build.js"
+    ]
+  };
+  var state = {};
   function load(src) {
     return new Promise(function (resolve, reject) {
       var s = document.createElement("script");
@@ -20,15 +26,18 @@
       document.head.appendChild(s);
     });
   }
-  window.WZ_ENSURE_LAB = function () {
-    if (loaded) return Promise.resolve();
-    if (!promise) {
-      promise = (async function () {
-        for (var i = 0; i < FILES.length; i++) await load(FILES[i]);
-        loaded = true;
-        window.dispatchEvent(new Event("wz-lab-ready"));
-      })();
+  function ensure(name) {
+    if (state[name] && state[name].done) return Promise.resolve();
+    if (!state[name]) {
+      state[name] = { done: false, promise: (async function () {
+        var files = GROUPS[name] || [];
+        for (var i = 0; i < files.length; i++) await load(files[i]);
+        state[name].done = true;
+        window.dispatchEvent(new Event("wz-" + name + "-ready"));
+      })() };
     }
-    return promise;
-  };
+    return state[name].promise;
+  }
+  window.WZ_ENSURE_LAB = function () { return ensure("lab"); };
+  window.WZ_ENSURE_CRAFT = function () { return ensure("craft"); };
 })();
